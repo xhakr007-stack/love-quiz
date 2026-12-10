@@ -4,24 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0a0610">
-<title>Love Survival Quiz — A Free Dating Psychology Texting Game</title>
-<meta name="description" content="A free 20-question dating psychology game: four stages of a relationship, real chat choices, and an affection score. Then read what each answer actually signals about attraction, jealousy and repair.">
+<title>Love Survival Quiz — Decode Her &amp; Decode Him | Free Dating Psychology Game</title>
+<meta name="description" content="A free dating psychology game in two modes: For Him, where you decode her texts, and For Her, where you decode his subtext. Eight stages, forty chat choices, an affection score — then read what every answer signals.">
 <meta name="author" content="Love Survival Quiz">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://xhakr007-stack.github.io/love-quiz/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Love Survival Quiz">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="Love Survival Quiz — Can You Read Her Texts?">
-<meta property="og:description" content="Four stages. Twenty questions. One affection score. A free dating psychology game about texting, jealousy, fights and the rut — with guides on what every answer signals.">
+<meta property="og:title" content="Love Survival Quiz — Can You Read Her Texts? Can You Read His?">
+<meta property="og:description" content="Two modes, forty questions, one affection score. A free dating psychology game about texting, jealousy, fights and the rut — For Him (decode her) and For Her (decode him), with guides on what every answer signals.">
 <meta property="og:url" content="https://xhakr007-stack.github.io/love-quiz/">
 <meta property="og:image" content="https://xhakr007-stack.github.io/love-quiz/couple.jpg">
 <meta property="og:image:width" content="1000">
 <meta property="og:image:height" content="1500">
 <meta property="og:image:alt" content="Love Survival Quiz — a couple in a dark rose-lit room">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Love Survival Quiz — Can You Read Her Texts?">
-<meta name="twitter:description" content="Four stages. Twenty questions. One affection score. A free dating psychology game with guides on what every answer signals.">
+<meta name="twitter:title" content="Love Survival Quiz — Decode Her &amp; Decode Him">
+<meta name="twitter:description" content="Two modes. Forty questions. One affection score. A free dating psychology game for him and for her, with guides on what every answer signals.">
 <meta name="twitter:image" content="https://xhakr007-stack.github.io/love-quiz/couple.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%98%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="site.css">
@@ -32,7 +32,7 @@
   "name": "Love Survival Quiz",
   "url": "https://xhakr007-stack.github.io/love-quiz/",
   "image": "https://xhakr007-stack.github.io/love-quiz/couple.jpg",
-  "description": "A free 20-question dating psychology game across four relationship stages, with an affection score and guides explaining the psychology behind each answer.",
+  "description": "A free dating psychology game in two modes, For Him and For Her, across eight relationship stages, with an affection score and guides explaining the psychology behind each answer.",
   "applicationCategory": "GameApplication",
   "operatingSystem": "Any",
   "browserRequirements": "Requires JavaScript",
@@ -158,6 +158,24 @@ h1,h2,h3,p{margin:0}
 .stage .right{flex:none;display:grid;gap:5px;justify-items:end}
 .stage .count{font-size:10px;color:var(--muted);letter-spacing:.04em}
 .foot{margin-top:18px;text-align:center;font-size:10.5px;line-height:1.6;color:var(--muted);opacity:.8}
+
+/* ---------- mode switch ---------- */
+.modeWrap{margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:8px;min-width:0}
+.mode{display:flex;align-items:center;gap:9px;padding:11px 11px;border-radius:16px;border:1px solid var(--line);
+  background:var(--panel);color:var(--ink);text-align:left;min-width:0;
+  transition:transform .15s ease,border-color .15s ease,background .15s ease}
+.mode:active{transform:scale(.977)}
+.mode .me{flex:none;width:30px;height:30px;border-radius:10px;display:grid;place-items:center;font-size:16px;
+  background:rgba(255,255,255,.07);border:1px solid var(--line);line-height:1}
+.mode .mt{min-width:0;flex:1}
+.mode .mt b{display:block;font-family:Jua,Pretendard,sans-serif;font-weight:400;font-size:13.5px;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mode .mt i{display:block;font-style:normal;font-size:9.5px;color:var(--muted);letter-spacing:.05em;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mode.on{border-color:rgba(255,46,99,.62);background:linear-gradient(140deg,rgba(255,46,99,.30),rgba(167,139,250,.20));
+  box-shadow:0 10px 26px rgba(255,46,99,.22)}
+.mode.on .me{background:rgba(255,255,255,.14)}
+.mode.on .mt i{color:#ffc9d8}
+@media (prefers-color-scheme: light){ .mode.on .mt i{color:#be123c} }
+.modehint{margin:10px 4px 0;font-size:10.5px;line-height:1.55;color:var(--muted);letter-spacing:.01em;text-align:center}
 
 /* ---------- grade ---------- */
 .grade{font-family:Jua,Pretendard,sans-serif;line-height:1}
@@ -360,6 +378,7 @@ h1,h2,h3,p{margin:0}
     <nav class="siteNav" aria-label="Site">
       <a class="home" href="./">Play the quiz</a>
       <a href="#guides">Psychology guides</a>
+      <a href="#forher">For Her</a>
       <a href="#scoring">Scoring</a>
       <a href="#faq">FAQ</a>
       <a href="about.html">About</a>
@@ -370,9 +389,9 @@ h1,h2,h3,p{margin:0}
       <section id="guides">
         <p class="kicker">The psychology behind the quiz</p>
         <h2>Reading between the texts</h2>
-        <p class="lead">Love Survival Quiz is a five-minute reading test disguised as a texting game. You are handed twenty lines that real couples actually send each other — late at night, after a fight, two years in — and asked to choose a reply. Every choice moves one number: how safe she feels with you.</p>
-        <p>The answers that score highest are rarely the sweetest ones. They are the ones that keep three things in the same sentence: <strong>what you feel</strong>, <strong>what you actually want</strong>, and <strong>room for her to answer</strong>. The ones that score lowest are usually not cruel either. They are polite, reasonable and quietly self-erasing — or they win the point and lose the person.</p>
-        <p>Below are the four stages of the game and the ideas each one leans on. Read them after you play, when the score actually means something to you.</p>
+        <p class="lead">Love Survival Quiz is a five-minute reading test disguised as a texting game, and it runs both ways. <strong>For Him</strong> hands you twenty lines a woman actually sends — late at night, after a fight, two years in — and asks you to choose a reply. <strong>For Her</strong> does the same with twenty things a man says: vague, half-honest, and usually the opposite of what he means. Every choice moves one number: how safe the other person feels with you.</p>
+        <p>The answers that score highest are rarely the sweetest ones. They are the ones that keep three things in the same sentence: <strong>what you feel</strong>, <strong>what you actually want</strong>, and <strong>room for the other person to answer</strong>. The ones that score lowest are usually not cruel either. They are polite, reasonable and quietly self-erasing — or they win the point and lose the person.</p>
+        <p>Below are the eight stages — four for each mode — and the ideas each one leans on. Read them after you play, when the score actually means something to you.</p>
 
         <!-- AdSense slot — in-article unit can be placed here after approval -->
 
@@ -451,10 +470,88 @@ h1,h2,h3,p{margin:0}
 
       <!-- AdSense slot — second in-article unit can be placed here after approval -->
 
+      <section id="forher">
+        <p class="kicker">For Her · Decoding men</p>
+        <h2>For her: what he means when he says that</h2>
+        <p class="lead">The second mode flips the table. Twenty lines a man really sends — vague, half-honest, often at one in the morning — and you choose the reply. The score is not “did you win the argument.” It is how much of your own feeling, your own request, and his room to answer one sentence could carry.</p>
+        <p>Men are not less readable than women. They are trained to be less explicit, and the habit survives long after the reason is gone. “It’s nothing,” “I’m just tired,” “you’re being sensitive” — each of those can be honest, evasive, or a test, and the same words fit all three. Which is why the losing answers in this mode are so easy to pick: the ones that punish the ambiguity, the ones that pretend it doesn’t hurt, and the ones that quietly swallow it.</p>
+        <p>The four stages below follow the same arc as his: the ambiguous beginning, the texts and fights, the slow distance, and the night everything gets said plainly.</p>
+
+        <div class="artCard">
+          <div class="badge">For Her · Stage 1 — Crush &amp; Date</div>
+          <h3>The two-day reply is not a verdict</h3>
+          <p>Week three. Two days of silence, then <em>“Sorry, things have been crazy.”</em> Nothing hostile, nothing warm. Most women answer this in one of two ways — an understanding shrug, or an accusation — and both leave the situation exactly where it was.</p>
+
+          <h4>Reply tempo is information, not a personality test</h4>
+          <p>The uncertainty effect that makes early attraction exciting is the same thing that makes early silence unbearable: you cannot yet tell interest from busyness. The +20 answer here does not try to resolve that by guessing. It states one feeling (“two days gets to me”) and makes one small, precise request (“one line before you disappear”). That is not needy. Needy is asking him to prove something; this asks him for a habit.</p>
+
+          <h4>The third cancellation is a data point</h4>
+          <p>One cancellation is life. Three in a row is a pattern with a direction. The reply that scores highest counts the three — out loud, calmly — and then hands the next move to him by asking him to pick the day. He either picks it or he doesn’t, and now you know something no amount of analysing a text message could tell you.</p>
+
+          <h4>“Don’t bring up your ex” and other closed doors</h4>
+          <p>When he mentions the person he dated before, in a place he used to take her, the information is not the point. Asking him not to talk about it feels honest and shuts the only channel he opened. Accepting the menu, and claiming the next date, keeps the fact and takes the frame.</p>
+
+          <div class="pull"><b>What this stage measures</b>Whether you can hold curiosity and a standard at the same time. The low scores here are not the angry replies — they are the ones that made it easy for him to keep guessing wrong.</div>
+        </div>
+
+        <div class="artCard">
+          <div class="badge">For Her · Stage 2 — Text &amp; Conflict</div>
+          <h3>The midnight text, the silence, and the word “sensitive”</h3>
+          <p>Stage two is where availability, apology and respect get priced. He only writes at 1 a.m. He goes quiet after a fight and watches your “online” dot. He calls you sensitive while smiling, and waits to see whether the word lands.</p>
+
+          <h4>Midnight-only is also a claim</h4>
+          <p>A message at 1 a.m. is not an insult; a pattern of them is a statement about where you sit in his day. Naming the pattern (“it’s hard for you to text during the day, right?”) leaves him room to explain, and asks for the one thing that would change it: a message in daylight. Ban the hour instead and you have a rule and no relationship.</p>
+
+          <h4>Who speaks first after a fight</h4>
+          <p>Reaching out first is not losing. Deciding that his silence means he doesn’t care is a conclusion you invented for him. The line that scores here opens the door without pushing — “I don’t want to end this; when you’re ready, let’s talk” — and leaves him a place to walk back into. The alternative that feels strong, “then I’ll leave you on read too,” produces a fight about the read receipt instead of the thing you were actually upset about.</p>
+
+          <h4>“You’re too sensitive” is a move, not a diagnosis</h4>
+          <p>This is the single most common way a real complaint gets deleted. Two answers fail in opposite directions: agree with him and the complaint is gone; generalise at him (“you don’t respect my feelings”) and he only hears an accusation. The answer that works names what the word is doing — a way of not having to hear you — and then asks to be heard once, without an explanation attached. That is also the moment he either steps back or shows that he doesn’t intend to.</p>
+
+          <div class="pull"><b>Why the −30 answers feel so satisfying</b>They win the exchange. In a relationship the exchange is not the scoreboard — the next conversation is.</div>
+        </div>
+
+        <div class="artCard">
+          <div class="badge">For Her · Stage 3 — Crisis &amp; Rut</div>
+          <h3>Someone new, and the weekends that keep vanishing</h3>
+          <p>Two years in, he says the spark is gone, mentions a new colleague he clicks with, and cancels a third weekend in a row — always kindly. Nothing here is a betrayal. Everything here is a direction.</p>
+
+          <h4>Name the distance, not the woman</h4>
+          <p>“The new hire is fun” is bait in the sense that it invites a reaction, but the useful reaction is not about her. The +20 answer says the true thing — it gets to you — and then relocates the problem to where it can actually be worked on: the distance between the two of you. He cannot defend himself against that, because nothing is being accused. He can only answer it.</p>
+
+          <h4>Boredom is a request, not a sentence</h4>
+          <p>The self-expansion research is unromantic and useful: people stay in relationships that keep making them larger, and that need does not switch off when the chase ends. “There’s no spark” is usually a badly worded invitation to do something new, not a verdict on you. The answers that score turn it into a plan with a date on it. The ones that don’t apologise for being unexciting, or tell him to go find someone who is.</p>
+
+          <h4>The ultimatum trap, and the honesty trap</h4>
+          <p>When he says <em>I don’t know where this is going</em>, an ultimatum produces a decision he is trapped into — which is a decision he will leave. “I don’t know either, but I want to keep seeing you” keeps the certainty and the patience in the same sentence. Later, when he tells you his ex got in touch and he wavered, the highest score belongs to the reply that thanks him for saying it and then asks what he wants now: honesty has to be worth something, and it also has to cost something.</p>
+
+          <div class="pull"><b>Reading his “I don’t know”</b>It can mean overwhelmed, testing you, or already leaving. The reply that survives all three is steady, warm, and asks for one dated next step.</div>
+        </div>
+
+        <div class="artCard">
+          <div class="badge">For Her · Stage 4 — Real Talk</div>
+          <h3>His last answers, and the honesty test</h3>
+          <p>The last stage is the quiet one. He asks what you would do without him, what kind of person he is to you, where you want to go — and none of these are small talk. They are the questions people ask when they are deciding, or when they are scared.</p>
+
+          <h4>Distance with a date on it</h4>
+          <p>“I need some space” is the most misread sentence in dating. Giving it without terms is generous and invisible; refusing it is a door closing early. Asking for one date to talk again is neither: it gives the time and keeps the chair. The line that usually ends the relationship in this stage is the decisive-sounding one — “distance means a breakup, I’ll take it that way” — which sounds like self-respect and functions as a verdict.</p>
+
+          <h4>“What would you do without me?”</h4>
+          <p>This is rarely a request for a poem. It is a question about weight and fear, and it is usually asked by someone who is not doing well. The best answer says both parts: you would feel it, and you are not asking him to carry it. Total dependence frightens him; total independence tells him he was never needed.</p>
+
+          <h4>The direction question</h4>
+          <p>When he finally asks where this is going, the answer that scores answers the future and comes back to the present: a direction, no deadline, no pressure. “Whatever you want” is the one answer that fails in both modes of this game — it hands the whole decision over and calls it love.</p>
+
+          <div class="pull"><b>What the rank means here</b>S does not mean you always said the right thing. It means that in twenty ambiguous moments you kept telling the truth about yourself, and asked for what you needed without turning him into a suspect.</div>
+        </div>
+
+        <p class="muted">Both modes are fictional scenarios written for the game. They are not a licence to diagnose a real partner, and no quiz result should be used to win an argument or to pressure anyone.</p>
+      </section>
+
       <section id="scoring">
         <p class="kicker">The rules</p>
         <h2>How the affection score works</h2>
-        <p>Each stage starts at 50%. All five answers move the number, and a reply that drops it to 0 ends the stage on the spot. The points are not a moral score. They measure how much of three things an answer carries: <strong>the feeling</strong>, <strong>the request</strong>, and <strong>her room to answer</strong>.</p>
+        <p>Each stage starts at 50%. All five answers move the number, and a reply that drops it to 0 ends the stage on the spot. The points are not a moral score. They measure how much of three things an answer carries: <strong>the feeling</strong>, <strong>the request</strong>, and <strong>the other person’s room to answer</strong>. The same three parts decide the score in both modes — in <em>For Her</em> they measure a reply to a man who was vague, not a reply to a woman who was hurt.</p>
         <div class="tblWrap">
           <table class="sc">
             <thead><tr><th>Your answer</th><th>Points</th><th>What it signals</th></tr></thead>
@@ -486,7 +583,10 @@ h1,h2,h3,p{margin:0}
         <h2>Frequently asked</h2>
 
         <details class="faq"><summary>Is Love Survival Quiz free?</summary>
-          <p>Yes. All four stages, both languages and the guides are free. There is no account, no download and no paywall.</p></details>
+          <p>Yes. Both modes — <strong>For Him</strong> and <strong>For Her</strong> — all eight stages, both languages and the guides are free. There is no account, no download and no paywall.</p></details>
+
+        <details class="faq"><summary>Is there a version for women?</summary>
+          <p>Yes. Use the <strong>👩 For Her · Decode Him</strong> switch at the top of the game. It is a separate set of twenty questions: he says something vague or half-honest, and you pick the reply that reads what he actually means. The <strong>👨 For Him · Decode Her</strong> mode is the original version and works the same way.</p></details>
 
         <details class="faq"><summary>Is it based on real psychology?</summary>
           <p>The scenarios are original fiction, but the dynamics behind them are drawn from published research on attraction and couples' communication — the uncertainty effect in early attraction, bids for connection and repair attempts in conflict, and self-expansion in long-term relationships. It is a game, not a diagnostic test: no result here says anything certain about you or your relationship.</p></details>
@@ -523,7 +623,6 @@ h1,h2,h3,p{margin:0}
     </footer>
   </div>
 </div>
-
 <script>
 (function(){
 'use strict';
@@ -534,7 +633,7 @@ window.addEventListener('error', function(e){ window.__errs.push((e.message||'er
 window.addEventListener('unhandledrejection', function(e){ window.__errs.push('rejection:'+String(e.reason)); });
 
 /* ---------------- storage ---------------- */
-var LS = { lang:'lsq.lang', langv:'lsq.langv', mute:'lsq.mute', best:'lsq.best.' };
+var LS = { lang:'lsq.lang', langv:'lsq.langv', mute:'lsq.mute', best:'lsq.best.', mode:'lsq.mode' };
 var LANG_VER = '2';   /* bumped when English became the default */
 var store = {
   get: function(k, d){ try{ var v = localStorage.getItem(k); return v===null ? d : v; }catch(e){ return d; } },
@@ -554,13 +653,16 @@ function initialLang(){
 var T = {
   ko: {
     brand:'LOVE SURVIVAL', title:'연애 생존 퀴즈',
-    tagline:'다정한 말이 늘 정답은 아니다',
+    taglineHim:'다정한 말이 늘 정답은 아니다',
+    taglineHer:'그의 말과 속뜻은 다르다',
+    hintHim:'4스테이지 × 5문항 · 그녀의 말에서 진짜 속내를 고릅니다',
+    hintHer:'4스테이지 × 5문항 · 그의 애매한 말에서 속뜻을 고릅니다',
     meta:'4가지 상황 · 20문항 · 고난도',
     pick:'어느 상황부터 들어갈까',
     best:'최고 기록', noBest:'아직 기록 없음',
-    q:'5문항', her:'지은', you:'나', online:'온라인',
+    q:'5문항', her:'지은', him:'준', you:'나', online:'온라인',
     aff:'호감도', next:'다음', seeResult:'결과 보기',
-    noteTag:'심리 해설', typing:'지은 입력 중',
+    noteTag:'심리 해설', typing:'지은 입력 중', typingHim:'준 입력 중',
     again:'다시 하기', nextStage:'다음 스테이지', choose:'스테이지 선택',
     finalAff:'최종 호감도', bestNow:'새 최고 기록', goTitle:'연애 위기',
     picks:'내 선택 돌아보기',
@@ -568,13 +670,16 @@ var T = {
   },
   en: {
     brand:'LOVE SURVIVAL', title:'Love Survival Quiz',
-    tagline:'Warm words aren’t always the right answer.',
+    taglineHim:'Warm words aren’t always the right answer.',
+    taglineHer:'He says one thing. He means another.',
+    hintHim:'4 stages × 5 questions — pick the reply that reads her',
+    hintHer:'4 stages × 5 questions — pick the reply that reads him',
     meta:'4 stages · 20 questions · hard',
     pick:'Pick a situation',
     best:'Best', noBest:'No record yet',
-    q:'5 Qs', her:'Jieun', you:'Me', online:'online',
+    q:'5 Qs', her:'Jieun', him:'Jun', you:'Me', online:'online',
     aff:'Affection', next:'Next', seeResult:'See result',
-    noteTag:'WHY IT WORKS', typing:'Jieun is typing',
+    noteTag:'WHY IT WORKS', typing:'Jieun is typing', typingHim:'Jun is typing',
     again:'Play again', nextStage:'Next stage', choose:'Choose stage',
     finalAff:'Final affection', bestNow:'NEW BEST', goTitle:'IT’S OVER',
     picks:'Your choices',
@@ -591,6 +696,17 @@ var RANK_COPY = {
 var GO_COPY = {
   ko:['관계 파국','호감도 0%. 그녀의 마지막 카톡은 읽씹이다.'],
   en:['It’s Over','Affection 0%. Her last text left you on read.']
+};
+var RANK_COPY_HER = {
+  S:{ ko:['완벽한 독심','그의 말과 속뜻을 같이 읽었다. 그는 숨길 이유가 없어졌다.'], en:['Fluent in Him','You read the sentence and the man at once. He stopped needing to hide.'] },
+  A:{ ko:['안정권 여자친구','한 끗 아쉽지만, 그는 결국 너에게로 돌아온다.'], en:['Steady Partner','One line short, and he still comes back to you.'] },
+  B:{ ko:['반쯤 읽는 눈','함정에서 흔들렸다. 그의 말은 늘 두 겹이다.'], en:['Half a Read','The traps got you. His words always come in two layers.'] },
+  C:{ ko:['경고등 켜진 연애','지금은 괜찮아도, 한 번 어긋나면 크게 다친다.'], en:['Yellow Flag','Fine today, one wrong line from a crash.'] },
+  F:{ ko:['초보 독심술','말과 반대로 움직였다. 다시 읽어보자.'], en:['Rookie Reader','You played against his words. Read again.'] }
+};
+var GO_COPY_HER = {
+  ko:['관계 파국','호감도 0%. 그는 말없이 사라지고, 마지막 메시지는 읽씹으로 남았다.'],
+  en:['It’s Over','Affection 0%. He vanished quietly and left your last message on read.']
 };
 var RORDER = { S:0, A:1, B:2, C:3, F:4 };
 
@@ -886,12 +1002,320 @@ var ST = [
 }
 ];
 
+/* ---------------- For Her: decoding him ---------------- */
+var STHER = [
+{
+  id:'crush', icon:'☕',
+  ko:{n:'썸·데이트', s:'연락 텀 · 취소 · 정의 내리기'},
+  en:{n:'Crush & Date', s:'Reply gaps, cancellations, labels'},
+  qs:[
+    { ko:{ ctx:'썸 3주 차 · 이틀 만에 온 답장', msg:'아 미안 ㅋㅋ 요즘 진짜 정신없어', opts:[
+        {t:'바쁜 건 알겠어. 근데 이틀 비우면 나는 신경이 쓰여. 다음엔 바쁘면 “이따 연락할게” 한 줄만 주면 좋겠어.', d:20, r:'…응. 그렇게 할게. (그날 밤부터 답장이 빨라진다)', w:'감정 한 줄, 요청 한 줄. 비난 없이 기준을 세우면 그는 지킬 수 있는 것을 지킨다. 서운함을 삼키면 다음엔 두 배로 터진다.'},
+        {t:'괜찮아 ㅎㅎ 나도 요즘 정신없어서 ㅋㅋ', d:5, r:'고마워 ㅎㅎ (그리고 또 이틀이 지난다)', w:'이해는 되지만 그는 아무것도 배우지 못한다. 웃으면서 넘긴 서운함은 사라지지 않고 쌓인다.'},
+        {t:'아니야 나 괜찮아. 바쁜 게 어때, 신경 쓰지 마.', d:-15, r:'ㅋㅋ 역시 넌 이해심이 깊어.', w:'이해심으로 포장한 회피다. 자기 감정을 스스로 지우면 상대는 같은 일을 반복하고, 쌓인 것은 엉뚱한 날 터진다.'},
+        {t:'바쁜 건 알겠는데 솔직히 말해줘. 나 말고 다른 사람한테 연락하는 거야?', d:-30, r:'…그걸 왜 그렇게 생각해?', w:'질문이 아니라 심문이다. 서운함이 의심이 되는 순간 그는 해명할 사람이 되고, 대화는 재판이 된다.'}
+      ]},
+      en:{ ctx:'Week three · a reply that took two days', msg:'Sorry ㅋㅋ things have been crazy lately', opts:[
+        {t:'I get busy. But two days of silence gets to me. Next time, one line — “talk later” — before you disappear.', d:20, r:'…Okay. I will. (From that night his replies speed up.)', w:'One line of feeling, one line of request. Set the standard without blame and he keeps what he can keep.'},
+        {t:'It’s fine ㅎㅎ I’ve been swamped too ㅋㅋ', d:5, r:'Thanks ㅎㅎ (and another two days pass)', w:'Understanding, but he learns nothing. A hurt you smile through doesn’t vanish — it stacks.'},
+        {t:'No, I’m fine. Being busy is fine, don’t worry about it.', d:-15, r:'ㅋㅋ you’re so understanding.', w:'Avoidance in the costume of generosity. Erase your own feeling and he repeats it — until it lands somewhere you didn’t plan.'},
+        {t:'I get that you’re busy. Honestly though — are you texting someone else?', d:-30, r:'…why would you think that?', w:'That isn’t a question, it’s an interrogation. The moment hurt becomes suspicion he has to defend himself, and the conversation becomes a trial.'}
+      ]}
+    },
+    { ko:{ ctx:'세 번째 취소 · 약속 한 시간 전', msg:'미안… 오늘 좀 힘들어서. 다음에 볼까?', opts:[
+        {t:'두 번은 넘어갔는데 세 번째라서 말할게. 네가 힘든 건 괜찮아. 근데 계속 이러면 내가 우선순위에서 빠진 느낌이 들어. 준비되면 이번엔 네가 날 잡아줘.', d:20, r:'…미안. 그렇게 들었으면 진작 말하지 그랬어. 이번 주말은 내가 잡을게.', w:'사실, 감정의 뜻, 다음 행동을 한 번에 준다. 세 번까지 세고 나서 말하는 편이 매번 화내는 것보다 훨씬 무섭다.'},
+        {t:'아… 알겠어. 푹 쉬어. 다음에 보자.', d:5, r:'고마워 ㅠㅠ 진짜 미안해. (그리고 네 번째도 취소된다)', w:'배려는 맞지만 아무것도 달라지지 않는다. 그는 “괜찮다더라”로 기억한다.'},
+        {t:'어쩔 수 없지 ㅎㅎ 나도 그날 다른 약속 잡을게.', d:-15, r:'ㅇㅇ 그렇게 해.', w:'쿨한 척 보복하는 말. 그는 서운함 대신 무관심을 읽고, 다음엔 아예 말하지 않는다.'},
+        {t:'또? 그럼 나는 이제 약속 안 잡아. 준비되면 연락해.', d:-30, r:'(읽씹)', w:'지친 마음은 이해되지만 문을 닫고 통보했다. 조건을 걸면 그는 협상 대신 철수를 고른다.'}
+      ]},
+      en:{ ctx:'The third cancellation · one hour before', msg:'Sorry… I’m wiped today. Can we do next time?', opts:[
+        {t:'Two times I let it go, so I’ll say the third: being tired is fine, but if this keeps up I feel like I’m sliding down your list. When you’re ready, you pick the day.', d:20, r:'…Sorry. I wish you’d said that sooner. I’ll set up this weekend.', w:'Fact, meaning and next move in one breath. Counting to three and then speaking is far more frightening than getting angry every time.'},
+        {t:'Oh… okay. Get some rest. Next time.', d:5, r:'Thank you ㅠㅠ I’m really sorry. (And the fourth one gets cancelled too.)', w:'Kind, and nothing changes. He remembers that you said it was fine.'},
+        {t:'Can’t be helped ㅎㅎ I’ll make other plans that day.', d:-15, r:'ㅇㅇ do that.', w:'Revenge dressed as ease. He hears indifference instead of hurt, and next time he won’t say anything at all.'},
+        {t:'Again? Then I’m done making plans. Message me when you’re ready.', d:-30, r:'(leaves you on read)', w:'Your exhaustion is fair; shutting the door in a text isn’t. Put a condition on it and he chooses retreat over negotiation.'}
+      ]}
+    },
+    { ko:{ ctx:'두 번째 데이트 · 그가 폰만 본다', msg:'어? 응 회사 단톡방 ㅋㅋ', opts:[
+        {t:'폰 바빠 보이네. 잠깐 내려놓고 나 좀 봐줄래? 나는 오늘 네 얼굴 보려고 온 거야.', d:20, r:'(폰을 엎는다) 미안. 나 지금 여기 집중 안 하고 있었네.', w:'요구가 아니라 초대다. “폰 내려놔”가 아니라 “나를 봐달라”이므로 그는 공격받지 않고 행동을 바꾼다.'},
+        {t:'ㅋㅋ 그렇구나. 일 바쁘면 어쩔 수 없지.', d:5, r:'ㅇㅇ 조금만 ㅋㅋ (폰은 계속 켜져 있다)', w:'아무것도 요청하지 않았다. 데이트는 옆자리에서 따로 노는 시간이 된다.'},
+        {t:'(조용히, 웃으면서) 나는 그냥 조용히 있어볼게 ㅎㅎ', d:-15, r:'…왜, 기분 상했어?', w:'조용한 처벌은 말하지 않으므로 그는 이유를 알 수 없다. 그는 눈치를 보게 되고 데이트는 시험이 된다.'},
+        {t:'나랑 얘기하러 온 건데 그렇게 폰만 보면 무례한 거 알지? 누구랑 그렇게 급해?', d:-30, r:'…알았어, 미안. (폰은 내려놓지만 표정이 굳는다)', w:'맞는 말이지만 훈계가 된다. 논리로 이긴 자리에 남는 건 지켜진 예의뿐이고 온도는 사라진다.'}
+      ]},
+      en:{ ctx:'Second date · his eyes never leave his phone', msg:'Hm? Oh, it’s a work group chat ㅋㅋ', opts:[
+        {t:'You look busy in there. Put it down for a second and look at me — I came here to see your face.', d:20, r:'(Turns the phone face down) Sorry. I wasn’t really here, was I.', w:'An invitation, not a demand. “Look at me” instead of “put your phone down” — he changes without being accused.'},
+        {t:'ㅋㅋ I see. Work is work, I get it.', d:5, r:'ㅇㅇ just a minute ㅋㅋ (the phone stays on)', w:'You asked for nothing. The date becomes two people sitting next to each other, apart.'},
+        {t:'(quietly, smiling) I’ll just be quiet then ㅎㅎ', d:-15, r:'…why, did that bother you?', w:'A silent punishment says nothing, so he can’t learn the reason. He starts walking on eggshells, and the date becomes a test.'},
+        {t:'We came here to talk. Staring at your phone like that is rude — and who is so urgent?', d:-30, r:'…okay, sorry. (He puts it down, and his face closes.)', w:'True, and it’s a lecture. Winning the point leaves good manners in the room and takes the warmth out.'}
+      ]}
+    },
+    { ko:{ ctx:'썸 5주 차 · 그가 툭', msg:'우리 그냥 지금처럼 지내면 안 될까? 이름 붙이면 어색해질 것 같아.', opts:[
+        {t:'지금이 좋다는 건 나도 알아. 근데 이름이 없으면 나는 불안해. 나는 너를 사귀고 싶어. 그것도 좋고, 아니면 아니라고 말해줘. 애매하게 두는 건 나한테 너무 힘들어.', d:20, r:'…너무 세게 오는 것 같아서 피했어. 근데 그렇게 말하니까 내가 뭘 원하는지는 알겠다. 나도 사귀자.', w:'불안, 요청, 선택지를 한 번에 준다. 떠나는 사람은 확신이 없는 쪽이지, 정직한 쪽이 아니다.'},
+        {t:'그럴 수 있지 ㅎㅎ 어색해지면 안 되니까.', d:5, r:'ㅋㅋ 고마워 (그리고 그 뒤로도 애매하다)', w:'동의했지만 원하는 것을 말하지 않았다. 이름 없는 관계는 그가 아니어도 유지된다.'},
+        {t:'응 나도 그게 편해. 이름 같은 거 중요하지 않지.', d:-15, r:'ㅋㅋ 그치', w:'편하다고 말한 순간 그는 이 관계를 “기다려도 되는 것”으로 분류한다. 쿨한 척은 시계를 멈춘다.'},
+        {t:'그렇게 애매하게 굴 거면 나랑 보지 마.', d:-30, r:'…알았어. (연락이 끊긴다)', w:'마음을 지키려다 문을 부쉈다. 확신을 요구할 때도 문은 하나 열어둬야 하는데, 이 답은 철수만 허락한다.'}
+      ]},
+      en:{ ctx:'Week five · he says it out of nowhere', msg:'Can’t we just keep going like this? Putting a name on it feels like it’d make it awkward.', opts:[
+        {t:'I get that this is good. But without a name I feel unsafe. I want to be with you — properly. Say yes, or say no. Sitting in the maybe is too hard for me.', d:20, r:'…I avoided it because you felt like a lot. But hearing it like that, I know what I want. Let’s be together.', w:'Anxiety, request and an honest exit in one go. The person who leaves is the unsure one, not the honest one.'},
+        {t:'I get that ㅎㅎ we don’t want it to get weird.', d:5, r:'ㅋㅋ thanks (and nothing changes)', w:'You agreed and named nothing. A relationship without a name survives without him.'},
+        {t:'Yeah, I like it this way too. Names don’t matter.', d:-15, r:'ㅋㅋ right', w:'The moment you call it comfortable, he files this under “can wait.” Playing it cool stops the clock.'},
+        {t:'Then don’t see me if you’re going to keep it vague.', d:-30, r:'…okay. (No more messages.)', w:'Guarding your heart, you took down the door. Even a demand for certainty leaves one door open; this answer only permits retreat.'}
+      ]}
+    },
+    { ko:{ ctx:'데이트 중 · 그가 메뉴판을 보며', msg:'여기 원래 자주 왔는데, 전에 만나던 사람이랑. 파스타가 진짜 맛있어.', opts:[
+        {t:'그래? 그럼 오늘은 네가 추천해줘. 나는 네가 좋아하던 것도 좀 알고 싶어. 대신 다음 데이트 장소는 내가 고를게.', d:20, r:'ㅋㅋ 좋아, 오늘은 내가 고르는 날. (메뉴를 진짜 진지하게 고른다)', w:'과거를 심문하지 않고 현재로 가져온다. 다음 데이트 권한을 넘겨서 균형까지 맞춘다.'},
+        {t:'아 그래? 그랬구나 ㅎㅎ', d:5, r:'응. (메뉴를 넘긴다)', w:'아무 일도 없었다는 척했지만 알게 된 정보는 사라지지 않는다. 그는 그게 불편한지 아닌지 알 수 없다.'},
+        {t:'전에 만나던 사람 얘기는 굳이 안 해도 되는데 ㅎㅎ', d:-15, r:'ㅋㅋ 미안, 그런 뜻은 아니었어.', w:'솔직하게 말했지만 대화를 닫았다. 그가 왜 그 얘기를 했는지(자기가 아는 장소를 나누고 싶었다)는 끝까지 남는다.'},
+        {t:'자주 왔다면서 왜 그 사람 얘기를 지금 꺼내? 나는 그 사람 대타야?', d:-30, r:'…그렇게 생각했어? (조용해진다)', w:'상처는 이해되지만 질문이 고발이 되었다. 그는 다음부터 과거를 숨기고, 대신 성실한 거짓말을 배운다.'}
+      ]},
+      en:{ ctx:'On a date · he studies the menu', msg:'I used to come here a lot — with the person I dated before. The pasta is genuinely good.', opts:[
+        {t:'Yeah? Then you order for me today. I want to know what you liked. And next time I pick the place.', d:20, r:'ㅋㅋ deal, today’s my day. (He takes the menu very seriously.)', w:'Don’t interrogate the past — bring it into the present. Handing him the next date balances the scales too.'},
+        {t:'Oh, really? I see ㅎㅎ', d:5, r:'Yeah. (He passes the menu.)', w:'You acted like nothing happened; the information doesn’t undo itself. And he never learns whether it landed.'},
+        {t:'You don’t have to bring up your ex, though ㅎㅎ', d:-15, r:'ㅋㅋ sorry, that’s not what I meant.', w:'Honest, and it closes the subject. Why he mentioned it — wanting to share a place he knows — stays unsaid.'},
+        {t:'You came here a lot — so why bring her up now? Am I the stand-in?', d:-30, r:'…you think that? (He goes quiet.)', w:'The hurt is fair; the question became an accusation. From now on he hides his past and learns to be a well-behaved liar.'}
+      ]}
+    }
+  ]
+},
+{
+  id:'date', icon:'📱',
+  ko:{n:'카톡·갈등', s:'늦은 밤 연락 · 침묵 · “피곤해”'},
+  en:{n:'Text & Conflict', s:'Late-night texts, silence, “I’m tired”'},
+  qs:[
+    { ko:{ ctx:'연락은 늘 이 시간 · 새벽 1시', msg:'자? ㅋㅋ 뭐 해', opts:[
+        {t:'나도 안 자. 낮엔 연락하기 힘든 거지? 나는 밤에만 생각나는 사람이면 좀 서운해. 다음엔 낮에 “오늘 어땠어” 한 번만 물어봐줘.', d:20, r:'…미안, 낮엔 정신없어서. 근데 그렇게 말하니까 내가 이상한 것 같다.', w:'패턴을 짚되 사람을 비난하지 않는다. “야간용으로 본다”는 말을 직접 하지 않아도 그는 스스로 깨닫는다.'},
+        {t:'안 자 ㅋㅋ 그냥 누워 있었어. 너는?', d:5, r:'ㅋㅋ 나도. (대화는 늘 여기서 끝난다)', w:'대화는 되지만 패턴은 그대로다. 새벽에만 오는 대화는 친절하게 계속될 수 있다.'},
+        {t:'응 자려고. 너는 이 시간에만 생각나는 거야? ㅋㅋ', d:-15, r:'ㅋㅋ 그런 건 아니고 (답장이 불편해진다)', w:'서운함을 농담으로 덮으면 그는 웃고, 넘긴 감정은 그대로 남는다. 농담은 면죄부가 아니다.'},
+        {t:'새벽엔 연락하지 마. 낮에는 연락도 안 하면서.', d:-30, r:'…알았어. (그리고 한동안 연락이 없다)', w:'규칙을 세웠지만 관계를 닫았다. 맞는 말도 감정 없이 전달되면 통보가 된다.'}
+      ]},
+      en:{ ctx:'He only texts at this hour · 1 AM', msg:'You up? ㅋㅋ what are you doing', opts:[
+        {t:'I am. It’s hard for you to text during the day, right? But only being thought of at night stings. Next time, ask me how my day was — once, in daylight.', d:20, r:'…Sorry, work eats the day. Hearing it like that, I feel like the weird one.', w:'Name the pattern, not the man. He realizes it himself without ever hearing “you use me at night.”'},
+        {t:'Yeah ㅋㅋ just lying here. You?', d:5, r:'ㅋㅋ me too. (And it always ends there.)', w:'The conversation works; the pattern doesn’t move. A midnight-only chat can go on being kind for months.'},
+        {t:'About to sleep. Is this the only time I occur to you? ㅋㅋ', d:-15, r:'ㅋㅋ that’s not it (his replies get stiffer)', w:'Hurt under a joke: he laughs, and the hurt stays. A joke is a lid, not a pardon.'},
+        {t:'Don’t text me at dawn if you can’t text me during the day.', d:-30, r:'…okay. (And no messages for a while.)', w:'You made a rule and closed the relationship. Even the right sentence becomes an order when it arrives without feeling.'}
+      ]}
+    },
+    { ko:{ ctx:'싸운 지 사흘째 · 그의 마지막 카톡은 내 말을 읽고 끝났다', msg:'(연락 없음. 방금 그가 접속한 표시가 떴다가 사라진다)', opts:[
+        {t:'연락이 없어서 힘들었어. 아직 화난 것도 알겠어. 나는 끝내고 싶지 않아. 준비되면 얘기하자, 나는 기다릴게.', d:20, r:'(두 시간 뒤) 나도 끝내고 싶지 않아. 미안, 말이 안 나왔어.', w:'문은 열되 몰아붙이지 않는다. 그가 와야 할 자리를 남기고 지목하지 않으면, 돌아오는 것은 의무가 아니라 선택이 된다.'},
+        {t:'뭐 해. 나는 괜찮아.', d:5, r:'…응. 나도.', w:'대화는 되지만 아무것도 풀리지 않았다. “나는 괜찮아”는 그에게 “지금은 안 해도 되는구나”로 읽힌다.'},
+        {t:'나 화난 거 아니야. 신경 쓰지 마.', d:-15, r:'그래.', w:'화내지 않는 사람이 되려다 서운한 사람이 되었다. 감정을 지우면 그는 감정을 다루는 법을 배우지 못한다.'},
+        {t:'읽씹할 거면 나도 읽씹할게. 끝낼 생각이면 지금 말해.', d:-30, r:'(세 시간 뒤) 그런 걸 왜 끝이라고 해.', w:'먼저 이별을 꺼내는 방식으로 불안을 표현했다. 통보는 상대를 대화에서 밀어내고, 그는 방어만 준비한다.'}
+      ]},
+      en:{ ctx:'Day three of a fight · his last text stopped at reading yours', msg:'(Nothing. His “online” dot appears, then disappears.)', opts:[
+        {t:'The silence has been hard. I know you’re still angry. I don’t want to end this. When you’re ready, let’s talk — I’ll be here.', d:20, r:'(Two hours later) I don’t want to end it either. Sorry. I couldn’t find words.', w:'Open the door without pushing. Leave the place he has to walk to, unnamed, and what comes back is a choice rather than a duty.'},
+        {t:'What are you up to. I’m fine.', d:5, r:'…yeah. Me too.', w:'You talked and resolved nothing. “I’m fine” reads to him as “so I don’t have to do anything yet.”'},
+        {t:'I’m not angry. Don’t worry about it.', d:-15, r:'Okay.', w:'Trying to be the woman who never gets angry leaves you the one who’s hurt. Erase the feeling and he never learns to handle feelings.'},
+        {t:'If you’re going to leave me on read, I’ll do the same. If you want to end it, say it now.', d:-30, r:'(Three hours later) Why would that mean it’s over.', w:'You expressed anxiety by opening the breakup first. An ultimatum pushes him out of the conversation, and he arrives only with defenses.'}
+      ]}
+    },
+    { ko:{ ctx:'그에게 한 번 더 말하려는 밤', msg:'또 그 얘기야? 나 지금 진짜 피곤해. 나중에 하자.', opts:[
+        {t:'피곤한 건 알겠어. 그럼 지금은 안 해도 돼. 대신 내일 저녁 9시에 10분만 비워줘. 그때는 피곤하다는 말 말고 답을 듣고 싶어.', d:20, r:'…알았어. 내일 9시. (다음 날, 처음으로 끝까지 들었다)', w:'시간을 정하면 회피할 틈이 없어진다. “지금”이 아니라 “그때”를 요구하는 것이 핵심이다.'},
+        {t:'알겠어. 푹 쉬어. 나중에 얘기하자.', d:5, r:'ㅇㅇ 고마워 (그 “나중”은 오지 않는다)', w:'배려와 회피는 상대에게 같은 모양이다. 그는 이 대화를 무기한 연기한다.'},
+        {t:'미안, 내가 너무 자주 말했지. 그냥 내가 참을게.', d:-15, r:'ㅇㅇ 그게 낫겠다.', w:'참는 것은 해결이 아니다. 숙제를 자기 쪽으로 가져오면 그는 아무것도 하지 않아도 되는 관계를 배운다.'},
+        {t:'피곤한 건 나도 마찬가지야. 내 말은 그렇게 다뤄도 되는 거야?', d:-30, r:'지금 싸우자는 거야?', w:'맞는 말이지만 전쟁 선포다. 피로를 무기로 되돌리면 그는 대화를 싸움으로 분류하고 삼킨다.'}
+      ]},
+      en:{ ctx:'The night you try to bring it up once more', msg:'This again? I’m really wiped. Later, okay?', opts:[
+        {t:'I hear that you’re tired. Then not now. Instead, give me ten minutes tomorrow at nine — and that time I want an answer, not “I’m tired.”', d:20, r:'…okay. Tomorrow at nine. (The next day, for the first time, he listens to the end.)', w:'A time on the calendar leaves no room to dodge. The point is asking for “then” instead of “now.”'},
+        {t:'Okay. Get some rest. We’ll talk later.', d:5, r:'ㅇㅇ thanks (that later never comes)', w:'Care and avoidance look identical from the other side. He postpones the conversation indefinitely.'},
+        {t:'Sorry, I bring it up too much. I’ll just deal with it.', d:-15, r:'ㅇㅇ that’s better.', w:'Swallowing isn’t solving. Take the homework back onto yourself and he learns a relationship where he does nothing.'},
+        {t:'I’m tired too. Is this how you get to treat what I say?', d:-30, r:'Are we fighting now?', w:'True and it’s a declaration of war. Throw fatigue back as a weapon and he files the conversation under “fight” and swallows it.'}
+      ]}
+    },
+    { ko:{ ctx:'서운함을 꺼냈더니 · 그가 웃으며', msg:'ㅋㅋㅋ 이걸로 그렇게까지 생각해? 너 좀 예민한 거 아냐?', opts:[
+        {t:'웃음으로 넘기면 나는 내가 이상한 사람이 된 기분이야. 예민한 게 아니라 이게 나한테 중요했어. 지금은 설명 말고, 한 번만 들어줘.', d:20, r:'(웃음을 멈춘다) …그건 미안. 예민하다는 말은 그냥 방어였어.', w:'그의 농담에 맞서 “내 감정은 이상하지 않다”를 지킨다. 이유를 묻지 않고 들어달라고 요청해서 그도 물러설 수 있다.'},
+        {t:'하하 그런가? 내가 너무 예민했나 봐.', d:5, r:'ㅇㅇ 그런가 봐 ㅋㅋ', w:'즉시 자기 탓으로 돌렸다. 한 번 이렇게 물러나면 그는 같은 방식으로 계속 이긴다.'},
+        {t:'아니야, 그냥 없던 걸로 하자.', d:-15, r:'ㅇㅇ 그럼 (대화가 거기서 끝난다)', w:'내용을 지웠으니 감정도 지워진 것 같지만, 지워지지 않은 것은 다음 화에 나온다.'},
+        {t:'예민하다는 말 하지 마. 너는 내 감정을 존중하지 않아.', d:-30, r:'…알았어, 존중할게. (이후로 아무 얘기도 하지 않는다)', w:'정당한 요구지만 일반화된 고발은 그를 침묵시킨다. 침묵은 존중과 구별하기 어렵고, 요청은 구체적이어야 한다.'}
+      ]},
+      en:{ ctx:'You raised something · he laughs', msg:'ㅋㅋㅋ you thought about it that much? Aren’t you a little sensitive?', opts:[
+        {t:'When you laugh it off, I end up feeling like the strange one. I’m not sensitive — this mattered to me. Don’t explain it, just hear it once.', d:20, r:'(stops laughing) …that was unfair. “Sensitive” was just my defense.', w:'Against his joke you keep one fact intact: your feeling isn’t abnormal. Asking to be heard rather than explained to lets him step back without losing face.'},
+        {t:'Haha, maybe? I must be too sensitive.', d:5, r:'ㅇㅇ probably ㅋㅋ', w:'You took the blame instantly. Retreat once like this and he keeps winning the same way.'},
+        {t:'No, forget it. It’s nothing.', d:-15, r:'ㅇㅇ okay (and the conversation ends)', w:'Delete the content and the feeling seems deleted too — the part that isn’t comes out in the next fight.'},
+        {t:'Don’t call me sensitive. You don’t respect my feelings.', d:-30, r:'…okay. I’ll respect them. (He doesn’t bring anything up again.)', w:'A fair demand delivered as a general indictment silences him. Silence is hard to tell from respect — requests have to be specific.'}
+      ]}
+    },
+    { ko:{ ctx:'친구 모임에서 돌아온 밤 · 그가 툭', msg:'준호 여자친구는 진짜 쿨하더라. 너는 좀 예민한 편인 것 같아.', opts:[
+        {t:'그 사람은 그 사람이고 나는 나야. 예민하다는 말은 내 감정을 문제로 만드는 말이야. 나는 내 감정은 계속 설명할 거고, 너도 네 감정은 설명해줘. 그게 공평하지?', d:20, r:'…늦게 말해서 미안. 비교한 건 실수였어.', w:'비교에 화내지 않고 규칙을 제안한다. 감정을 문제로 만들지 말자는 요청은 그를 공격하지 않으면서 기준을 세운다.'},
+        {t:'그런가? 나도 좀 쿨해지려고 노력할게.', d:5, r:'ㅇㅇ 그러면 좋겠다.', w:'비교를 받아들였다. 노력하겠다는 말은 그에게 개선으로 읽히고, 원래 말은 아무 일도 없던 것이 된다.'},
+        {t:'그 사람이 그렇게 좋으면 걔랑 만나지 그래.', d:-15, r:'ㅋㅋ 왜 이렇게 예민해.', w:'비꼬는 말로 상처를 전하면 그는 메시지 대신 화를 본다. 예민하다는 판정은 더 굳는다.'},
+        {t:'너는 왜 남의 여자랑 나를 비교해? 그런 사람이랑은 나는 못 만나.', d:-30, r:'…그렇게까지?', w:'비교는 확실히 상처지만 마지막 문장이 협박이 되면서 대화가 끝난다. 기준을 세우는 것과 문을 걸어 잠그는 것은 다르다.'}
+      ]},
+      en:{ ctx:'Back from a friends’ meetup · he says it lightly', msg:'Junho’s girlfriend is really chill. You’re kind of on the sensitive side, aren’t you.', opts:[
+        {t:'She’s her and I’m me. “Sensitive” is a word that turns my feelings into a problem. I’ll keep explaining mine — you explain yours. That’s fair, isn’t it?', d:20, r:'…sorry I said it that late. The comparison was a mistake.', w:'You don’t rage at the comparison; you propose a rule. Asking that feelings not be made into problems sets a standard without attacking him.'},
+        {t:'Am I? I’ll try to be more chill.', d:5, r:'ㅇㅇ that’d be good.', w:'You accepted the comparison. “I’ll try” reads to him as improvement, and his sentence never happened.'},
+        {t:'If she’s that great, date her.', d:-15, r:'ㅋㅋ why so sensitive.', w:'Sarcasm delivers the wound and he only sees the anger. The word “sensitive” sets harder.'},
+        {t:'Why compare me to another man’s girlfriend? I can’t be with someone who thinks like that.', d:-30, r:'…that far?', w:'The comparison hurt, yes — and the last sentence is a threat, which ends the conversation. Setting a standard and locking the door aren’t the same thing.'}
+      ]}
+    }
+  ]
+},
+{
+  id:'fight', icon:'🌒',
+  ko:{n:'위기·권태', s:'설렘 · 다른 사람 · 무기한 주말'},
+  en:{n:'Crisis & Rut', s:'Fading spark, someone new, endless weekends'},
+  qs:[
+    { ko:{ ctx:'2년 차 · 같은 카페 · 그가 물잔을 돌리며', msg:'너랑 있으면 편한데… 요즘 설렘이 없는 것 같아. 솔직히 말하는 거야.', opts:[
+        {t:'솔직하게 말해줘서 고마워. 나도 비슷하게 느껴. 편한 건 남기고 설렘은 우리가 다시 만들어보자. 이번 주말에 한 번도 안 해본 걸 해보고, 이번엔 내가 계획할게.', d:20, r:'…그렇게 말할 줄은 몰랐어. 응, 나도 준비할게.', w:'인정과 주도권. 권태를 고백으로 받고 초대장으로 돌려준다. 설렘은 감정보다 일정에서 되살아난다.'},
+        {t:'그런 것 같아? 우리 좀 노력해볼까.', d:5, r:'ㅇㅇ (그리고 그 주말에도 아무 계획이 없다)', w:'방향은 맞지만 주인이 없다. 노력은 공동 과제가 되면 아무도 하지 않는다.'},
+        {t:'미안, 나 요즘 너무 무심했지. 내가 더 잘할게.', d:-15, r:'그런 뜻은 아니었는데… 고마워.', w:'반성문은 그를 심판자로 만든다. 그는 원망하는 사람 앞에서 계속 죄를 찾게 된다.'},
+        {t:'그럼 다른 사람을 찾아봐. 나는 설렘 만들려고 만나는 거 아니야.', d:-30, r:'…싸우자는 거야?', w:'자존심을 지키려다 그가 한 말에 벌을 준 셈이다. 권태 고백은 대개 관계를 살리려는 마지막 카드다.'}
+      ]},
+      en:{ ctx:'Year two · the same café · he turns his glass', msg:'It’s easy with you, but… the spark’s gone lately. I’m being honest.', opts:[
+        {t:'Thank you for saying it. I feel it too. Let’s keep the easy and rebuild the spark — this weekend let’s do something we’ve never done, and I’ll plan it.', d:20, r:'…I didn’t expect that. Okay. I’ll show up ready.', w:'Admission plus ownership. Take boredom as a confession and hand back an invitation; sparks return through plans more than through feelings.'},
+        {t:'You think so? Should we try harder?', d:5, r:'ㅇㅇ (and that weekend has no plan either)', w:'Right direction, no owner. When “try” belongs to both, nobody does it.'},
+        {t:'Sorry, I’ve been thoughtless. I’ll do better.', d:-15, r:'That’s not what I meant… thank you.', w:'A self-report makes him the judge. In front of someone keeping score he keeps finding himself guilty.'},
+        {t:'Then find someone else. I’m not here to manufacture sparks.', d:-30, r:'…are we fighting now?', w:'Guarding your pride, you punished him for telling you the truth. A confession of boredom is usually a last try at saving it.'}
+      ]}
+    },
+    { ko:{ ctx:'그의 새 카톡 · 요즘 자주 하는 말', msg:'요즘 신입이랑 얘기하는 게 재밌어. 나랑 코드가 맞는 것 같아.', opts:[
+        {t:'재밌는 사람이 생기면 좋은 거지. 다만 그 얘기를 들으면 나는 신경이 쓰여. 내가 예민해서가 아니라 우리가 좀 멀어진 것 같아서라면, 우리 얘기부터 하는 게 좋겠어.', d:20, r:'…그렇게 말할 줄은 몰랐어. 그리고 네 말이 맞아, 우리 요즘 얘기가 없었어.', w:'질투로 받지 않고 우리 거리 문제로 되돌린다. 사람을 지목하지 않으므로 그는 방어할 필요를 못 느낀다.'},
+        {t:'아 그래? 좋은 사람인가 보네 ㅎㅎ', d:5, r:'ㅇㅇ 편하고 재밌어. (그 얘기가 더 자주 나온다)', w:'평온함은 좋지만 아무것도 말하지 않았다. 그는 “신경 안 쓴다”를 확인하고 더 자주 말한다.'},
+        {t:'그 사람이 좋아? 나는 좋은 게 아니라 신경 쓰여.', d:-15, r:'뭐 하러 그렇게까지. (그러고도 그 얘기는 계속된다)', w:'솔직한 것 같지만 그를 방어로 밀어낸다. 서운함이 먼저 나오면 그는 사람을 지키고 대화는 끝난다.'},
+        {t:'그 신입이랑 지금 우리 상황을 비교해볼까? 그 사람이 언제까지 재밌을 것 같아?', d:-30, r:'…그렇게 말하면 나는 숨기게 돼.', w:'정곡이지만 위협이다. 숨길 수밖에 없게 만들면 그는 숨기고, 그게 더 나쁜 결과를 만든다.'}
+      ]},
+      en:{ ctx:'His new text · something he keeps saying lately', msg:'Talking to the new hire is fun these days. Feels like we’re on the same wavelength.', opts:[
+        {t:'It’s good that you have someone fun to talk to. But hearing about her gets to me — not because I’m sensitive; if we’ve drifted, let’s talk about us first.', d:20, r:'…I didn’t expect you to say it like that. And you’re right — we haven’t talked about us in a while.', w:'You don’t take it as jealousy; you route it back to the distance between you. With no name to defend, he has nothing to defend.'},
+        {t:'Oh yeah? She must be nice ㅎㅎ', d:5, r:'ㅇㅇ she’s easy to talk to. (He mentions her more.)', w:'Calm is fine; saying nothing isn’t. He confirms you don’t mind and keeps going.'},
+        {t:'Do you like her? Because I don’t like this — I mind it.', d:-15, r:'Why does it have to be that serious. (And the topic continues.)', w:'Honest on the surface, it pushes him into defense. When hurt speaks first, he protects the person and the conversation ends.'},
+        {t:'Should I compare her to where we are? How long do you think she’ll stay fun?', d:-30, r:'…say that and I start hiding things.', w:'Bullseye, and a threat. Make hiding the only option and he hides — which is worse for everyone.'}
+      ]}
+    },
+    { ko:{ ctx:'두 달째 · 금요일마다 오는 같은 문자', msg:'이번 주말은 친구들 만나야 해서. 다음에 볼까?', opts:[
+        {t:'이번 주말은 그렇구나. 근데 두 달 동안 매주 이러니까 나는 이 관계가 접히고 있는 것 같아. 다음 주말 저녁은 네가 정해서 알려줘. 연락 오면 나는 바로 비울게.', d:20, r:'…그렇게 심하게 느꼈어? 내가 다음 주말로 잡을게. (그리고 그 주말, 진짜 만난다)', w:'한 번은 넘기고 두 번은 묻는다. 관찰과 요청을 함께 주면 그는 현실을 인정하고, 날짜를 정하는 쪽이 되어 움직인다.'},
+        {t:'응, 편하게 놀아. 다음에 보자.', d:5, r:'ㅇㅇ 고마워 (두 달이 두 달 더 된다)', w:'한 번의 양보는 배려, 계속되는 양보는 계약이다. 그는 같은 말을 계속 써도 된다는 것을 배운다.'},
+        {t:'어쩔 수 없지. 나도 내 주말은 채워야겠다.', d:-15, r:'ㅇㅇ 그렇게 해.', w:'쿨한 척 격리한다. 그는 상처를 못 읽고 이 사람은 괜찮은 사람이 되어서, 대화의 창이 닫힌다.'},
+        {t:'친구들이 중요하면 나는 빼. 이번에 못 보면 나도 안 볼 거야.', d:-30, r:'(읽씹)', w:'보복은 위협과 같다. 그는 정리할 사람으로 확정하고, 도망치는 결정을 대신 해준다.'}
+      ]},
+      en:{ ctx:'Two months · the same text every Friday', msg:'I’ve got to see my friends this weekend. Can we do next time?', opts:[
+        {t:'Okay, this weekend. But it’s been every weekend for two months and it feels like this is folding up. You pick next Saturday evening — I’ll keep it clear.', d:20, r:'…you felt it that badly? I’ll take next weekend. (And that weekend, he shows up.)', w:'Let one go, question the second. Observation plus a request makes him face it — and the one who sets the date is the one who moves.'},
+        {t:'Sure, have fun. Next time.', d:5, r:'ㅇㅇ thanks (and two months become four)', w:'One concession is kindness; a permanent one is a contract. He learns the same sentence always works.'},
+        {t:'Can’t be helped. I’ll fill my weekends too.', d:-15, r:'ㅇㅇ do that.', w:'Cool-sounding isolation. He can’t read the hurt, you become the one who’s fine, and the window closes.'},
+        {t:'If your friends matter more, leave me out. If you can’t see me this time, I won’t see you either.', d:-30, r:'(leaves you on read)', w:'Revenge is a threat. He files you as the person to wind down and you make the leaving decision for him.'}
+      ]}
+    },
+    { ko:{ ctx:'우리 사이를 물었더니 · 그가 한숨을 쉬며', msg:'네가 너무 예민해서 그래. 나는 그냥 지금처럼만 하면 좋겠어.', opts:[
+        {t:'지금처럼이 좋은 건 나도 좋아. 근데 예민하다는 말은 내가 한 얘기를 안 들어도 된다는 뜻이야. 나는 답을 강요하는 게 아니라 중요하다는 것만 알아줬으면 해.', d:20, r:'…미안. 그건 내가 도망친 말이었어.', w:'반박하지 않고 번역했다. 감정 라벨을 무효로 만드는 가장 안전한 방법은 “그건 도망친 말이야”라고 붙이는 것이다.'},
+        {t:'미안, 내가 너무 민감했나 봐.', d:5, r:'ㅇㅇ (그리고 문제는 그대로 남는다)', w:'즉시 자기 탓. 더 예민해질수록 그는 더 방어할 것이고, 이 패턴은 굳는다.'},
+        {t:'예민한 건 나도 알겠어. 너도 좀 이해해줘.', d:-15, r:'나도 이해하니까 지금 이렇게 말하는 거야.', w:'자기 인정이 먼저 나오면 그의 말은 인정된 것이 되고 요청은 남지 않는다.'},
+        {t:'예민하다는 말 하지 마. 그럴 거면 나랑 얘기하지 마.', d:-30, r:'…그만하자.', w:'울타리를 쳤지만 그 너머에 대화는 없다. 그가 방어하려는 것인지 돌아오려는 것인지 알 수 없게 된다.'}
+      ]},
+      en:{ ctx:'You asked about the two of you · he sighs', msg:'You’re just too sensitive. I’d be happy if we kept things as they are.', opts:[
+        {t:'I like things as they are too. But “sensitive” means you don’t have to hear what I said. I’m not demanding an answer — I want you to know this matters.', d:20, r:'…sorry. That was me running away in a word.', w:'You didn’t argue, you translated. The safest way to void a label is to name it: that was you running.'},
+        {t:'Sorry, I must be too sensitive.', d:5, r:'ㅇㅇ (and the problem stays exactly where it was)', w:'Blame yourself instantly and he argues more each time you get more sensitive. The pattern sets.'},
+        {t:'I know I’m sensitive. Try to understand me a little too.', d:-15, r:'I do understand — that’s why I’m saying this.', w:'Lead with your own admission and his sentence is validated while your request disappears.'},
+        {t:'Don’t call me sensitive. If that’s how it is, don’t talk to me.', d:-30, r:'…let’s stop then.', w:'A fence, and nothing beyond it. He can’t tell whether he’s defending himself or coming back.'}
+      ]}
+    },
+    { ko:{ ctx:'그의 집 앞 · 그가 인사를 피하며', msg:'우리… 좀 어떻게 되는 거야? 나는 잘 모르겠어.', opts:[
+        {t:'모르겠다는 말이 제일 정직한 것 같아. 나도 모르겠어. 다만 나는 너와 계속 만나고 싶어. 그것만 알아줘. 나머지는 같이 천천히 찾자.', d:20, r:'…그 한마디면 됐어. 나는 요즘 내가 잘하고 있는지 계속 생각했어.', w:'모름은 끝이 아니다. 확신을 남기고 방법을 함께 두면 그는 불안이 아니라 안도를 경험한다.'},
+        {t:'나도 모르겠어. 지금 그냥 만나는 거지.', d:5, r:'ㅇㅇ (대화가 흐려진다)', w:'정직하지만 방향이 없다. 두 사람이 같은 불안에 같은 답을 했다.'},
+        {t:'내가 뭘 잘못했는지 알려줄래? 그건 내가 고칠 수 있어.', d:-15, r:'…네 잘못이 아니야.', w:'다 고치겠다는 말은 그를 심판관으로 만든다. 그는 원인을 지목해야 하는 사람이 된다.'},
+        {t:'모르겠으면 지금 정해. 여기서 애매하면 나도 이제 안 볼 거야.', d:-30, r:'…그래. 미안. (그가 돌아서고, 문이 닫힌다)', w:'최후통첩은 확신을 받아낸 것처럼 보이지만 그가 갇히는 결정이다. 확신은 협박으로 나오지 않는다.'}
+      ]},
+      en:{ ctx:'Outside his door · he avoids your eyes', msg:'Are we… where is this going? I don’t know.', opts:[
+        {t:'“I don’t know” is probably the most honest thing you’ve said. I don’t know either. But I do want to keep seeing you — know that much. The rest we find slowly.', d:20, r:'…that one line was enough. I’ve been wondering all week whether I’m doing this right.', w:'Not knowing isn’t the end. Leave certainty in the room and keep the method shared, and he feels relief instead of dread.'},
+        {t:'I don’t know either. We’re just seeing each other, aren’t we.', d:5, r:'ㅇㅇ (the conversation blurs out)', w:'Honest, directionless. Two people answered the same anxiety with the same shrug.'},
+        {t:'Tell me what I did wrong — I can fix it.', d:-15, r:'…it’s not you.', w:'“I’ll fix anything” makes him the judge and turns him into a man who has to name a culprit.'},
+        {t:'Then decide now. If it’s this vague, I’m done.', d:-30, r:'…okay. Sorry. (He turns, and the door closes.)', w:'An ultimatum looks like it won certainty; it’s a decision he’s trapped into. Certainty doesn’t come out of a threat.'}
+      ]}
+    }
+  ]
+},
+{
+  id:'rut', icon:'🤍',
+  ko:{n:'진심', s:'그의 마지막 말들'},
+  en:{n:'Real Talk', s:'The last things he says'},
+  qs:[
+    { ko:{ ctx:'2년 반 · 일요일 저녁 · 그가 TV를 끄며', msg:'나 요즘 내 감정을 잘 모르겠어. 너와 좀 거리를 두면 내가 어떤지 알 수 있을 것 같아.', opts:[
+        {t:'쉬운 말이 아니라는 건 알아. 거리는 내가 정해줄 수 없어. 네가 필요한 시간이면 나는 기다릴게. 다만 나를 지우는 시간은 아니었으면 해. 다시 얘기할 날짜만 하나 정해줘.', d:20, r:'…한 달. 한 달 뒤에 다시 얘기하자. 그렇게 말해주니까 숨 쉬겠다.', w:'시간을 주는 것과 잊히는 것은 다르다. 날짜 하나를 요청한 것으로 그는 붙잡히지 않은 채 남고, 이별의 빈자리가 예약된다.'},
+        {t:'응… 천천히 생각해봐.', d:5, r:'ㅇㅇ 고마워.', w:'어른스러운 답이지만 그는 어떻게 되어도 된다는 것을 안다. 시간은 주되 조건이 없다.'},
+        {t:'알겠어. 나도 이제 어리광 안 부릴게.', d:-15, r:'…그런 뜻은 아니야.', w:'자기 탓으로 포장하면 그는 죄책감을 느끼고, 죄책감은 사람을 멀어지게 만든다.'},
+        {t:'거리 두자는 말은 정리하자는 뜻이지. 그렇게 이해할게. 수고했어.', d:-30, r:'(한참 뒤) …그렇게 정해줘서 고마워.', w:'먼저 문을 닫아 자존심을 지켰지만 그는 결론을 받아들였다. 이별을 대신 선언하는 일은 대개 이별을 앞당긴다.'}
+      ]},
+      en:{ ctx:'Two and a half years · Sunday evening · he turns off the TV', msg:'I can’t figure out how I feel lately. If we kept some distance, I think I could tell.', opts:[
+        {t:'I know that wasn’t easy to say. I can’t set the distance for you — if you need the time, I’ll wait. Just not time where I’m erased. Give me one date to talk again.', d:20, r:'…a month. Let’s talk again in a month. Saying it like that, I can breathe.', w:'Giving time and being forgotten are different things. One request for a date keeps him unheld yet present, and books the empty chair in advance.'},
+        {t:'Okay… take your time.', d:5, r:'ㅇㅇ thanks.', w:'A grown-up answer that tells him whatever he does is acceptable. Time, with no terms.'},
+        {t:'Okay. I’ll stop being childish too.', d:-15, r:'That’s not what I meant…', w:'Dressed as self-blame, it hands him guilt — and guilt moves people away faster than anger.'},
+        {t:'Distance means a breakup. I’ll take it that way. Take care.', d:-30, r:'(much later) …thanks for deciding for me.', w:'You closed the door first and kept your pride; he accepted the conclusion. Declaring the breakup for him usually brings it sooner.'}
+      ]}
+    },
+    { ko:{ ctx:'새벽 · 그가 천장을 보고', msg:'너는 나 없으면 어떻게 될 것 같아?', opts:[
+        {t:'한동안 아무것도 못 할 거야. 근데 너는 그런 걸 확인하려고 물었을 것 같진 않아. 무슨 일 있어?', d:20, r:'(한참 뒤) …나 요즘 잘하는 게 없는 것 같아. 너한테도.', w:'질문 뒤의 질문을 읽는다. 이 말은 대개 “나는 너에게 충분한가”가 아니라 “나는 지금 무너져 있다”다.'},
+        {t:'음… 아무것도 못 할 것 같아.', d:5, r:'…응. (다시 천장을 본다)', w:'정직하지만 그는 자기 질문을 확인받고 끝냈다. 그가 필요했던 건 대답이 아니라 문이었다.'},
+        {t:'그런 말 하지 마. 나는 너 없으면 안 돼.', d:-15, r:'…그렇게 말하면 더 무서워.', w:'사랑처럼 들리지만 그는 부담을 받는다. 의존을 고백하면 상대는 떠날 자유를 잃는다.'},
+        {t:'그게 왜 궁금해? 뭘 확인하고 싶은 거야?', d:-30, r:'그냥 물어본 거야.', w:'되묻는 순간 그는 조사 대상이 된다. 답하기 싫은 질문에 그는 입을 닫고, 그가 물은 것은 사라진다.'}
+      ]},
+      en:{ ctx:'3 AM · he stares at the ceiling', msg:'What would you do without me?', opts:[
+        {t:'Fall apart for a while. But I don’t think that’s why you asked. What’s going on?', d:20, r:'(a long pause) …I feel like I’m not good at anything lately. Not even at you.', w:'Read the question behind the question. It rarely asks “am I enough for you” — it says “I’m falling apart.”'},
+        {t:'Hm… I don’t think I’d function.', d:5, r:'…yeah. (He goes back to the ceiling.)', w:'Honest, and he got his question confirmed and closed. What he needed wasn’t an answer; it was a door.'},
+        {t:'Don’t say that. I can’t do anything without you.', d:-15, r:'…that makes it scarier.', w:'It sounds like love; it lands as weight. Confess dependence and you take away the other person’s freedom to leave.'},
+        {t:'Why do you want to know? What are you checking?', d:-30, r:'I just asked.', w:'The moment you ask back, he’s under examination. He closes his mouth on a question he didn’t want answered — and what he asked disappears.'}
+      ]}
+    },
+    { ko:{ ctx:'그의 집 · 그가 폰을 내려놓고', msg:'솔직히 말하면, 전 여자친구한테 연락이 왔어. 나도 좀 흔들렸어. 말하는 게 맞는 것 같아서.', opts:[
+        {t:'말해줘서 고마워. 흔들린 걸 숨기지 않은 건 인정할게. 다만 나는 지금 불안해. 그 사람과 무슨 얘기를 했는지, 그리고 네가 지금 뭘 원하는지 나는 알고 싶어.', d:20, r:'…전화로 두 번 얘기했어. 그리고 지금 내가 원하는 건 너야. 이렇게 말하는 게 어려웠어.', w:'정직을 보상하고, 대신 정보와 결론을 요청한다. 침묵을 요구하면 그는 숨기고, 이해한다고만 하면 그는 정직을 소비한다.'},
+        {t:'아… 그렇구나. 말해줘서 고마워.', d:5, r:'ㅇㅇ (그는 이 대화가 무사히 끝났다고 배운다)', w:'관대함은 좋지만 아무것도 묻지 않았다. 그는 정직의 비용이 없음을 배우고, 다음엔 조금 더 흔들린다.'},
+        {t:'흔들렸으면 그쪽으로 가도 돼. 나는 괜찮아.', d:-15, r:'…내가 그러길 바라는 거야?', w:'“괜찮아”는 가장 무거운 시험이다. 그는 허락을 받은 것으로 읽고, 관계는 거기서 조용히 끝난다.'},
+        {t:'연락을 왜 받아. 그 사람이랑 뭐 한 거야? 폰 보여줘.', d:-30, r:'…역시 말 안 하는 게 나았네.', w:'정직을 보고했더니 심문이 왔다. 이 한 번의 경험으로 그는 다시는 솔직하지 않는다.'}
+      ]},
+      en:{ ctx:'His place · he puts his phone down', msg:'Honestly — my ex got in touch. I wavered a bit. I thought I should tell you.', opts:[
+        {t:'Thank you for telling me. Wavering and saying it instead of hiding it counts for something. But I’m scared. What did you two talk about — and what do you want now?', d:20, r:'…we talked on the phone twice. And what I want right now is you. That was hard to say.', w:'Reward the honesty, then ask for specifics and a conclusion. Demand silence and he hides; only understand him and he spends the honesty for free.'},
+        {t:'Oh… I see. Thanks for telling me.', d:5, r:'ㅇㅇ (he learns this conversation ends safely)', w:'Generous, and you asked nothing. He learns honesty costs nothing, and next time he wavers a little further.'},
+        {t:'If you wavered, go to her. I’m fine.', d:-15, r:'…is that what you want me to do?', w:'“I’m fine” is the heaviest test there is. He hears permission, and the relationship quietly ends there.'},
+        {t:'Why did you answer her? What did you do with her? Show me your phone.', d:-30, r:'…should’ve kept it to myself.', w:'He reported honestly and got interrogated. One experience like that and he never tells you anything again.'}
+      ]}
+    },
+    { ko:{ ctx:'그의 생일 다음 날 · 그가 문득', msg:'나는 너한테 어떤 사람이야? 솔직하게. 좋은 말 말고.', opts:[
+        {t:'솔직히 말하면, 요즘 너는 나를 좀 혼자 두는 것 같아. 그래도 나는 네 옆이 제일 편해. 그 두 개가 동시에 맞는 말이야.', d:20, r:'…나 요즘 내가 뭘 해도 부족한 사람이 된 것 같았어. 근데 그렇게 들으니까 숨 쉬겠다.', w:'좋은 말과 사실을 섞으면 신뢰가 생긴다. 칭찬만 하면 그는 자기 눈을 못 믿고, 지적만 하면 자기 얘기를 못 한다.'},
+        {t:'좋은 사람이지. 나는 너랑 있으면 편해.', d:5, r:'ㅇㅇ 다행이다.', w:'편안한 답이지만 그가 물은 건 평가가 아니라 눈높이다. “편하다”는 “네가 어떤지는 안 궁금하다”로 끝날 수 있다.'},
+        {t:'나는 네가 다 좋아. 단점은 하나도 없어.', d:-15, r:'(웃음) 거짓말은 아니지?', w:'완벽한 칭찬은 신뢰를 주지 않는다. 그는 자기를 아는 사람이 없다고 느낀다.'},
+        {t:'그런 걸 왜 물어? 나는 항상 솔직한데.', d:-30, r:'…그렇지. 미안.', w:'질문을 물에 빠뜨렸다. 솔직함을 자랑하면 그는 다시 묻지 않고, 여기서부터 진짜 대화는 없다.'}
+      ]},
+      en:{ ctx:'The day after his birthday · he asks out of nowhere', msg:'What kind of person am I to you? Honestly. Not the nice answer.', opts:[
+        {t:'Honestly — lately you leave me on my own a bit. And still, next to you is the easiest place I know. Both of those are true.', d:20, r:'…lately I felt like I was falling short no matter what I did. Hearing it like that, I can breathe.', w:'Mix the good word with a true one and trust appears. Praise alone makes him distrust his own eyes; correction alone means he never gets to speak.'},
+        {t:'A good person. I’m comfortable with you.', d:5, r:'ㅇㅇ glad to hear it.', w:'Comfortable, but he asked for a measure, not a rating. “Comfortable” can end as “I’m not curious who you are.”'},
+        {t:'I like everything about you. Not one flaw.', d:-15, r:'(laughs) you’re not lying?', w:'Perfect praise builds no trust. He concludes that nobody knows him.'},
+        {t:'Why are you asking that? I’m always honest with you.', d:-30, r:'…right. Sorry.', w:'You drowned the question. Boast of honesty and he won’t ask again — and the real conversation never starts.'}
+      ]}
+    },
+    { ko:{ ctx:'그가 보낸 긴 문자 · 새벽 2시', msg:'나 요즘 너랑 내가 어디까지 왔는지 생각했어. 너는 나랑 어디까지 가고 싶어? 솔직하게, 어렵게 말하지 말고.', opts:[
+        {t:'나는 결혼까지 생각해. 지금 당장이 아니고, 네가 그 방향인지 먼저 알고 싶어. 어렵게 말하지 말라길래 그냥 이렇게 말하는 거야.', d:20, r:'(한참 뒤) …나도 같은 생각이야. 이렇게 말해줘서 고마워. 고작 이 말이 이렇게 어려웠네.', w:'미래에 답하고 현재로 돌아온다. 방향은 말하고 시점은 두지 않은 문장이 그를 압박하지 않으면서 확신을 준다.'},
+        {t:'나는 그냥 너랑 오래 지내고 싶어.', d:5, r:'ㅇㅇ 나도.', w:'정직하지만 방향이 아니다. “오래”는 누구나 말할 수 있다.'},
+        {t:'나는 네가 원하는 대로면 다 좋아.', d:-15, r:'…그건 답이 아니잖아.', w:'순종으로 포장된 회피다. 그는 의지를 듣지 못하고 허락만 받아서, 그 위에서 혼자 결정해야 한다.'},
+        {t:'그런 얘기는 나중에 하자. 지금은 좋은데 왜 꼭 정해야 해?', d:-30, r:'…알았어. (그리고 그 “나중”은 다시 오지 않는다)', w:'결정을 미루면 대개 더 큰 결정을 상대가 대신한다. 기한 없이 보낸 질문은 그가 혼자 답을 정하게 만든다.'}
+      ]},
+      en:{ ctx:'The long text he sent · 2 AM', msg:'I’ve been thinking about where we are. Where do you want to go with me? Honestly — don’t make it complicated.', opts:[
+        {t:'I think about marrying you. Not now — I just want to know if that’s the direction you’re facing. You said don’t make it complicated, so I’m saying it plainly.', d:20, r:'(a long pause) …I think the same. Thank you for saying it. Who knew one sentence could be this hard.', w:'Answer the future and come back to the present. Direction without a deadline gives certainty and no pressure.'},
+        {t:'I just want to be with you for a long time.', d:5, r:'ㅇㅇ me too.', w:'Honest and not a direction. Anyone can say “a long time.”'},
+        {t:'Whatever you want is fine with me.', d:-15, r:'…that’s not an answer.', w:'Avoidance dressed as devotion. He gets permission without your will, and then has to decide alone on top of it.'},
+        {t:'Let’s talk about that later. Things are good — why does it have to be decided?', d:-30, r:'…okay. (And that later never comes back.)', w:'Postpone a decision and the bigger one gets made by the other person. A question sent without a deadline lets him answer it alone.'}
+      ]}
+    }
+  ]
+}
+];
+
 /* ---------------- character art ---------------- */
 var ART = {
   crush:'her_crush.jpg', date:'her_date.jpg', fight:'her_fight.jpg', rut:'her_rut.jpg',
   couple:'couple.jpg', him:'him.jpg'
 };
-function herImg(){ return ART[S.stage] || ART.couple; }
+var ART_HER = {
+  crush:'him_crush.jpg', date:'him_cold.jpg', fight:'him_rut.jpg', rut:'him.jpg',
+  couple:'couple.jpg'
+};
+
+/* ---------------- modes ---------------- */
+/* him = the original game (he reads her). her = the new game (she reads him).
+   Best scores stay under the old keys for him so nothing already saved is lost. */
+var MODES = {
+  him:{ key:'him', emoji:'👨', name:'For Him', sub:'Decode Her', stages:ST,
+        art:ART, couple:'couple.jpg', myFace:'him.jpg', bestPrefix:'' },
+  her:{ key:'her', emoji:'👩', name:'For Her', sub:'Decode Him', stages:STHER,
+        art:ART_HER, couple:'couple.jpg', myFace:'her_crush.jpg', bestPrefix:'her.' }
+};
+function modeCfg(){ return MODES[S.mode] || MODES.him; }
+function stages(){ return modeCfg().stages; }
+function sceneImg(){ return modeCfg().art[S.stage] || modeCfg().couple; }
 
 /* ---------------- audio ---------------- */
 var ac = null;
@@ -928,6 +1352,7 @@ function sfx(kind){
 var S = {
   lang: initialLang(),
   muted: store.get(LS.mute,'0') === '1',
+  mode: store.get(LS.mode,'him') === 'her' ? 'her' : 'him',
   stage: null, qi: 0, aff: 50, picks: [], lock: true,
   resultMode: 'clear'
 };
@@ -935,8 +1360,13 @@ var S = {
 document.documentElement.lang = S.lang;
 
 function t(k){ return T[S.lang][k]; }
-function stageById(id){ for(var i=0;i<ST.length;i++){ if(ST[i].id===id) return ST[i]; } return ST[0]; }
-function stageIndex(id){ for(var i=0;i<ST.length;i++){ if(ST[i].id===id) return i; } return 0; }
+function charName(){ return S.mode === 'her' ? t('him') : t('her'); }
+function tagline(){ return S.mode === 'her' ? t('taglineHer') : t('taglineHim'); }
+function modeHint(){ return S.mode === 'her' ? t('hintHer') : t('hintHim'); }
+function rankCopy(r){ return (S.mode === 'her' ? RANK_COPY_HER : RANK_COPY)[r][S.lang]; }
+function goCopy(){ return (S.mode === 'her' ? GO_COPY_HER : GO_COPY)[S.lang]; }
+function stageById(id){ var a = stages(); for(var i=0;i<a.length;i++){ if(a[i].id===id) return a[i]; } return a[0]; }
+function stageIndex(id){ var a = stages(); for(var i=0;i<a.length;i++){ if(a[i].id===id) return i; } return 0; }
 function curQ(){ return stageById(S.stage).qs[S.qi]; }
 function clamp(v,a,b){ return v<a?a:(v>b?b:v); }
 function rankOf(a){ if(a>=90) return 'S'; if(a>=75) return 'A'; if(a>=60) return 'B'; if(a>=45) return 'C'; return 'F'; }
@@ -954,15 +1384,16 @@ function langToggle(){
 function muteBtn(){
   return '<button class="iconbtn" data-act="mute" aria-label="sound">' + (S.muted?'🔇':'🔊') + '</button>';
 }
+function bestKey(id){ return LS.best + modeCfg().bestPrefix + id; }
 function bestOf(id){
-  var v = store.get(LS.best + id, '');
+  var v = store.get(bestKey(id), '');
   if(!v) return null;
   var p = v.split('|');
   return { rank: p[0] || '', aff: Number(p[1] || 0) };
 }
 function bestBadge(){
   var bestRank = null, bestAff = 0;
-  ST.forEach(function(st){
+  stages().forEach(function(st){
     var b = bestOf(st.id);
     if(!b || !b.rank) return;
     if(bestRank === null || RORDER[b.rank] < RORDER[bestRank] || (b.rank === bestRank && b.aff > bestAff)){
@@ -973,17 +1404,31 @@ function bestBadge(){
   return '<div class="keybadge">🏆 <b class="g-' + bestRank + '">' + bestRank + '</b><b>' + bestAff + '%</b></div>';
 }
 
+function modeTabs(){
+  var keys = ['him','her'];
+  var html = '<div class="modeWrap">';
+  for(var i=0;i<keys.length;i++){
+    var k = keys[i], m = MODES[k], on = (S.mode === k);
+    html += '<button class="mode' + (on?' on':'') + '" data-act="mode" data-v="' + k + '" aria-pressed="' + (on?'true':'false') + '">' +
+      '<span class="me">' + m.emoji + '</span>' +
+      '<span class="mt"><b>' + m.name + '</b><i>' + m.sub + '</i></span>' +
+      '<span class="chk">' + (on?'✓':'') + '</span></button>';
+  }
+  return html + '</div>';
+}
+
 /* ---------------- home ---------------- */
 function renderHome(){
   S.stage = null; S.lock = true;
   document.body.style.overflow = '';
   document.body.classList.remove('playing');
   if(window.scrollTo) window.scrollTo(0,0);
-  var cards = ST.map(function(st){
+  var cfg = modeCfg();
+  var cards = stages().map(function(st){
     var b = bestOf(st.id);
     var g = b ? '<span class="grade g-' + b.rank + '">' + b.rank + '</span>' : '<span class="grade g-none">—</span>';
     return '<button class="stage" data-act="stage" data-v="' + st.id + '">' +
-      '<span class="thumb"><img src="' + (ART[st.id] || ART.couple) + '" alt="">' +
+      '<span class="thumb"><img src="' + (cfg.art[st.id] || cfg.couple) + '" alt="">' +
         '</span>' +
       '<span class="txt"><b>' + esc(st[S.lang].n) + '</b><i>' + esc(st[S.lang].s) + '</i></span>' +
       '<span class="right">' + g + '<span class="count">' + t('q') + '</span></span>' +
@@ -997,15 +1442,17 @@ function renderHome(){
         '<div class="tools">' + langToggle() + muteBtn() + '</div>' +
       '</div>' +
       '<div class="keyart">' +
-        '<img class="keyimg" src="' + ART.couple + '" alt="">' +
+        '<img class="keyimg" src="' + cfg.couple + '" alt="">' +
         '<div class="keyfade"></div>' +
         bestBadge() +
         '<div class="keytxt">' +
           '<div class="kicker">💘 ' + t('brand') + '</div>' +
           '<h1 class="h1">' + t('title') + '</h1>' +
-          '<p class="tagline">' + t('tagline') + '</p>' +
+          '<p class="tagline">' + esc(tagline()) + '</p>' +
         '</div>' +
       '</div>' +
+      modeTabs() +
+      '<p class="modehint">' + esc(modeHint()) + '</p>' +
       '<div class="stageHead"><b>' + t('pick') + '</b><span class="meta">' + t('meta') + '</span></div>' +
       '<div class="stages">' + cards + '</div>' +
       '<p class="foot">' + t('foot') + '</p>' +
@@ -1031,12 +1478,12 @@ function renderPlay(){
         muteBtn() +
       '</div>' +
       '<div class="charPanel" id="charPanel">' +
-        '<img class="charImg" src="' + herImg() + '" alt="">' +
+        '<img class="charImg" src="' + sceneImg() + '" alt="">' +
         '<div class="charFade"></div>' +
         '<div class="floatLayer" id="floatLayer"></div>' +
         '<span class="moodBadge" id="moodBadge">💬</span>' +
         '<div class="charBottom">' +
-          '<div class="nameRow"><b>' + t('her') + '</b><span class="online">● ' + t('online') + '</span>' +
+          '<div class="nameRow"><b>' + charName() + '</b><span class="online">● ' + t('online') + '</span>' +
             '<span class="pctLabel">' + t('aff') + '</span><span class="pct" id="pct">50%</span></div>' +
           '<div class="gauge" id="gauge"><i id="gfill" style="width:50%"></i></div>' +
           '<div class="dots" id="dots"><i></i><i></i><i></i><i></i><i></i></div>' +
@@ -1071,7 +1518,7 @@ function bubble(kind, text){
   row.className = 'row ' + kind;
   var face = document.createElement('img');
   face.className = 'face';
-  face.src = (kind === 'me') ? ART.him : herImg();
+  face.src = (kind === 'me') ? modeCfg().myFace : sceneImg();
   face.alt = '';
   var msg = document.createElement('div');
   msg.className = 'msg ' + kind;
@@ -1269,17 +1716,17 @@ function renderResult(){
   document.body.classList.remove('playing');
   var mode = S.resultMode || 'clear';
   var rank = (mode === 'over') ? 'F' : rankOf(S.aff);
-  var copy = (mode === 'over') ? GO_COPY[S.lang] : RANK_COPY[rank][S.lang];
+  var copy = (mode === 'over') ? goCopy() : rankCopy(rank);
   var st = stageById(S.stage);
 
-  var bestKey = LS.best + S.stage;
+  var bKey = bestKey(S.stage);
   var prev = bestOf(S.stage);
   var improved = false;
   var best = prev;
   if(mode !== 'over'){
     var better = !prev || RORDER[rank] < RORDER[prev.rank] || (prev.rank === rank && S.aff > prev.aff);
     if(better){
-      store.set(bestKey, rank + '|' + S.aff);
+      store.set(bKey, rank + '|' + S.aff);
       best = { rank: rank, aff: S.aff };
       improved = true;
     }
@@ -1304,7 +1751,7 @@ function renderResult(){
     '</div>';
 
   var idx = stageIndex(S.stage);
-  var nextStage = ST[idx+1];
+  var nextStage = stages()[idx+1];
   var acts = '';
   if(nextStage && mode !== 'over'){
     acts += '<button class="btn" data-act="stage" data-v="' + nextStage.id + '">' +
@@ -1331,7 +1778,7 @@ function renderResult(){
       '</div>' +
       '<div class="result">' +
         '<div class="resHero">' +
-          '<img class="resImg" src="' + (mode === 'over' ? ART.fight : herImg()) + '" alt="">' +
+          '<img class="resImg" src="' + (mode === 'over' ? modeCfg().art.fight : sceneImg()) + '" alt="">' +
           '<div class="charFade"></div>' +
           '<div class="resRank">' +
             '<span class="rankRing r-' + rank + '"></span>' +
@@ -1366,6 +1813,14 @@ function setLang(v){
     renderHome();
   }
 }
+function setMode(v){
+  var m = (v === 'her') ? 'her' : 'him';
+  if(m === S.mode){ return; }
+  S.mode = m;
+  store.set(LS.mode, m);
+  sfx('tap');
+  renderHome();
+}
 function toggleMute(){
   S.muted = !S.muted;
   store.set(LS.mute, S.muted ? '1' : '0');
@@ -1379,6 +1834,7 @@ document.addEventListener('click', function(e){
   if(!el) return;
   var act = el.getAttribute('data-act');
   if(act === 'lang'){ if(el.getAttribute('data-v') !== S.lang) setLang(el.getAttribute('data-v')); }
+  else if(act === 'mode'){ setMode(el.getAttribute('data-v')); }
   else if(act === 'mute'){ toggleMute(); }
   else if(act === 'stage'){ startStage(el.getAttribute('data-v')); }
   else if(act === 'opt'){ pick(Number(el.getAttribute('data-v'))); }
