@@ -1,0 +1,1388 @@
+<!DOCTYPE html>
+<html lang="en" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a0610">
+<title>Love Survival Quiz — A Free Dating Psychology Texting Game</title>
+<meta name="description" content="A free 20-question dating psychology game: four stages of a relationship, real chat choices, and an affection score. Then read what each answer actually signals about attraction, jealousy and repair.">
+<meta name="author" content="Love Survival Quiz">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://xhakr007-stack.github.io/love-quiz/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Love Survival Quiz">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Love Survival Quiz — Can You Read Her Texts?">
+<meta property="og:description" content="Four stages. Twenty questions. One affection score. A free dating psychology game about texting, jealousy, fights and the rut — with guides on what every answer signals.">
+<meta property="og:url" content="https://xhakr007-stack.github.io/love-quiz/">
+<meta property="og:image" content="https://xhakr007-stack.github.io/love-quiz/couple.jpg">
+<meta property="og:image:width" content="1000">
+<meta property="og:image:height" content="1500">
+<meta property="og:image:alt" content="Love Survival Quiz — a couple in a dark rose-lit room">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Love Survival Quiz — Can You Read Her Texts?">
+<meta name="twitter:description" content="Four stages. Twenty questions. One affection score. A free dating psychology game with guides on what every answer signals.">
+<meta name="twitter:image" content="https://xhakr007-stack.github.io/love-quiz/couple.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%98%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Love Survival Quiz",
+  "url": "https://xhakr007-stack.github.io/love-quiz/",
+  "image": "https://xhakr007-stack.github.io/love-quiz/couple.jpg",
+  "description": "A free 20-question dating psychology game across four relationship stages, with an affection score and guides explaining the psychology behind each answer.",
+  "applicationCategory": "GameApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript",
+  "inLanguage": ["en", "ko"],
+  "isFamilyFriendly": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+<!-- AdSense slot — paste the AdSense loader script here after approval:
+     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXX" crossorigin="anonymous"></script>
+     Also add ads.txt at the site root. -->
+<style>
+:root{
+  --bg:#0a0610;
+  --fade:rgba(10,6,16,.97);
+  --panel:rgba(255,255,255,.055);
+  --panel2:rgba(255,255,255,.09);
+  --line:rgba(255,255,255,.10);
+  --ink:#f7eef6;
+  --muted:#a794b8;
+  --rose:#ff2e63;
+  --rose-soft:#ff7aa2;
+  --violet:#a78bfa;
+  --good:#4ade80;
+  --mid:#fbbf24;
+  --bad:#fb7185;
+  --bubble:#1b1226;
+  --shadow:0 16px 44px rgba(0,0,0,.45);
+  --safe:env(safe-area-inset-bottom,0px);
+  --top:env(safe-area-inset-top,0px);
+}
+@media (prefers-color-scheme: light){
+  :root{
+    --bg:#fff4f7;
+    --fade:rgba(255,244,247,.97);
+    --panel:rgba(255,255,255,.88);
+    --panel2:rgba(255,255,255,.96);
+    --line:rgba(190,70,110,.18);
+    --ink:#2a1220;
+    --muted:#8b6b7c;
+    --bubble:#ffffff;
+    --shadow:0 16px 36px rgba(190,70,110,.16);
+  }
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Helvetica Neue",Arial,system-ui,sans-serif;
+  color:var(--ink);
+  background:
+    radial-gradient(90% 50% at 12% -8%, rgba(255,46,99,.30), transparent 62%),
+    radial-gradient(80% 45% at 92% 4%, rgba(139,92,246,.26), transparent 60%),
+    radial-gradient(70% 45% at 50% 108%, rgba(255,46,99,.16), transparent 65%),
+    var(--bg);
+  background-attachment:fixed;
+  -webkit-text-size-adjust:100%;
+  overflow-x:hidden;
+  min-height:100dvh;
+}
+@media (prefers-color-scheme: light){
+  body{background:
+    radial-gradient(90% 50% at 12% -8%, rgba(255,138,170,.55), transparent 62%),
+    radial-gradient(80% 45% at 92% 4%, rgba(196,170,255,.45), transparent 60%),
+    radial-gradient(70% 45% at 50% 108%, rgba(255,190,205,.55), transparent 65%),
+    var(--bg)}
+}
+button{font-family:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+h1,h2,h3,p{margin:0}
+.wrap{
+  max-width:560px;margin:0 auto;
+  padding:calc(14px + var(--top)) 16px calc(30px + var(--safe));
+}
+@media (min-width:760px){ .wrap{max-width:720px} }
+
+/* ---------- top bar ---------- */
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.brand{display:flex;align-items:center;gap:7px;font-family:Jua,Pretendard,sans-serif;font-size:12px;letter-spacing:.14em;color:var(--muted)}
+.tools{display:flex;align-items:center;gap:8px}
+.seg{display:flex;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:3px}
+.seg button{border:0;background:transparent;color:var(--muted);font-size:11px;font-weight:700;line-height:1;padding:8px 11px;border-radius:999px;letter-spacing:.05em}
+.seg button.on{background:linear-gradient(135deg,var(--rose),#ff5c8a);color:#fff;box-shadow:0 4px 14px rgba(255,46,99,.45)}
+.iconbtn{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-size:16px;display:grid;place-items:center;padding:0;line-height:1}
+
+/* ---------- key art ---------- */
+.keyart{position:relative;border-radius:26px;overflow:hidden;border:1px solid var(--line);isolation:isolate;
+  background:linear-gradient(160deg,#3a2148,#1a1024);box-shadow:0 24px 60px rgba(0,0,0,.55)}
+.keyart .keyimg{display:block;width:100%;height:min(58vh,430px);object-fit:cover;object-position:50% 14%}
+.keyfade{position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(to top,rgba(8,4,12,.96) 0%,rgba(8,4,12,.60) 30%,rgba(8,4,12,0) 62%),
+             radial-gradient(120% 55% at 88% 0%,rgba(255,46,99,.30),transparent 62%)}
+.keytxt{position:absolute;left:0;right:0;bottom:0;padding:0 18px 18px}
+.kicker{font-size:9.5px;letter-spacing:.22em;color:#ffb3c8;margin-bottom:8px}
+.h1{font-family:Jua,Pretendard,sans-serif;font-size:clamp(30px,9vw,38px);line-height:1.16;letter-spacing:-.01em;
+  background:linear-gradient(100deg,#ffffff 8%,#ffb3c8 48%,#c4b5fd 92%);
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.keyart .h1{font-size:clamp(28px,8.4vw,36px)}
+.tagline{color:#ecdfe8;font-size:12.5px;line-height:1.55;margin-top:9px}
+.meta{font-size:10.5px;color:var(--muted);letter-spacing:.05em}
+.keybadge{position:absolute;top:12px;right:12px;display:inline-flex;align-items:center;gap:6px;padding:7px 12px;
+  border-radius:999px;background:rgba(12,6,18,.5);border:1px solid rgba(255,255,255,.22);
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);font-size:10px;color:#f3e6ee;letter-spacing:.03em}
+.keybadge b{font-family:Jua,Pretendard,sans-serif;font-weight:400;font-size:14px;color:#fff;line-height:1}
+.keybadge b.g-S{color:#ffd166}.keybadge b.g-A{color:#ff9ab8}.keybadge b.g-B{color:#c4b5fd}
+.keybadge b.g-C{color:#fdba74}.keybadge b.g-F{color:#cbd5e1}
+.stageHead{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:20px 2px 10px}
+.stageHead b{font-family:Jua,Pretendard,sans-serif;font-weight:400;font-size:14.5px}
+
+/* ---------- stage cards ---------- */
+.stages{display:grid;gap:10px}
+@media (min-width:760px){ .stages{grid-template-columns:1fr 1fr} }
+.stage{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:14px 14px;border-radius:18px;
+  border:1px solid var(--line);background:linear-gradient(150deg,var(--panel2),var(--panel));color:var(--ink);
+  box-shadow:var(--shadow);transition:transform .16s ease,border-color .16s ease}
+.stage:active{transform:scale(.975);border-color:rgba(255,46,99,.5)}
+.stage .thumb{position:relative;width:56px;height:56px;flex:none;border-radius:16px;overflow:hidden;border:1px solid var(--line);
+  background:linear-gradient(140deg,rgba(255,46,99,.30),rgba(167,139,250,.22));box-shadow:0 8px 20px rgba(0,0,0,.35)}
+.stage .thumb img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 16%}
+.stage .thumb .icochip{position:absolute;left:3px;bottom:3px;width:20px;height:20px;border-radius:7px;display:grid;place-items:center;
+  font-size:11px;line-height:1;background:rgba(8,4,12,.66);border:1px solid rgba(255,255,255,.2)}
+.stage .txt{min-width:0;flex:1}
+.stage .txt b{display:block;font-family:Jua,Pretendard,sans-serif;font-size:17px;font-weight:400;letter-spacing:.01em}
+.stage .txt i{display:block;font-style:normal;font-size:11.5px;color:var(--muted);margin-top:4px;line-height:1.4}
+.stage .right{flex:none;display:grid;gap:5px;justify-items:end}
+.stage .count{font-size:10px;color:var(--muted);letter-spacing:.04em}
+.foot{margin-top:18px;text-align:center;font-size:10.5px;line-height:1.6;color:var(--muted);opacity:.8}
+
+/* ---------- grade ---------- */
+.grade{font-family:Jua,Pretendard,sans-serif;line-height:1}
+.g-S{color:#ffd166}.g-A{color:#ff7aa2}.g-B{color:#a78bfa}.g-C{color:#fb923c}.g-F{color:#94a3b8}.g-none{color:var(--muted)}
+
+/* ---------- play ---------- */
+.play{position:fixed;inset:0;max-width:560px;margin:0 auto;display:flex;flex-direction:column;
+  height:100dvh;padding-top:calc(10px + var(--top))}
+.pbar{display:flex;align-items:center;gap:10px;padding:0 14px 8px;flex:none}
+.pbar .iconbtn{width:36px;height:36px;font-size:15px}
+.pstage{flex:1;min-width:0;text-align:center}
+.pstage b{display:block;font-family:Jua,Pretendard,sans-serif;font-weight:400;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pstage span{display:block;margin-top:2px;font-size:10px;color:var(--muted);letter-spacing:.1em}
+.charPanel{position:relative;flex:none;margin:0 12px;height:clamp(196px,32vh,292px);border-radius:20px;overflow:hidden;
+  border:1px solid var(--line);background:linear-gradient(160deg,#3a2148,#1a1024);box-shadow:var(--shadow)}
+.charPanel .charImg{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 20%;
+  transition:filter .6s ease,transform 1.2s ease}
+.charPanel.m-angry .charImg{filter:saturate(.78) contrast(1.08) brightness(.88);transform:scale(1.03)}
+.charPanel.m-annoyed .charImg{filter:saturate(.9) brightness(.95)}
+.charPanel.m-love .charImg{filter:saturate(1.16) brightness(1.05)}
+.charPanel.m-happy .charImg{filter:saturate(1.08) brightness(1.03)}
+.charPanel.m-sad .charImg{filter:saturate(.72) brightness(.9)}
+.charPanel .charFade{position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(to top,rgba(8,4,12,.97) 0%,rgba(8,4,12,.76) 24%,rgba(8,4,12,.2) 50%,rgba(8,4,12,0) 72%)}
+.charPanel .nameRow b,.charPanel .online{text-shadow:0 1px 8px rgba(0,0,0,.55)}
+.charPanel .charBottom{position:absolute;left:0;right:0;bottom:0;padding:9px 12px 11px}
+.charPanel .floatLayer{position:absolute;inset:0;pointer-events:none}
+.moodBadge{position:absolute;top:10px;right:10px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;
+  font-size:15px;line-height:1;background:rgba(10,5,16,.5);border:1px solid rgba(255,255,255,.22);
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.moodBadge.pop{animation:bump .45s ease}
+.nameRow{display:flex;align-items:baseline;gap:6px;margin-bottom:7px}
+.nameRow b{font-family:Jua,Pretendard,sans-serif;font-weight:400;font-size:14px}
+.nameRow .online{font-size:9px;color:var(--good);letter-spacing:.04em}
+.pctLabel{margin-left:auto;font-size:9.5px;color:rgba(255,255,255,.72);letter-spacing:.05em}
+.pct{margin-left:6px;font-family:Jua,Pretendard,sans-serif;font-size:15px;color:var(--rose-soft);transition:color .3s;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.pct.low{color:#ff5a5a;animation:beat .9s infinite}
+.pct.bump{animation:bump .45s ease}
+.gauge{position:relative;height:12px;border-radius:999px;background:rgba(255,255,255,.09);overflow:hidden;border:1px solid var(--line)}
+.gauge i{position:absolute;left:0;top:0;bottom:0;width:50%;border-radius:999px;
+  background:linear-gradient(90deg,#ff2e63,#ff7aa2 62%,#ffd1e0);
+  transition:width .72s cubic-bezier(.2,.9,.2,1);box-shadow:0 0 14px rgba(255,46,99,.55);overflow:hidden}
+.gauge i::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);animation:shimmer 2.6s linear infinite}
+.gauge.low i{background:linear-gradient(90deg,#ef4444,#fb7185)}
+.dots{display:flex;gap:5px;margin-top:8px}
+.dots i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.14);transition:background .3s}
+.dots i.done{background:rgba(255,46,99,.85)}
+.dots i.now{background:#fff}
+
+/* ---------- chat ---------- */
+.chat{flex:1;min-height:0;overflow-y:auto;padding:16px 14px 10px;display:flex;flex-direction:column;gap:9px;
+  -webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+.ctxline{align-self:center;font-size:10.5px;color:var(--muted);letter-spacing:.05em;padding:3px 11px;border-radius:999px;
+  background:var(--panel);border:1px solid var(--line);margin:2px 0 1px;animation:pop .3s ease both}
+.chat > :first-child{margin-top:auto}
+.row{display:flex;gap:7px;align-items:flex-end;animation:pop .3s cubic-bezier(.2,.9,.25,1.1) both}
+.row.her{justify-content:flex-start}
+.row.me{justify-content:flex-end}
+.row .face{flex:none;width:26px;height:26px;border-radius:50%;object-fit:cover;object-position:50% 14%;
+  border:1px solid rgba(255,255,255,.22);background:#2a1630;margin-bottom:2px}
+.msg{max-width:78%;font-size:13.5px;line-height:1.58;padding:11px 14px;border-radius:18px;word-break:keep-all}
+.msg.her{align-self:flex-start;background:var(--bubble);border:1px solid var(--line);border-bottom-left-radius:6px;
+  box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.msg.me{align-self:flex-end;background:linear-gradient(135deg,#ff2e63,#ff5c8a 70%,#ff7aa2);color:#fff;
+  border-bottom-right-radius:6px;box-shadow:0 8px 22px rgba(255,46,99,.35)}
+.typing{align-self:flex-start;background:var(--bubble);border:1px solid var(--line);border-radius:18px;
+  border-bottom-left-radius:6px;padding:14px 16px;display:flex;gap:5px;animation:pop .25s ease both}
+.typing i{width:6px;height:6px;border-radius:50%;background:var(--rose-soft);animation:blink 1.1s infinite}
+.typing i:nth-child(2){animation-delay:.16s}
+.typing i:nth-child(3){animation-delay:.32s}
+.note{align-self:stretch;padding:12px 13px;border-radius:16px;
+  background:linear-gradient(150deg,rgba(255,46,99,.14),rgba(167,139,250,.10));
+  border:1px solid rgba(255,46,99,.28);animation:pop .32s ease both}
+@media (prefers-color-scheme: light){
+  .note{background:linear-gradient(150deg,rgba(255,46,99,.10),rgba(167,139,250,.12))}
+}
+.note .nrow{display:flex;align-items:center;gap:8px;margin-bottom:7px}
+.noteTag{font-size:9.5px;letter-spacing:.14em;color:var(--muted)}
+.note p{font-size:12.5px;line-height:1.65;opacity:.94}
+.chip{font-family:Jua,Pretendard,sans-serif;font-size:12.5px;line-height:1;padding:5px 10px;border-radius:999px;letter-spacing:.01em;white-space:nowrap}
+.chip.up{background:rgba(74,222,128,.16);color:#6ee7a0;border:1px solid rgba(74,222,128,.42)}
+.chip.mid{background:rgba(251,191,36,.15);color:#fcd34d;border:1px solid rgba(251,191,36,.4)}
+.chip.down{background:rgba(251,113,133,.15);color:#fda4af;border:1px solid rgba(251,113,133,.4)}
+.chip.crit{background:rgba(239,68,68,.22);color:#fca5a5;border:1px solid rgba(239,68,68,.48)}
+@media (prefers-color-scheme: light){
+  .chip.up{color:#15803d}.chip.mid{color:#b45309}.chip.down{color:#be123c}.chip.crit{color:#b91c1c}
+}
+.ribbon{align-self:center;margin-top:4px;padding:9px 18px;border-radius:999px;font-family:Jua,Pretendard,sans-serif;font-size:14px;color:#fff;
+  background:linear-gradient(135deg,#ef4444,#ff2e63);box-shadow:0 8px 26px rgba(239,68,68,.5);animation:pop .35s ease both}
+
+/* ---------- options ---------- */
+.opts{flex:none;padding:10px 14px calc(14px + var(--safe));
+  background:linear-gradient(to top,var(--fade) 45%,rgba(10,6,16,.72) 76%,transparent)}
+@media (prefers-color-scheme: light){
+  .opts{background:linear-gradient(to top,var(--fade) 45%,rgba(255,244,247,.7) 76%,transparent)}
+}
+.opt{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;padding:12px 13px;margin-bottom:8px;
+  border-radius:15px;border:1px solid var(--line);background:var(--panel2);color:var(--ink);font-size:13px;line-height:1.46;
+  box-shadow:0 6px 16px rgba(0,0,0,.18);transition:transform .14s ease,border-color .14s,background .14s;
+  animation:rise .32s cubic-bezier(.2,.9,.25,1.1) both}
+.opt:nth-child(2){animation-delay:.04s}
+.opt:nth-child(3){animation-delay:.08s}
+.opt:nth-child(4){animation-delay:.12s}
+.opt:active{transform:scale(.978);border-color:rgba(255,46,99,.55)}
+.opt:disabled{opacity:.5}
+.opt .k{flex:none;width:21px;height:21px;border-radius:7px;display:grid;place-items:center;
+  font-size:10.5px;font-weight:800;background:linear-gradient(140deg,rgba(255,46,99,.35),rgba(167,139,250,.3));
+  border:1px solid var(--line);margin-top:1px}
+.btn{display:block;width:100%;padding:15px;border:0;border-radius:16px;font-family:Jua,Pretendard,sans-serif;font-size:16px;
+  letter-spacing:.02em;color:#fff;background:linear-gradient(135deg,#ff2e63,#ff5c8a 62%,#a78bfa);
+  box-shadow:0 12px 30px rgba(255,46,99,.35);animation:pop .3s ease both}
+.btn:active{transform:scale(.985)}
+.btn.danger{background:linear-gradient(135deg,#dc2626,#ff2e63);box-shadow:0 12px 30px rgba(220,38,38,.4)}
+.btn.ghost{background:var(--panel2);color:var(--ink);border:1px solid var(--line);box-shadow:none}
+.btn + .btn{margin-top:8px}
+
+/* ---------- result ---------- */
+.result{padding-top:6px;text-align:center}
+.resHero{position:relative;height:clamp(168px,26vh,224px);margin:6px 0 0;
+  border-radius:24px;background:linear-gradient(160deg,#3a2148,#1a1024);box-shadow:var(--shadow)}
+.resHero .resImg{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 26%;border-radius:23px}
+.resHero .charFade{position:absolute;inset:0;border-radius:23px;pointer-events:none;
+  background:linear-gradient(to top,rgba(8,4,12,.94) 2%,rgba(8,4,12,.26) 46%,rgba(8,4,12,0) 76%)}
+.resRank{position:absolute;left:50%;bottom:-46px;transform:translateX(-50%);width:106px;height:106px;display:grid;place-items:center}
+.resRank .rankRing{position:absolute;inset:0;border-radius:50%;filter:blur(13px);opacity:.62;animation:spin 14s linear infinite}
+.resRank .rankCircle{position:relative;width:96px;height:96px;border-radius:50%;display:grid;place-items:center;
+  background:radial-gradient(circle at 35% 28%,rgba(255,255,255,.22),rgba(10,6,16,.9) 72%);
+  border:2px solid rgba(255,255,255,.22);box-shadow:inset 0 0 28px rgba(255,46,99,.32),0 10px 30px rgba(0,0,0,.5)}
+.resRank .rankLetter{font-size:46px}
+.result .rankTag{margin-top:56px}
+.scoreline{display:flex;align-items:baseline;justify-content:space-between;margin:18px 2px 7px;font-size:11px;color:var(--muted);letter-spacing:.06em}
+.scoreline b{font-family:Jua,Pretendard,sans-serif;font-weight:400;font-size:26px;color:var(--ink);line-height:1}
+.scoreline b em{font-style:normal;font-size:11px;color:var(--muted);margin-left:3px;letter-spacing:0}
+.tally{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-top:13px}
+.scoreTag{font-size:9.5px;letter-spacing:.16em;color:var(--muted);margin:16px 0 8px;text-align:left}
+.fd{position:absolute;right:14px;bottom:24px;font-family:Jua,Pretendard,sans-serif;font-size:22px;pointer-events:none;
+  animation:fdfly 1.15s cubic-bezier(.2,.8,.3,1) forwards;text-shadow:0 2px 12px rgba(0,0,0,.5)}
+.fd.up{color:#6ee7a0}.fd.down{color:#fda4af}
+.rankRing{position:absolute;inset:0;border-radius:50%;filter:blur(16px);opacity:.55;animation:spin 14s linear infinite}
+.r-S .rankRing,.rankRing.r-S{background:conic-gradient(from 0deg,#ffd166,#ff2e63,#a78bfa,#ffd166)}
+.rankRing.r-A{background:conic-gradient(from 0deg,#ff7aa2,#ff2e63,#a78bfa,#ff7aa2)}
+.rankRing.r-B{background:conic-gradient(from 0deg,#a78bfa,#7c3aed,#ff7aa2,#a78bfa)}
+.rankRing.r-C{background:conic-gradient(from 0deg,#fb923c,#f97316,#fb7185,#fb923c)}
+.rankRing.r-F{background:conic-gradient(from 0deg,#94a3b8,#64748b,#334155,#94a3b8)}
+.rankCircle{position:relative;width:132px;height:132px;border-radius:50%;display:grid;place-items:center;
+  background:radial-gradient(circle at 35% 28%,rgba(255,255,255,.18),rgba(10,6,16,.88) 70%);
+  border:2px solid rgba(255,255,255,.18);box-shadow:inset 0 0 34px rgba(255,46,99,.28)}
+@media (prefers-color-scheme: light){
+  .rankCircle{background:radial-gradient(circle at 35% 28%,#fff,rgba(255,235,241,.95) 72%)}
+}
+.rankLetter{font-family:Jua,Pretendard,sans-serif;font-size:64px;line-height:1}
+.rankTag{margin-top:6px;font-size:10px;letter-spacing:.24em;color:var(--muted)}
+.rTitle{font-family:Jua,Pretendard,sans-serif;font-size:24px;font-weight:400;margin-top:8px;letter-spacing:-.01em}
+.rSub{font-size:12.5px;line-height:1.6;color:var(--muted);margin-top:7px}
+.affLine{display:flex;justify-content:space-between;align-items:baseline;margin:18px 2px 6px;font-size:11px;color:var(--muted);letter-spacing:.06em}
+.affLine b{font-family:Jua,Pretendard,sans-serif;font-size:16px;color:var(--ink)}
+.result .gauge{height:11px}
+.rbreak{display:grid;gap:7px;margin:16px 0 0;text-align:left}
+.rrow{display:flex;gap:10px;align-items:center;padding:10px 12px;border-radius:14px;background:var(--panel);border:1px solid var(--line)}
+.rrow .no{flex:none;width:18px;font-family:Jua,Pretendard,sans-serif;font-size:12px;color:var(--muted)}
+.rrow .t{flex:1;min-width:0;font-size:11.5px;line-height:1.42;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;opacity:.9}
+.bestrow{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:14px;font-size:11.5px;color:var(--muted)}
+.bestrow b{font-family:Jua,Pretendard,sans-serif;font-size:14px;color:var(--ink)}
+.bestrow em{font-style:normal;font-size:10px;padding:3px 8px;border-radius:999px;color:#fff;
+  background:linear-gradient(135deg,#ff2e63,#a78bfa);animation:bump .6s ease}
+.racts{margin-top:20px}
+
+/* ---------- effects ---------- */
+.flash{position:fixed;inset:0;pointer-events:none;opacity:0;z-index:60;
+  background:radial-gradient(circle at 50% 50%,transparent 38%,rgba(255,20,60,.5));animation:flash .8s ease}
+.flash.soft{background:radial-gradient(circle at 50% 50%,transparent 52%,rgba(255,20,60,.28))}
+.shake{animation:shake .55s cubic-bezier(.36,.07,.19,.97)}
+@keyframes pop{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes blink{0%,60%,100%{opacity:.28;transform:translateY(0)}30%{opacity:1;transform:translateY(-2px)}}
+@keyframes shimmer{0%{transform:translateX(-100%)}100%{transform:translateX(200%)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes flash{0%{opacity:1}100%{opacity:0}}
+@keyframes shake{10%,90%{transform:translateX(-2px)}20%,80%{transform:translateX(4px)}30%,50%,70%{transform:translateX(-7px)}40%,60%{transform:translateX(7px)}}
+@keyframes bump{0%{transform:scale(1)}40%{transform:scale(1.28)}100%{transform:scale(1)}}
+@keyframes beat{0%,100%{transform:scale(1)}45%{transform:scale(1.12)}}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(-6deg);opacity:.5}50%{transform:translateY(-9px) rotate(6deg);opacity:.9}}
+@keyframes fdfly{0%{opacity:0;transform:translateY(6px) scale(.9)}25%{opacity:1;transform:translateY(-4px) scale(1.06)}100%{opacity:0;transform:translateY(-34px) scale(1)}}
+.floathearts{position:absolute;inset:0;pointer-events:none}
+.floathearts span{position:absolute;font-size:15px;animation:floaty 3.4s ease-in-out infinite}
+.floathearts span:nth-child(1){left:-14px;top:22px;animation-delay:.2s}
+.floathearts span:nth-child(2){right:-10px;top:52px;animation-delay:1.1s;font-size:12px}
+.floathearts span:nth-child(3){right:8px;bottom:-6px;animation-delay:2s;font-size:11px}
+@media (prefers-reduced-motion: reduce){
+  *{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
+}
+</style>
+</head>
+<body id="top">
+<div id="app"></div>
+
+<!-- ===== static site content (below the game) ===== -->
+<div id="site">
+  <div class="siteInner">
+    <nav class="siteNav" aria-label="Site">
+      <a class="home" href="./">Play the quiz</a>
+      <a href="#guides">Psychology guides</a>
+      <a href="#scoring">Scoring</a>
+      <a href="#faq">FAQ</a>
+      <a href="about.html">About</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+
+    <main class="doc">
+      <section id="guides">
+        <p class="kicker">The psychology behind the quiz</p>
+        <h2>Reading between the texts</h2>
+        <p class="lead">Love Survival Quiz is a five-minute reading test disguised as a texting game. You are handed twenty lines that real couples actually send each other — late at night, after a fight, two years in — and asked to choose a reply. Every choice moves one number: how safe she feels with you.</p>
+        <p>The answers that score highest are rarely the sweetest ones. They are the ones that keep three things in the same sentence: <strong>what you feel</strong>, <strong>what you actually want</strong>, and <strong>room for her to answer</strong>. The ones that score lowest are usually not cruel either. They are polite, reasonable and quietly self-erasing — or they win the point and lose the person.</p>
+        <p>Below are the four stages of the game and the ideas each one leans on. Read them after you play, when the score actually means something to you.</p>
+
+        <!-- AdSense slot — in-article unit can be placed here after approval -->
+
+        <div class="artCard">
+          <div class="badge">Stage 1 · Crush</div>
+          <h3>"Can't text tonight" is not a rejection</h3>
+          <p>Week four. One in the morning. She posts a story with a man you have never heard of, then writes <em>"Can't really text tonight."</em> Nothing in that sentence is a lie, and nothing in it is the whole truth. The crush stage is built on exactly this gap.</p>
+
+          <h4>The uncertainty effect</h4>
+          <p>In a series of experiments by Erin Whitchurch and her colleagues, people were more attracted to someone when they did not know whether that person liked them than when they were certain. Uncertainty keeps attention running — but only while there is hope. In the same studies, the boost disappeared when participants believed the person probably did <em>not</em> like them. Certainty kills curiosity; hopelessness kills interest. The reply that scores +20 here keeps hope alive without asking for a receipt.</p>
+
+          <h4>The jealousy test</h4>
+          <p>A story with another man is rarely an accusation. It is a probe: does he notice, does he care, and does he fall apart? Three outcomes are possible and only one of them is useful. Say nothing and she concludes you do not mind. Admit the photo bothers you and she learns which button moves you — and some people press it again, not from malice but because it is the only feedback they got. Name the curiosity without the suspicion ("tell me tomorrow, I won't sleep wondering") and she volunteers the information herself. That is the difference between asking to be reassured and becoming interesting.</p>
+
+          <h4>The ex comparison</h4>
+          <p>"My ex never said that" is rarely a compliment to the ex. It is a confession about the present: something is missing and she does not want to ask for it outright. Replying with a comparison of your own ("what did he do well?") hands her a scoreboard. Replying with the thing she is actually looking for — <em>I want to be the one you remember</em> — closes the subject.</p>
+
+          <div class="pull"><b>What this stage measures</b>Whether you can hold curiosity, warmth and self-respect at the same time. The middle-of-the-road answers here are not wrong; they are forgettable, and forgettable is a decision she ends up making for you.</div>
+        </div>
+
+        <div class="artCard">
+          <div class="badge">Stage 2 · Date &amp; Text</div>
+          <h3>The silence, the phone, the ex, the bill</h3>
+          <p>Stage two is where a relationship gets a price list: who replies, how fast, who pays, whose past gets asked about. Research on early dating keeps finding that small behaviours matter more than grand gestures — and the smallest of all is whether you turn toward her bids for attention. John Gottman calls these <em>bids for connection</em>: a joke, a comment, a photo held up across a table. You can turn toward a bid, turn away from it, or turn against it, and she keeps count even when you do not.</p>
+
+          <h4>A read receipt is a standard, not a crime</h4>
+          <p>Two days, message read, no answer. The moment she apologises, most people relax and say "it's fine." It is the most common mistake in the whole game, and it costs points for a reason. "It's fine" tells her the silence had no cost. A hurt you smile through does not vanish; it accumulates and comes out on a random Tuesday. The +20 answer does something harder: it names the feeling and makes one small, concrete request — <em>next time, one line is all I need</em>. That is not neediness. That is a person who can be lived with.</p>
+
+          <h4>The phone at the table</h4>
+          <p>She laughs at her phone on the second date. "Who's that?" is what everyone wants to ask and almost nobody should: it turns a date into an interview, and interviews are not attractive. Redirecting attention — <em>I'm having more fun looking at your face</em> — works because it answers the real question underneath ("am I still interesting to him?") instead of the visible one ("who is he?"). Notice that the line is not an empty compliment. It is a bid for her attention made in the open, with no accusation attached.</p>
+
+          <h4>The restaurant and the ex</h4>
+          <p>"You come here a lot? With who?" is a request for reassurance dressed as a factual question, so facts are the wrong currency. She is checking whether you hide things. "A few times — but this seat is a first" answers both layers at once: nothing hidden, and the present is not the past.</p>
+
+          <h4>Who pays</h4>
+          <p>The bill is the same pattern in reverse. When she takes out her card and says <em>I asked you out</em>, the argument about who pays is an argument about whose gesture survives. Accepting — and putting a next date on the table — keeps her gesture and builds a future. Insisting keeps your pride and quietly deletes her sentence.</p>
+
+          <div class="pull"><b>Why the −30 answers feel so right</b>They are the ones you would defend in an argument. That is the trap: in a relationship, being right and being close are two different scores, and only one of them is on the board.</div>
+        </div>
+
+        <div class="artCard">
+          <div class="badge">Stage 3 · Fight &amp; Crisis</div>
+          <h3>Repair is a skill, not an apology</h3>
+          <p>Stage three begins at 1 a.m., with her last message still saying "don't contact me" and a new one that only says "…you up?". Conflict research is fairly blunt about this: the outcome of a fight is decided less by who was right than by how the two of you come back. Gottman's "four horsemen" — criticism, contempt, defensiveness and stonewalling — predict breakups far better than the topic of the argument ever does. The lines that score here avoid all four.</p>
+
+          <h4>The first move is the apology</h4>
+          <p>When she reaches out after three days of silence, she has already paid a price you cannot see. Answering with "I was asleep, you woke me" or "you should sleep at this hour" is technically correct and emotionally expensive: it turns her courage into a small humiliation. You do not need to relitigate the fight. <em>I'm up. We fought hard, but I missed you</em> is enough, because the message itself is her apology.</p>
+
+          <h4>"I still think about how you cut me off"</h4>
+          <p>Making up is not the same as cleaning up. The day after a truce, the leftover feeling usually gets one quiet mention — and that mention tests whether the repair was real. A defence ("I just wanted it settled") ends the conversation; a fresh apology that gives her the ending she wanted ("back then I'd have heard you to the end") ends the resentment. The highest-scoring line also thanks her for saying it. People repeat what gets received.</p>
+
+          <h4>Distance, and the guy friend</h4>
+          <p>"I think we should keep some distance" is the most misread sentence in dating. It can mean <em>I am overwhelmed</em>, <em>I am testing whether you will chase</em>, or <em>I am leaving and I want you to say it first</em>. The reply that works across all three neither chases nor slams the door: <em>Okay. I'll stay quiet until you've sorted it out. Call me if you need me.</em> Panic produces pursuit, pursuit produces distance, and steadiness makes her recalculate. The −30 answer — "distance means a breakup, I'll take it that way" — takes the decision out of her hands and invents the ending early.</p>
+          <p>An evening with a male friend, announced lightly, is a bid for a reaction. The trick is to give a real one without handing over control: admit it stung, say why, and put the next weekend on the calendar. Jealousy that hides becomes resentment; jealousy that controls becomes a cage; jealousy that is simply said — and then answered with a plan — becomes intimacy.</p>
+
+          <div class="pull"><b>The 1 a.m. rule</b>At 1 a.m. nobody needs a correct answer. They need proof that the door is still open, and that walking through it will not cost them their dignity.</div>
+        </div>
+
+        <div class="artCard">
+          <div class="badge">Stage 4 · Rut &amp; Real Talk</div>
+          <h3>Two years in, the fork in the road</h3>
+          <p>Two years in, same café, same seat. "We're so comfortable lately… it's good, but sometimes it's boring." This is the stage where couples break up while nothing is obviously wrong, which makes it the hardest to score.</p>
+
+          <h4>Boredom is information</h4>
+          <p>Hedonic adaptation is not a flaw in your relationship; it is how attention works. The self-expansion model, developed by Arthur Aron and colleagues, argues that people are drawn to relationships that make them feel larger — new experiences, new sides of themselves — and that this need does not switch off once the chase is over. "We're too comfortable" is usually not a complaint about comfort. It is a request for novelty she is embarrassed to make.</p>
+
+          <h4>What the high scores did differently</h4>
+          <p>The answers that earn +20 here are almost never promises to change. They are specific: a plan for next weekend, a question about what she misses, an admission that you feel it too. The common thread is that they treat boredom as a shared project instead of a verdict on you. The −30 answers hear an accusation and answer with a defence — "I've been busy," "nothing is wrong" — which tells her the subject is closed, when the subject was her.</p>
+
+          <h4>The real-talk question</h4>
+          <p>Every stage ends with a version of the same question: <em>what would you do without me?</em> It is not a request for a poem. It is a question about weight and about fear. The best answers say both — you would feel it, and you are not asking her to carry it. Total dependence and total independence fail for the same reason: neither of them tells her the truth about a person she is deciding to keep.</p>
+
+          <div class="pull"><b>Reading your rank</b>S is a habit, not a talent. Most players move up a full rank between their first and third run, because they stop answering the sentence and start answering the person who wrote it.</div>
+        </div>
+      </section>
+
+      <!-- AdSense slot — second in-article unit can be placed here after approval -->
+
+      <section id="scoring">
+        <p class="kicker">The rules</p>
+        <h2>How the affection score works</h2>
+        <p>Each stage starts at 50%. All five answers move the number, and a reply that drops it to 0 ends the stage on the spot. The points are not a moral score. They measure how much of three things an answer carries: <strong>the feeling</strong>, <strong>the request</strong>, and <strong>her room to answer</strong>.</p>
+        <div class="tblWrap">
+          <table class="sc">
+            <thead><tr><th>Your answer</th><th>Points</th><th>What it signals</th></tr></thead>
+            <tbody>
+              <tr><td>Names the feeling and makes one small, concrete request</td><td class="up">+20</td><td>Secure and readable. She knows where she stands and what to do next.</td></tr>
+              <tr><td>Warm and agreeable, but says nothing about your own state</td><td class="mid">+5</td><td>Safe and forgettable. The problem stays exactly where it was.</td></tr>
+              <tr><td>Hides the hurt in a joke, or agrees while you don't</td><td class="down">−15</td><td>Self-erasing. The resentment is now on a timer.</td></tr>
+              <tr><td>Wins the argument, corrects her, or goes cold</td><td class="crit">−30</td><td>Defensive or controlling. The point survives; the connection does not.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="tblWrap">
+          <table class="sc">
+            <thead><tr><th>Rank</th><th>Affection</th><th>How to read it</th></tr></thead>
+            <tbody>
+              <tr><td><b>S</b></td><td>90 – 100%</td><td>Perfect read. You answered the person, not the sentence.</td></tr>
+              <tr><td><b>A</b></td><td>75 – 89%</td><td>Solid partner material. One line short of effortless.</td></tr>
+              <tr><td><b>B</b></td><td>60 – 74%</td><td>Average. The trick questions got you — and trick questions are just ordinary questions asked at the wrong moment.</td></tr>
+              <tr><td><b>C</b></td><td>45 – 59%</td><td>Yellow flag. Fine on a good day, expensive on a bad one.</td></tr>
+              <tr><td><b>F</b></td><td>under 45%</td><td>Rookie, or the affection gauge hit zero. Read the notes and run it again.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="muted">Best scores are kept per stage in your own browser, so you can watch a rank move between attempts. Nothing is uploaded.</p>
+      </section>
+
+      <section id="faq">
+        <p class="kicker">Questions</p>
+        <h2>Frequently asked</h2>
+
+        <details class="faq"><summary>Is Love Survival Quiz free?</summary>
+          <p>Yes. All four stages, both languages and the guides are free. There is no account, no download and no paywall.</p></details>
+
+        <details class="faq"><summary>Is it based on real psychology?</summary>
+          <p>The scenarios are original fiction, but the dynamics behind them are drawn from published research on attraction and couples' communication — the uncertainty effect in early attraction, bids for connection and repair attempts in conflict, and self-expansion in long-term relationships. It is a game, not a diagnostic test: no result here says anything certain about you or your relationship.</p></details>
+
+        <details class="faq"><summary>Why do answers that feel polite score so low?</summary>
+          <p>Because politeness answers the situation, not the person. "It's fine" is kind in the moment and leaves her guessing about what you actually feel — and guessing is what wears a relationship down. Most low scores in the game are not rude lines; they are lines that hide the speaker.</p></details>
+
+        <details class="faq"><summary>What does the site store about me?</summary>
+          <p>Your language choice and best score per stage, in your own browser's local storage. No account, no email address, no analytics profile. See the <a href="privacy.html">Privacy Policy</a> for the full detail.</p></details>
+
+        <details class="faq"><summary>Can I play in Korean?</summary>
+          <p>Yes. Use the <strong>KR / EN</strong> toggle in the top corner. Your choice is remembered on that device; the site itself opens in English.</p></details>
+
+        <details class="faq"><summary>Does it work on a phone?</summary>
+          <p>It was designed for one. The game runs in the browser with no app, and it works on desktop too.</p></details>
+
+        <details class="faq"><summary>Is this therapy or relationship advice?</summary>
+          <p>No. It is entertainment with a psychology reading list attached. If something in your relationship is hurting you, a real conversation — or a professional — will do more than any quiz.</p></details>
+      </section>
+
+      <p class="muted" style="margin-top:26px">Love Survival Quiz is for entertainment. The characters are fictional, the results are not predictions, and no answer here should be used to pressure another person. If you are in a relationship where you feel unsafe — where there is control, threats or violence — that is not a quiz question: contact a local support service or emergency number in your country.</p>
+
+      <a class="topLink" href="#top">↑ Back to the quiz</a>
+    </main>
+
+    <footer class="siteFoot">
+      <div class="fnav">
+        <a href="./">Play the quiz</a>
+        <a href="about.html">About</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="mailto:xhakr007@gmail.com">Contact</a>
+      </div>
+      <p class="copy">© 2026 Love Survival Quiz · An independent project made in Ulsan, South Korea. All scenarios and guides are original content.</p>
+    </footer>
+  </div>
+</div>
+
+<script>
+(function(){
+'use strict';
+
+/* ---------------- error capture (diagnostics only) ---------------- */
+window.__errs = [];
+window.addEventListener('error', function(e){ window.__errs.push((e.message||'err')+'@'+(e.lineno||0)); });
+window.addEventListener('unhandledrejection', function(e){ window.__errs.push('rejection:'+String(e.reason)); });
+
+/* ---------------- storage ---------------- */
+var LS = { lang:'lsq.lang', langv:'lsq.langv', mute:'lsq.mute', best:'lsq.best.' };
+var LANG_VER = '2';   /* bumped when English became the default */
+var store = {
+  get: function(k, d){ try{ var v = localStorage.getItem(k); return v===null ? d : v; }catch(e){ return d; } },
+  set: function(k, v){ try{ localStorage.setItem(k, v); }catch(e){} }
+};
+
+/* ---------------- starting language ---------------- */
+/* English opens the quiz. A language saved before this update came from the
+   older Korean-first build, so it is ignored once (LANG_VER). After the user
+   taps EN or KR themselves, the version key is written and their choice sticks. */
+function initialLang(){
+  if(store.get(LS.langv,'') !== LANG_VER) return 'en';
+  return store.get(LS.lang,'en') === 'ko' ? 'ko' : 'en';
+}
+
+/* ---------------- copy ---------------- */
+var T = {
+  ko: {
+    brand:'LOVE SURVIVAL', title:'연애 생존 퀴즈',
+    tagline:'다정한 말이 늘 정답은 아니다',
+    meta:'4가지 상황 · 20문항 · 고난도',
+    pick:'어느 상황부터 들어갈까',
+    best:'최고 기록', noBest:'아직 기록 없음',
+    q:'5문항', her:'지은', you:'나', online:'온라인',
+    aff:'호감도', next:'다음', seeResult:'결과 보기',
+    noteTag:'심리 해설', typing:'지은 입력 중',
+    again:'다시 하기', nextStage:'다음 스테이지', choose:'스테이지 선택',
+    finalAff:'최종 호감도', bestNow:'새 최고 기록', goTitle:'연애 위기',
+    picks:'내 선택 돌아보기',
+    foot:'재미로 보는 심리 시뮬레이션 · 진짜 사람은 훨씬 복잡합니다'
+  },
+  en: {
+    brand:'LOVE SURVIVAL', title:'Love Survival Quiz',
+    tagline:'Warm words aren’t always the right answer.',
+    meta:'4 stages · 20 questions · hard',
+    pick:'Pick a situation',
+    best:'Best', noBest:'No record yet',
+    q:'5 Qs', her:'Jieun', you:'Me', online:'online',
+    aff:'Affection', next:'Next', seeResult:'See result',
+    noteTag:'WHY IT WORKS', typing:'Jieun is typing',
+    again:'Play again', nextStage:'Next stage', choose:'Choose stage',
+    finalAff:'Final affection', bestNow:'NEW BEST', goTitle:'IT’S OVER',
+    picks:'Your choices',
+    foot:'For fun only. Real people are far more complicated.'
+  }
+};
+var RANK_COPY = {
+  S:{ ko:['완벽한 연애 고수','그녀의 말은 곧 마음. 넌 그걸 읽는다.'], en:['Perfect Read','Her words were her heart. You read every line.'] },
+  A:{ ko:['안정권 남자친구','한 끗 아쉽지만, 싸워도 잘 풀리는 타입.'], en:['Solid Boyfriend','One step short, but built to last.'] },
+  B:{ ko:['평타男','함정 질문에서 무너진다. 그 한 끗이 전부다.'], en:['Average Joe','The trick questions get you. That one line is everything.'] },
+  C:{ ko:['경고등 켜진 남자','지금은 좋아도, 한 번 어긋나면 크게 다친다.'], en:['Yellow Flag','Fine today, one wrong line from a crash.'] },
+  F:{ ko:['연애 초보','말과 정반대로 움직였다. 다시 읽어보자.'], en:['Rookie','You played against her words. Read again.'] }
+};
+var GO_COPY = {
+  ko:['관계 파국','호감도 0%. 그녀의 마지막 카톡은 읽씹이다.'],
+  en:['It’s Over','Affection 0%. Her last text left you on read.']
+};
+var RORDER = { S:0, A:1, B:2, C:3, F:4 };
+
+/* ---------------- stages / questions ---------------- */
+var ST = [
+{
+  id:'crush', icon:'☕',
+  ko:{n:'썸 단계', s:'밀당 · 질투 · 진짜 속내'},
+  en:{n:'Crush Stage', s:'Push-pull, jealousy, real intent'},
+  qs:[
+    { ko:{ ctx:'썸 4주 차 · 새벽 1시 · 그녀 스토리엔 낯선 남자', msg:'오늘은 답장 못 할 것 같아 ㅎㅎ', opts:[
+        {t:'알겠어. 재밌게 놀다 와. 대신 내일 아침에 어제 뭐 했는지 들려줘 — 나 궁금해서 잠 못 잘 것 같아 ㅋㅋ', d:20, r:'ㅋㅋ 뭐야, 안 물어보는 척. (잠시 뒤) 걔 그냥 회사 사람이야. 내일 얘기해줄게.', w:'확인을 요구하지 않으면서 궁금증은 남긴다. 물어보지 않으면 그녀가 먼저 해명한다. "잠 못 잘 것 같아"가 귀여운 압박이 되어 주도권이 이쪽에 남는다.'},
+        {t:'응, 즐거운 밤 보내~ 내일 연락해.', d:5, r:'고마워 ㅎㅎ (그 뒤로 대화가 끊긴다)', w:'배려는 맞지만 정보도 감정도 없다. 이 답을 받은 그녀는 "이 사람은 별로 신경 안 쓰나"를 혼자 판단해야 한다.'},
+        {t:'재밌게 놀아. 근데 그 사진, 나 좀 신경 쓰이긴 하네 ㅋㅋ', d:-15, r:'아… 그거 신경 쓰였어? 미안 ㅋㅋ', w:'솔직함과 불안은 다르다. "신경 쓰인다"를 먼저 말하면 그녀는 다음 사진을 가리거나, 일부러 한 장 더 올린다.'},
+        {t:'바쁜 거 알겠어. 나도 오늘 약속 있어서 잘됐네 ㅋㅋ', d:-30, r:'…아 그래? ㅋㅋ 잘됐네. (대화가 거기서 끝난다)', w:'여유를 부리는 척하면 그녀는 "이 사람은 나 없이도 잘 산다"로 읽는다. 밀당이 무관심으로 보이는 순간, 그녀는 마음을 접는다.'}
+      ]},
+      en:{ ctx:'Week 4 · 1 AM · a strange guy in her story', msg:'Can’t really text tonight ㅎㅎ', opts:[
+        {t:'Got it — go have fun. But tomorrow morning tell me what you got up to; I won’t sleep wondering ㅋㅋ', d:20, r:'ㅋㅋ what, pretending you’re not asking? (Later) He’s just someone from work. I’ll tell you tomorrow.', w:'Keep the curiosity, drop the interrogation. Ask for no confirmation and she explains first. “I won’t sleep” lands as charming pressure, and the frame stays yours.'},
+        {t:'Okay, enjoy your night~ text me tomorrow.', d:5, r:'Thanks ㅎㅎ (and that’s the end of it)', w:'Caring, with neither information nor feeling. She has to decide alone whether you care — and that’s never attractive.'},
+        {t:'Have fun. That photo does bother me a bit, though ㅋㅋ', d:-15, r:'Oh… it bothered you? Sorry ㅋㅋ', w:'Honesty and insecurity aren’t the same. Say it first and she’ll either hide the next photo or post one to test you.'},
+        {t:'Busy night, got it. Good thing I have plans too ㅋㅋ', d:-30, r:'…oh really? ㅋㅋ good for you. (That’s where it ends.)', w:'Playing it cool reads to her as “he’s fine without me.” The moment playing hard to get looks like indifference, she starts letting go.'}
+      ]}
+    },
+    { ko:{ ctx:'술 한잔한 밤 · 그녀가 툭', msg:'내 전 남자친구는 이런 말 안 했는데… 아 미안 ㅋㅋ', opts:[
+        {t:'괜찮아, 말해도 돼. 솔직히 지금 그 얘기 들으니까 잘해주고 싶어지네 — 나도 그렇게 기억에 남고 싶다.', d:20, r:'…야, 그렇게 말하면 내가 더 민망해지잖아 ㅋㅋ', w:'비교에 맞서지 않고 그녀의 자존심을 세워준다. "기억에 남고 싶다"가 질투 대신 확신을 준다.'},
+        {t:'아 그래? 그 사람은 어떤 걸 잘했는데?', d:5, r:'그냥… 사소한 거 다 기억해줬어.', w:'호기심은 자연스럽지만 비교의 재료를 대주는 셈이다. 그녀가 왜 이 얘기를 꺼냈는지(지금 네가 어떤지 확인)는 그대로 남는다.'},
+        {t:'그 사람 얘기 들으니까 나도 좀 긴장되는데? 나 더 잘해야겠다 ㅋㅋ', d:-15, r:'뭐야, 왜 긴장해 ㅋㅋ', w:'겸손하고 귀여워 보이지만 스스로를 그 사람 아래에 놓는다. 그녀는 "이 사람은 나를 다른 남자와 비교하며 산다"를 기억한다.'},
+        {t:'그랬구나. 근데 사람마다 표현 방식이 다르니까, 나는 내 방식대로 할게.', d:-30, r:'…응. 그렇지 뭐.', w:'맞는 말이지만 감정을 건너뛴 설명이다. 그녀는 "이 사람은 내 서운함을 정리할 문제로 본다"를 느낀다.'}
+      ]},
+      en:{ ctx:'A night of drinks · she says it out of nowhere', msg:'My ex never said that… oh, sorry ㅋㅋ', opts:[
+        {t:'It’s fine, you can say it. Honestly it makes me want to be better to you — I want to be the one you remember like that.', d:20, r:'…hey, now I’m embarrassed ㅋㅋ', w:'Don’t take the comparison; lift her pride instead. “The one you remember” gives certainty where jealousy gives a mess.'},
+        {t:'Yeah? What did he do well?', d:5, r:'Just… he remembered the small things.', w:'Natural curiosity, but you’re handing her material for comparison. You still haven’t read why she brought him up.'},
+        {t:'Hearing about him makes me nervous — I’d better step it up ㅋㅋ', d:-15, r:'What, why are you nervous ㅋㅋ', w:'It sounds humble and sweet; it also puts you below him. She remembers that you live comparing yourself to other men.'},
+        {t:'I get it. But everyone expresses things differently — I’ll just do it my way.', d:-30, r:'…yeah. I guess so.', w:'Correct and mature, and it skips the feeling. She hears that her discomfort is a problem to be reasoned away.'}
+      ]}
+    },
+    { ko:{ ctx:'썸 4주 차 · 새벽 통화', msg:'우리… 이거 뭐야? 나 요즘 자꾸 헷갈려.', opts:[
+        {t:'나도 헷갈렸어. 근데 하나는 확실해 — 나는 너를 더 보고 싶어. 나머지는 천천히 정하자.', d:20, r:'…응. 그 한마디면 됐어.', w:'감정에는 확신을, 이름표에는 여백을 준다. 몰아붙이면 도망가고 확신이 없으면 불안해진다. 둘을 나눠서 주는 게 정답이다.'},
+        {t:'나도 요즘 생각 중이야. 조금만 더 시간 두자.', d:5, r:'응… 천천히 하자.', w:'성실하지만 그녀의 불안은 그대로 남는다. "생각 중"은 그녀에게 "아직 나를 선택하지 않았다"로 읽힌다.'},
+        {t:'나는 지금이 좋아. 굳이 이름 붙이면 오히려 어색해지지 않을까?', d:-15, r:'…그렇게 생각하는구나.', w:'성숙해 보이지만 그녀의 불안을 "괜히 조급해하는 것"으로 넘겨짚는 말이다. 이름표를 미루는 쪽은 대개 떠날 준비가 된 쪽이다.'},
+        {t:'그런 건 자연스럽게 정해지는 거지. 우리 지금 잘 지내고 있잖아.', d:-30, r:'응… 그렇네.', w:'정답처럼 들리지만 그녀가 물은 건 정의가 아니라 확신이다. 잘 지내는지 묻는 사람에게 "잘 지내고 있다"고 되돌려주면 아무것도 주지 않은 것이다.'}
+      ]},
+      en:{ ctx:'Week 4 · a late-night call', msg:'What… are we? I keep getting confused lately.', opts:[
+        {t:'I’ve been confused too. But one thing’s certain — I want to see more of you. We can name the rest slowly.', d:20, r:'…okay. That one line was enough.', w:'Give certainty to the feeling and space to the label. Push and she bolts; withhold and she panics. Split them and you win both.'},
+        {t:'I’ve been thinking about it too. Let’s give it a bit more time.', d:5, r:'Yeah… slowly.', w:'Honest, but her anxiety stays. “Still thinking” reads to her as “I haven’t chosen you yet.”'},
+        {t:'I like what we have. Giving it a name might just make it awkward, no?', d:-15, r:'…so that’s how you see it.', w:'It sounds grown-up, but it takes her anxiety and calls it impatience. Whoever postpones the label is usually the one ready to leave.'},
+        {t:'These things sort themselves out. We’re doing well, aren’t we?', d:-30, r:'Yeah… I suppose.', w:'Sounds like the right answer. She didn’t ask for a definition, she asked for certainty — and “we’re doing well” gives her nothing.'}
+      ]}
+    },
+    { ko:{ ctx:'새벽 3시 · 벨이 다섯 번 울린다', msg:'…야, 나 지금 네 집 앞인데. 나갈 수 있어?', opts:[
+        {t:'지금 내려갈게. 택시 탔으면 거기서 내리지 말고 기다려 — 문 앞까지 데려다줄게.', d:20, r:'…응. 고마워. (목소리가 조금 풀린다)', w:'달려가되 무너지지 않는다. 경계를 지키는 배려가 오히려 "이 사람은 안전하다"를 만든다. 새벽의 취기는 애정이 아니라 외로움일 때가 많다.'},
+        {t:'내려갈게. 무슨 일 있어? 얼른 와.', d:5, r:'…그냥. 보고 싶었어. (조금 풀린다)', w:'달려가는 건 맞지만 질문이 먼저다. 이미 문 앞까지 온 사람에게 이유를 요구하면 용기가 식는다.'},
+        {t:'나갈게. 근데 다음엔 이 시간에 혼자 다니면 위험하니까 미리 말해줘.', d:-15, r:'…응, 미안.', w:'걱정으로 포장했지만 그녀에게는 심야 외출 금지다. 배려라는 이름의 통제는 가장 받아들이기 어려운 형태로 온다.'},
+        {t:'지금 나가면 내일 아침에 후회할걸? 내일 얘기하자, 응?', d:-30, r:'…응. 미안.', w:'위로가 아니라 일정 관리다. 그녀가 문 앞까지 온 이유를 "술 김에"로 단정한 순간, 다음 새벽은 없다.'}
+      ]},
+      en:{ ctx:'3 AM · the bell rings five times', msg:'…hey, I’m outside your place. Can you come out?', opts:[
+        {t:'Coming down. If you took a taxi, don’t get out — wait for me, I’ll walk you to the door.', d:20, r:'…okay. Thank you. (Her voice loosens a little)', w:'Run to her without falling apart. Care with a boundary is what makes you feel safe. A 3 AM drunk call is often loneliness, not love.'},
+        {t:'I’ll come down. What happened? Hurry over.', d:5, r:'…nothing. Just wanted to see you. (She softens)', w:'Running to her is right; the question comes first. She already came to your door — asking for a reason now cools her nerve.'},
+        {t:'I’ll be right out. Next time, tell me first — it’s dangerous walking alone at this hour.', d:-15, r:'…okay. Sorry.', w:'Worry dressed as a rule is still a rule. Care that arrives as a curfew is the hardest kind to accept.'},
+        {t:'You’ll regret this by morning. Let’s talk tomorrow, okay?', d:-30, r:'…yeah. Sorry.', w:'That’s scheduling, not comfort. Decide it was the alcohol and there is no next 3 AM.'}
+      ]}
+    },
+    { ko:{ ctx:'썸 5주 차 · 그녀가 툭', msg:'나 오늘 소개팅 가기로 했어 ㅎㅎ 엄마가 자꾸 그래서.', opts:[
+        {t:'그래? 그럼 오늘은 내가 그 사람보다 재밌어야겠네. 저녁에 맛있는 거 사줄게 — 대신 후기는 솔직하게 해줘.', d:20, r:'…너 왜 이렇게 여유 있어? ㅋㅋ (밤 11시, 소개팅 취소했다는 문자가 온다)', w:'흔들리지 않는 쪽이 매력적이다. 질투로 반응하면 그녀는 "이 사람은 내가 떠날까 봐 무서워한다"를 확인하고 시험을 계속한다.'},
+        {t:'아… 그래. 잘 다녀와. 재밌었으면 좋겠다.', d:5, r:'응 ㅎㅎ (답장이 느려진다)', w:'상처를 숨긴 것까지는 좋지만 재미도 확신도 없다. 그녀는 이 답을 "별로 신경 안 쓰네"로 읽는다.'},
+        {t:'소개팅이라니, 나 좀 서운한데. 그래도 네가 결정할 일이지.', d:-15, r:'…그렇게 말하면 나도 마음이 무거워져.', w:'서운함을 말한 건 좋지만 마지막에 판을 떠난다. 감정을 놓고 물러나면 선택의 부담은 그녀 혼자 진다.'},
+        {t:'어머니가 그렇다니 어쩔 수 없지. 잘 다녀와, 나는 내 주말 계획 짜둘게.', d:-30, r:'…응. 알겠어. (그날 밤 연락 없음)', w:'이해하는 척하며 물러나면 그녀는 "이 사람은 나를 붙잡지 않는다"를 확인한다. 여유와 포기는 상대에게 같은 모습으로 보인다.'}
+      ]},
+      en:{ ctx:'Week 5 · she drops it casually', msg:'I’m going on a blind date today ㅎㅎ my mom keeps pushing.', opts:[
+        {t:'Yeah? Then I’d better be more fun than him today. Dinner’s on me — just give me the honest review.', d:20, r:'…why are you so relaxed? ㅋㅋ (11 PM: a text saying she cancelled)', w:'Whoever doesn’t flinch is the one who’s attractive. Answer with jealousy and she confirms you’re afraid she’ll leave — and keeps testing.'},
+        {t:'Oh… okay. Have a good time. I hope it’s fun.', d:5, r:'Thanks ㅎㅎ (her replies slow down)', w:'Hiding the hurt is fine; having no playfulness or certainty isn’t. She reads this as “he doesn’t really care.”'},
+        {t:'A blind date? That stings a little. Still, it’s your call.', d:-15, r:'…saying it like that makes it heavy for me.', w:'Naming the sting is fine; ending on “your call” walks off the board. Leave the feeling and she carries the whole choice alone.'},
+        {t:'If your mom insists, what can you do. Have fun — I’ll sort out my weekend.', d:-30, r:'…okay. Got it. (No word that night)', w:'Understanding on the surface, retreating underneath. She confirms that you won’t hold on — and ease and surrender look the same to her.'}
+      ]}
+    }
+  ]
+},
+{
+  id:'date', icon:'🍷',
+  ko:{n:'데이트·카톡', s:'거리두기 · 함정 질문'},
+  en:{n:'Date & Text', s:'Distancing, trick questions'},
+  qs:[
+    { ko:{ ctx:'이틀째 · 읽고 답장 없음', msg:'아 미안! 폰 봤는데 답장을 못 했네 ㅎㅎ', opts:[
+        {t:'괜찮아. 근데 나는 답장 없으면 좀 신경 쓰이더라. 다음엔 바쁘면 "이따 연락할게" 한 줄만 부탁해.', d:20, r:'…응, 그렇게 할게. (그 뒤로 미안하다는 말이 두 번 더 온다)', w:'감정 + 구체적 요청. 비난 없이 기준을 세우면 그녀는 지킬 수 있는 것을 지킨다. 서운함을 삼키면 다음에 더 크게 터진다.'},
+        {t:'괜찮아~ 바쁠 수 있지. 나도 요즘 정신없었어.', d:5, r:'고마워 ㅠㅠ 역시 넌 이해심이 깊어.', w:'이해는 되지만 두 번, 세 번 반복된다. 웃으면서 넘긴 서운함은 사라지지 않고 쌓인다.'},
+        {t:'아니야, 나 괜찮아. 신경 쓰지 마 ㅎㅎ', d:-15, r:'고마워 ㅠㅠ', w:'이해심으로 포장한 회피다. 서운함을 스스로 지우면 상대는 같은 일을 반복하고, 쌓인 것은 엉뚱한 날 터진다.'},
+        {t:'바쁜 건 이해하는데, 솔직히 답장 하나가 그렇게 어려운 일인가 싶기도 하고.', d:-30, r:'…그렇게 말하면 나도 변명밖에 안 나와.', w:'맞는 말이지만 그녀에게는 재판이다. 논리로 이긴 자리에 남는 건 설명뿐이고 애정은 없다.'}
+      ]},
+      en:{ ctx:'Day two · read, not answered', msg:'Oh sorry! I saw it and never got to reply ㅎㅎ', opts:[
+        {t:'It’s okay. Silence does get to me, though. Next time you’re busy, one line — “talk later” — is all I need.', d:20, r:'…Okay, I will. (Two more apologies follow)', w:'Feeling plus a specific request. Set a standard without blame and she keeps it. Swallow it and it comes back bigger.'},
+        {t:'It’s fine~ people get busy. I’ve been swamped too.', d:5, r:'Thank you ㅠㅠ you’re so understanding.', w:'Understanding, but it happens twice, then three times. A hurt you smile through doesn’t disappear; it stacks.'},
+        {t:'No, it’s fine. Don’t worry about it ㅎㅎ', d:-15, r:'Thanks ㅠㅠ', w:'Avoidance in the costume of generosity. Erase your own hurt and she repeats it — until it comes out somewhere you didn’t plan.'},
+        {t:'I get being busy. Though honestly, is one reply that hard?', d:-30, r:'…say that and all I have left is excuses.', w:'True and fair, and to her it’s a trial. Win the argument and what’s left in the room is explaining, not affection.'}
+      ]}
+    },
+    { ko:{ ctx:'두 번째 데이트 · 그녀가 폰을 보며 계속 웃는다', msg:'응? 아 그냥 회사 얘기야 ㅋㅋ 왜?', opts:[
+        {t:'재밌는 얘기 중이구나. 나는 지금 네 얼굴 보는 게 더 재밌는데.', d:20, r:'(폰을 엎는다) …이런 말 하는 사람 처음이야.', w:'주의를 돌리되 심문하지 않는다. "누구야" 대신 "나를 봐줘"를 웃으면서 주는 쪽이 훨씬 세다.'},
+        {t:'누구랑 그렇게 재밌게 얘기해? ㅋㅋ', d:5, r:'회사 사람 ㅋㅋ', w:'가볍게 넘긴 척했지만 결국 확인을 물었다. 답을 들을수록 안심은 오지 않는다.'},
+        {t:'나랑 있는데 다른 생각하면 서운하지 ㅎㅎ 농담이야, 편하게 해.', d:-15, r:'아 미안 ㅋㅋ (폰을 내려놓는다)', w:'서운함을 농담으로 포장하면 상대는 웃고 넘기지만, 넘긴 감정은 사라지지 않는다. 농담은 면죄부가 아니다.'},
+        {t:'폰 볼 일 많으면 오늘은 여기서 마무리할까? 다음에 제대로 보자.', d:-30, r:'…아니야, 괜찮아. 미안.', w:'여유를 가장한 회수다. 상대는 "이 사람은 내가 아니어도 된다"를 읽고, 그 순간 데이트의 온도가 사라진다.'}
+      ]},
+      en:{ ctx:'Second date · she keeps smiling at her phone', msg:'Hm? Oh it’s just work stuff ㅋㅋ why?', opts:[
+        {t:'Sounds like a fun conversation. I’m having more fun looking at your face.', d:20, r:'(Turns her phone face down) …no one’s ever said that to me.', w:'Redirect attention without interrogating. “Look at me,” said with a smile, is far stronger than “who is it?”'},
+        {t:'Who’s got you laughing like that? ㅋㅋ', d:5, r:'Someone from work ㅋㅋ', w:'Pretended it was light, but you still asked. The more answers you get, the less reassured you are.'},
+        {t:'Being ignored stings a little ㅎㅎ just kidding — do your thing.', d:-15, r:'Oh sorry ㅋㅋ (puts the phone down)', w:'A joke is a lid, not a cure. She laughs it off and the hurt stays, just unaddressed.'},
+        {t:'If you’ve got a lot to handle, should we call it here? Let’s do it properly next time.', d:-30, r:'…no, it’s fine. Sorry.', w:'Retreat dressed as ease. She reads “he doesn’t need me here,” and the date loses its temperature.'}
+      ]}
+    },
+    { ko:{ ctx:'단골 레스토랑 · 웨이터가 "또 오셨네요"', msg:'여기 자주 와? 나 말고 누구랑?', opts:[
+        {t:'응, 몇 번 왔어. 근데 이 자리에 앉는 건 처음이네.', d:20, r:'…뭐야, 말 잘한다 ㅋㅋ', w:'숨기지 않고, 과거를 지금과 섞지 않는다. 솔직함과 여백이 같이 있으면 그녀의 상상은 확신으로 바뀐다.'},
+        {t:'응, 예전에 자주 왔어. 여기 파스타가 진짜 맛있어.', d:5, r:'아… 그렇구나.', w:'자연스럽지만 질문을 흘렸다. 그녀는 이미 다른 사람을 그리고 있고, 그 그림은 지워지지 않았다.'},
+        {t:'왜, 신경 쓰여? ㅋㅋ 나는 너랑 오는 게 제일 좋아.', d:-15, r:'…뭐야, 말 잘한다 ㅋㅋ (표정은 굳어 있다)', w:'달래는 말로 넘겨짚으면 대답이 회피가 된다. 그녀가 확인하려던 건 칭찬이 아니라 숨기는 게 있는지다.'},
+        {t:'사람마다 다 오는 곳이지. 나만 특별할 필요는 없잖아.', d:-30, r:'…그렇네. (메뉴판만 본다)', w:'논리적으로 완벽하지만 그녀가 원한 건 사실 확인이 아니라 안심이다. 정답을 주고 마음을 잃는 대표적인 답.'}
+      ]},
+      en:{ ctx:'A regular restaurant · “Welcome back, sir”', msg:'You come here a lot? With who, besides me?', opts:[
+        {t:'Yeah, a few times. But this seat is a first.', d:20, r:'…what, since when do you talk like that ㅋㅋ', w:'Don’t hide it, and don’t mix the past into the present. Honesty plus a little space turns her imagining into certainty.'},
+        {t:'Yeah, I come here a lot. The pasta’s genuinely good.', d:5, r:'Oh… I see.', w:'Natural, but you slid past her question. She’s already picturing someone else, and the picture stays.'},
+        {t:'Why, does it bother you? ㅋㅋ You’re my favorite person to come here with.', d:-15, r:'…what, smooth talker ㅋㅋ (her face doesn’t move)', w:'Soothing that assumes the question. She wasn’t asking for a compliment; she was checking whether you hide things.'},
+        {t:'Everyone has their spots. I don’t need to be special.', d:-30, r:'…right. (She reads the menu.)', w:'Logically flawless, emotionally empty. The perfect answer that costs you the person — a classic.'}
+      ]}
+    },
+    { ko:{ ctx:'계산대 앞 · 그녀가 카드를 먼저 꺼낸다', msg:'오늘은 내가 낼게. 내가 부른 거잖아.', opts:[
+        {t:'그래, 오늘은 네가. 대신 다음엔 내가 맛있는 걸로 갚을게.', d:20, r:'응, 그럼 다음은 네가 ㅎㅎ (다음 약속이 그 자리에서 잡힌다)', w:'자존심 싸움을 피하고 다음을 남긴다. 계산을 양보하는 게 아니라 관계의 다음 장을 만드는 것이다.'},
+        {t:'아니야, 내가 낼게. 다음에 네가 사줘.', d:5, r:'…그래, 고마워.', w:'예의는 맞지만 그녀의 말("내가 부른 거잖아")을 듣지 않았다. 배려가 상대의 뜻을 지우면 배려가 아니다.'},
+        {t:'아 진짜? 고마워, 그럼 다음에 내가 두 배로 갚을게 ㅋㅋ', d:-15, r:'ㅋㅋ 두 배는 부담인데.', w:'고마움을 빚으로 만들면 그녀는 호의를 베푼 게 아니라 거래를 한 기분이 된다. 가볍게 받아들이는 게 더 어른이다.'},
+        {t:'요즘은 여자가 내는 게 트렌드긴 한데, 그래도 내가 내는 게 좋지 않아?', d:-30, r:'…아, 응. 그럼 네가 내.', w:'시대 논리로 포장했지만 결론은 "내 말이 맞다"다. 그녀의 제안이 취소되는 순간 고맙다는 말도 사라진다.'}
+      ]},
+      en:{ ctx:'At the counter · she takes out her card first', msg:'I’ll get this one. I’m the one who asked you out.', opts:[
+        {t:'Alright, you today. Next time I’ll pay you back with something good.', d:20, r:'Deal — then it’s you next time ㅎㅎ (the next date gets set right there)', w:'Skip the pride fight and leave a next. You’re not giving up the bill; you’re writing the next chapter.'},
+        {t:'No, let me. You get the next one.', d:5, r:'…Okay. Thanks.', w:'Polite, but you didn’t hear what she said: “I asked you out.” Care that erases her intent isn’t care.'},
+        {t:'Really? Thanks — I’ll pay you back double next time ㅋㅋ', d:-15, r:'ㅋㅋ double sounds like a lot.', w:'Gratitude turned into debt makes her feel she made a trade, not a gesture. Taking it lightly is the more grown-up move.'},
+        {t:'Women paying is the trend these days, but honestly, shouldn’t I get this one?', d:-30, r:'…oh, sure. You get it then.', w:'Modern logic, same conclusion: I’m right. The moment her offer is cancelled, the thank-you disappears.'}
+      ]}
+    },
+    { ko:{ ctx:'와인 두 잔 · 그녀가 툭', msg:'너는 전에 만난 사람이랑 왜 헤어졌어?', opts:[
+        {t:'내가 지쳐서 놓았어. 지금 생각하면 그 사람보다 내가 문제였던 것도 같고. 그리고 지금은 이 얘기보다 너를 더 알고 싶어.', d:20, r:'…그렇게 말하는 사람 처음 봤어.', w:'상대를 탓하지 않고 자기 몫을 인정하는 사람은 위험하지 않다. 여기에 현재로 돌아오는 한 문장을 붙이면 완성된다.'},
+        {t:'성격 차이였어. 서로 지쳤고, 지금은 잘 지내.', d:5, r:'아… 그렇구나.', w:'정직하지만 벽이다. 그녀가 물은 건 정보가 아니라 "이 사람과 헤어지면 나는 어떻게 될까"다.'},
+        {t:'내가 부족해서 그랬어. 지금도 생각하면 미안하지. 너한테는 잘해야지.', d:-15, r:'…그렇게 말하면 나는 뭐라고 해야 해.', w:'반성하는 척하지만 그녀를 관찰자로 만든다. 자기 미화도 자기 비하도 상대를 편하게 하지 않는다.'},
+        {t:'여러 이유가 있었어. 정리해서 말하자면 소통 방식이 달랐던 거지.', d:-30, r:'…그렇구나. (대화가 끊긴다)', w:'정확하지만 온도가 없다. 그녀가 들은 건 "이 사람은 헤어짐을 분석하는 사람"이고, 분석은 안심을 주지 않는다.'}
+      ]},
+      en:{ ctx:'Two glasses of wine · she asks out of nowhere', msg:'Why did you break up with the person before me?', opts:[
+        {t:'I got tired and let go. Looking back, I was probably more of the problem than she was. And right now I’d rather learn about you.', d:20, r:'…I’ve never heard anyone say it like that.', w:'Someone who owns their part instead of blaming the ex isn’t dangerous. Add one line that returns to the present and it’s complete.'},
+        {t:'We were too different. We wore each other out — we’re fine now.', d:5, r:'Oh… I see.', w:'Honest, but it’s a wall. She wasn’t asking for information — she was asking what happens to her if this ends.'},
+        {t:'I wasn’t enough for her. I still feel bad about it. I’ll do better with you.', d:-15, r:'…what am I supposed to say to that.', w:'Reflection that turns her into a spectator. Neither self-praise nor self-pity makes the other person comfortable.'},
+        {t:'There were several reasons. If I sum it up, we communicated differently.', d:-30, r:'…I see. (The conversation stops.)', w:'Accurate and cold. What she heard is a man who dissects breakups — and analysis never reassures anyone.'}
+      ]}
+    }
+  ]
+},
+{
+  id:'fight', icon:'🔥',
+  ko:{n:'싸움·위기 탈출', s:'침묵 · 질투 · 주도권'},
+  en:{n:'Fight & Crisis', s:'Silence, jealousy, control'},
+  qs:[
+    { ko:{ ctx:'사흘째 침묵 · 마지막 카톡은 "연락하지 마"', msg:'(새벽 1시, 화면에 "…자?")', opts:[
+        {t:'깨어 있어. 많이 싸웠지만 보고 싶었어. 말 안 해도 돼 — 연락 온 것만으로 좋아.', d:20, r:'(한참 뒤) …나도 보고 싶었어.', w:'화해를 요구하지 않고 문을 연다. 지난 싸움을 다시 꺼내지 않는 것이 먼저다. 그녀가 먼저 온 것 자체가 사과다.'},
+        {t:'응, 안 자. 우리 내일 얘기하자. 잘 자.', d:5, r:'…응, 자.', w:'무난하고 다정하지만 그녀가 용기 낸 연락을 접수만 하고 돌려주지 않았다. 다음 새벽은 오지 않을 수도 있다.'},
+        {t:'자고 있었는데 네 문자 보고 깼어 ㅋㅋ 무슨 일이야?', d:-15, r:'…아 미안, 깨웠네.', w:'솔직한 듯하지만 그녀에게 죄책감을 먼저 준다. 용기 낸 연락은 곧 후회가 되고, 다음엔 망설인다.'},
+        {t:'이 시간엔 자는 게 좋지. 내일 연락할게.', d:-30, r:'…응. 자.', w:'건강 관리 조언은 맞지만 지금 그녀에게 필요한 건 규칙이 아니다. 문을 닫는 말은 늘 바른 말의 모습으로 온다.'}
+      ]},
+      en:{ ctx:'Third day of silence · her last text: “Don’t contact me”', msg:'(1 AM — a message: “…you up?”)', opts:[
+        {t:'I’m up. We fought hard, but I missed you. You don’t have to say anything — hearing from you is enough.', d:20, r:'(A long pause) …I missed you too.', w:'Open the door without demanding a truce. Don’t relitigate the fight. Her reaching out first is the apology.'},
+        {t:'Yeah, still up. Let’s talk tomorrow. Sleep well.', d:5, r:'…yeah. Night.', w:'Safe and warm, but you only received her courage and gave nothing back. There may not be another 1 AM.'},
+        {t:'I was asleep — your text woke me ㅋㅋ what’s going on?', d:-15, r:'…oh, sorry. I woke you.', w:'Honest on the surface, guilt first underneath. Her courage becomes regret, and next time she hesitates.'},
+        {t:'You should sleep at this hour. I’ll contact you tomorrow.', d:-30, r:'…yeah. Night.', w:'Health advice, technically right. But she doesn’t need a rule right now — and a closing line always arrives looking like good sense.'}
+      ]}
+    },
+    { ko:{ ctx:'화해한 다음 날 · 그녀가 문득', msg:'어제는 넘어갔는데… 그때 네가 내 말 끊은 거 아직 생각나.', opts:[
+        {t:'그랬구나, 아직 남아 있었네. 그 순간으로 돌아가면 나는 네 말 끝까지 들었을 거야. 지금 말해줘서 고마워.', d:20, r:'…고마워. 그 말 들으려고 어제 하루 종일 망설였어.', w:'화해는 감정의 청소가 끝났다는 뜻이 아니다. 남은 것을 꺼내게 해주는 쪽이 결국 더 오래 간다.'},
+        {t:'그랬구나. 미안, 나는 그냥 빨리 정리하고 싶었어.', d:5, r:'응…', w:'솔직하지만 그녀의 감정보다 내 사정이 먼저다. 설명이 사과보다 앞서면 사과는 변명이 된다.'},
+        {t:'미안해. 나 정말 고치고 싶어. 뭘 어떻게 하면 될까? 다 맞춰줄게.', d:-15, r:'…그렇게까지는 바라지 않아.', w:'다 맞추겠다는 말은 상대에게 숙제를 준다. 빌기가 길어지면 그녀는 화를 내는 자기 자신을 보게 된다.'},
+        {t:'화해했는데 아직도 남아 있구나. 그럼 그때 무슨 말을 하려던 거였어?', d:-30, r:'(한숨) …됐어.', w:'처음 한마디가 방어다. 분석적으로 묻는 순간 그녀는 인터뷰 대상이 되고, 남은 감정은 기록으로만 남는다.'}
+      ]},
+      en:{ ctx:'The day after making up · she says it quietly', msg:'We let it go yesterday, but… I still think about how you cut me off.', opts:[
+        {t:'I didn’t know it was still there. Back then I’d have heard you to the end. Thank you for saying it now.', d:20, r:'…thank you. I hesitated all day yesterday before saying that.', w:'Making up doesn’t mean the feelings are cleaned up. Whoever lets the leftovers out lasts longer.'},
+        {t:'I see. I’m sorry — I just wanted to get it settled quickly.', d:5, r:'Yeah…', w:'Honest, but your reason comes before her feeling. An explanation ahead of an apology turns the apology into a defense.'},
+        {t:'I’m sorry. I really want to fix this — what should I do? I’ll do whatever you need.', d:-15, r:'…I don’t want it to be like that.', w:'“Whatever you need” hands her homework. The longer the apology, the more she ends up watching herself be angry.'},
+        {t:'We made up and it’s still sitting there. So — what were you trying to say back then?', d:-30, r:'(Sighs) …forget it.', w:'The first word is defense. Interrogate and she becomes an interviewee, her feelings reduced to a record.'}
+      ]}
+    },
+    { ko:{ ctx:'두 달째 이어진 주말 · 그녀의 밤 카톡', msg:'나 요즘 내 감정을 잘 모르겠어. 우리 좀 거리를 두는 게 좋을 것 같아.', opts:[
+        {t:'알겠어. 그렇게 해. 나는 네가 정리될 때까지 조용히 있을게. 필요하면 나를 불러.', d:20, r:'…왜 이렇게 어른이야. 그게 더 미안해지잖아.', w:'붙잡지 않는 것이 가장 강한 붙잡기다. 쫓으면 도망가고, 흔들리지 않으면 그녀가 다시 계산한다.'},
+        {t:'왜? 내가 뭘 잘못했는지 알려줄래?', d:5, r:'네 잘못이 아니야. 그냥… 내 문제.', w:'성실하지만 그녀에게는 정산 요구다. 지금 필요한 건 설명이 아니라 시간이다.'},
+        {t:'알겠어. 네가 원하는 대로 할게. 나는 괜찮으니까 신경 쓰지 마.', d:-15, r:'…왜 더 힘들게 해.', w:'괜찮다는 말이 가장 무겁다. 겸손한 포기는 죄책감을 남기고, 죄책감은 사랑을 빨리 식힌다.'},
+        {t:'거리 두자는 말은 결국 정리하자는 뜻이지. 나도 그렇게 이해할게.', d:-30, r:'…그런 뜻은 아니었는데.', w:'확실하게 물어본 것 같지만 스스로 결론을 내고 통보한다. 없는 이별을 먼저 만드는 가장 빠른 방법이다.'}
+      ]},
+      en:{ ctx:'Two months of weekends like this · her late-night text', msg:'I can’t figure out how I feel lately. I think we should keep some distance.', opts:[
+        {t:'Okay. Let’s do that. I’ll stay quiet until you’ve sorted it out. Call me if you need me.', d:20, r:'…why are you being so grown up about it. That makes me feel worse.', w:'Not holding on is the strongest hold there is. Chase and she runs; stay steady and she recalculates.'},
+        {t:'Why? Tell me what I did wrong.', d:5, r:'It’s not you. It’s just… my problem.', w:'Earnest, but to her it’s a demand for a settlement. What she needs now is time, not an explanation.'},
+        {t:'Okay. Whatever you want. I’m fine — don’t worry about me.', d:-15, r:'…why do you make it harder.', w:'“I’m fine” is the heaviest thing you can say. A humble surrender leaves guilt, and guilt cools love faster than anger.'},
+        {t:'Distance usually means a breakup. I’ll take it that way.', d:-30, r:'…that’s not what I said.', w:'It feels decisive; it’s you drawing the conclusion and informing her. The fastest way to invent a breakup that didn’t exist.'}
+      ]}
+    },
+    { ko:{ ctx:'주말 저녁 · 그녀가 가볍게', msg:'오늘 남사친이랑 영화 봤어 ㅎㅎ 걔랑은 진짜 편해.', opts:[
+        {t:'그래? 좋았겠네. 솔직히 살짝 신경 쓰였어. 그건 내가 너를 좋아해서 그래. 다음 주말은 나랑 보자.', d:20, r:'…그렇게 말하니까 화도 안 나네. 응, 다음 주말 네가 날 잡아.', w:'감정을 숨기지도, 통제하지도 않는다. 인정 + 이유 + 다음 약속. 셋이 다 있어야 그녀가 안심하고 웃는다.'},
+        {t:'아, 걔 진짜 편한 친구야? 나도 한번 만나보고 싶다.', d:5, r:'응 ㅎㅎ 언젠가 소개해줄게.', w:'친근하고 성숙해 보이지만 신경 쓰인다는 말을 하지 않았다. 그녀는 "이 사람은 괜찮은 척한다"를 읽고 더 자극한다.'},
+        {t:'그래? 다행이다, 나는 네가 외로울까 봐 걱정했는데.', d:-15, r:'…외로워서 본 건 아닌데.', w:'걱정으로 포장하면 속이 드러나지 않는다. 그녀는 이 사람의 진짜 감정을 모른 채 계속 시험대에 올린다.'},
+        {t:'친구랑 영화는 편하고 좋지. 나도 이번 주말엔 다른 사람 만나야겠다.', d:-30, r:'…다른 사람? 누구.', w:'여유를 부리려다 보복으로 보인다. 그녀는 "이 사람은 나를 견제 대상으로 본다"를 배운다.'}
+      ]},
+      en:{ ctx:'Saturday evening · she says it lightly', msg:'I saw a movie with my guy friend today ㅎㅎ I’m so comfortable with him.', opts:[
+        {t:'Yeah? Glad it was fun. Honestly it stung a little — because I like you. Next weekend, spend it with me.', d:20, r:'…how do you say that and make me not even mad. Okay, you pick the day.', w:'Hide nothing, control nothing. Admission, reason, next plan — all three, and she relaxes enough to smile.'},
+        {t:'Oh, is he a really close friend? I’d like to meet him sometime.', d:5, r:'Yeah ㅎㅎ I’ll introduce you someday.', w:'Friendly and mature-sounding, but you never said it bothered you. She reads that you’re pretending to be fine and pushes a little harder.'},
+        {t:'Yeah? Good — I was worried you’d be lonely.', d:-15, r:'…I wasn’t lonely, I was having fun.', w:'Worry as a lid. She never learns what you actually feel, so she keeps putting you on the test bench.'},
+        {t:'Friends and movies — comfortable is good. I should see someone this weekend too.', d:-30, r:'…someone? who?', w:'Trying to look easy reads as retaliation. She learns you see her as something to counter, not someone to want.'}
+      ]}
+    },
+    { ko:{ ctx:'새벽 · 그녀가 등을 보인 채', msg:'너는 나 없으면 어떻게 될 것 같아?', opts:[
+        {t:'하루는 아무것도 못 할 거야. 근데 너는 그런 걸 지켜보려고 물은 거 아니잖아. 무슨 일 있어?', d:20, r:'(돌아눕는다) …그냥, 요즘 내가 너한테 너무 기대는 것 같아서.', w:'질문 뒤의 질문을 읽는다. 이 말은 대개 "나는 너에게 얼마나 중요한가"가 아니라 "나는 지금 불안하다"다.'},
+        {t:'음… 하루는 아무것도 못 할 것 같아.', d:5, r:'…응. 그렇구나.', w:'정직하지만 그녀가 준 신호를 받아만 두고 돌려주지 않았다. 그녀는 혼자 결론을 낸다.'},
+        {t:'그런 말 하지 마. 너 없으면 나는 아무것도 아니야.', d:-15, r:'…그렇게 말하면 내가 뭘 어쩌라는 거야.', w:'진심처럼 들리지만 상대에게 무게를 지운다. 사랑과 의존은 다르고, 그녀는 이 말에서 나중에 질 책임을 계산한다.'},
+        {t:'사람은 결국 혼자 적응하는 거야. 나도 너도 그럴 거고.', d:-30, r:'…그렇구나. (등을 돌린다)', w:'철학처럼 들리지만 그녀가 물은 건 존재 증명이다. "결국 혼자"라는 답은 위로가 아니라 체념이다.'}
+      ]},
+      en:{ ctx:'Late night · her back is turned', msg:'What would you do without me?', opts:[
+        {t:'Fall apart for a day. But you didn’t ask that to watch me fall apart. What’s going on?', d:20, r:'(Turns over) …nothing. I just feel like I lean on you too much lately.', w:'Read the question behind the question. It rarely means “how important am I to you” — it means “I’m scared right now.”'},
+        {t:'Hm… I don’t think I’d function for a day.', d:5, r:'…Yeah. I guess.', w:'Honest, but you took her signal and sent nothing back. She’ll draw her own conclusion.'},
+        {t:'Don’t say that. Without you I’m nothing.', d:-15, r:'…what am I supposed to do with that.', w:'It sounds like devotion; it puts a weight on her. Love and dependence are different, and she starts counting what she’ll owe you later.'},
+        {t:'People adapt on their own in the end. You and me both.', d:-30, r:'…right. (She turns her back.)', w:'Philosophy on the surface. She asked for proof she exists to you; “everyone ends up alone” hands her resignation instead.'}
+      ]}
+    }
+  ]
+},
+{
+  id:'rut', icon:'💍',
+  ko:{n:'권태기·진심 확인', s:'관계의 갈림길'},
+  en:{n:'Rut & Real Talk', s:'The fork in the road'},
+  qs:[
+    { ko:{ ctx:'2년 차 · 같은 카페, 같은 자리', msg:'우리 요즘… 너무 편한 거 같지 않아? 좋은 건데, 가끔 심심해.', opts:[
+        {t:'그 말 하려고 오늘 시간 낸 거지. 나도 느꼈어. 이번 주말에 우리가 한 번도 안 해본 걸 해보자 — 네가 정해도 좋아.', d:20, r:'…뭐 하지. 아, 나 진짜 오랜만에 설렌다.', w:'권태는 고백이 아니라 초대다. 인정하고, 즉시 대안을 내고, 고르는 권한까지 넘기면 관계가 다시 움직인다.'},
+        {t:'그럴 수 있지. 우리 좀 새로운 거 해볼까?', d:5, r:'응… 뭘 하면 좋을까.', w:'방향은 맞지만 계획이 없다. "우리"에게 결정을 떠넘기면 그녀는 또 기획자가 되어야 한다.'},
+        {t:'그 마음 이해해. 내가 요즘 너무 무심했지. 앞으로 더 신경 쓸게.', d:-15, r:'…응. 고마워.', w:'반성문 같은 사과는 상대를 심판자로 만든다. 그녀가 원한 건 사과가 아니라 같이 설레는 일이다.'},
+        {t:'2년이면 다들 그래. 우리 괜찮은 편이야.', d:-30, r:'…그래, 다들 그러겠지.', w:'위로인 척하지만 사실은 현상 유지 선언이다. "괜찮은 편"이라는 말은 그녀의 신호를 통계로 덮는다.'}
+      ]},
+      en:{ ctx:'Year two · the same café, the same seat', msg:'Lately… aren’t we a little too comfortable? It’s a good thing, but sometimes I’m bored.', opts:[
+        {t:'You cleared today to say that, didn’t you. I’ve felt it too. This weekend let’s do something we’ve never done — you can pick.', d:20, r:'…what should we do. Oh, I’m actually excited for the first time in ages.', w:'Boredom is an invitation, not a confession. Admit it, offer a fix at once, and hand her the choosing — and it moves again.'},
+        {t:'That’s fair. Should we try something new?', d:5, r:'Yeah… what should we do.', w:'Right direction, no plan. Hand the deciding to “us” and she gets to be the planner again.'},
+        {t:'I get it. I’ve been thoughtless lately. I’ll pay more attention from now on.', d:-15, r:'…okay. Thanks.', w:'An apology like a self-report makes her the judge. She didn’t want an apology; she wanted something to be excited about together.'},
+        {t:'Two years in, everyone’s like this. We’re doing fine.', d:-30, r:'…yeah. I guess we are.', w:'Comfort on the surface, a status-quo declaration underneath. “Doing fine” buries her signal in a statistic.'}
+      ]}
+    },
+    { ko:{ ctx:'친구 결혼식에서 돌아온 밤 · 그녀가 청첩장을 만지며', msg:'오늘 보니까 나도 생각이 많아지더라. 너는 우리 어떻게 생각해?', opts:[
+        {t:'나도 생각해. 구체적으로 말하면, 내년에 집 문제 정리되면 같이 살고 싶어. 지금 네 생각은 어때?', d:20, r:'…네가 그걸 이렇게 바로 말할 줄은. 나 좀 떨린다.', w:'막연한 미래는 불안을 키운다. 시점과 조건이 있는 계획은 확신이 되고, 마지막 질문이 그녀를 주인공으로 만든다.'},
+        {t:'나도 생각은 있어. 조금만 더 시간 두고 얘기하자.', d:5, r:'…응. 언젠가.', w:'성실하지만 그 "언젠가"는 그녀에게 "너와는 아직 모르겠다"로 읽힌다.'},
+        {t:'네가 원하면 나는 언제든 괜찮아. 네가 정해줘.', d:-15, r:'…나 혼자 정하는 건 싫어.', w:'순종적으로 들리지만 결정을 전부 넘긴다. 그녀가 원한 건 허락이 아니라 이 사람의 의지다.'},
+        {t:'지금 결혼 얘기는 부담스럽긴 한데, 감정적으로 접근하면 답이 안 나오지 않아?', d:-30, r:'…응. 그럼 나중에 하자.', w:'정확하지만 차갑다. 그녀의 감정을 "접근 방식의 문제"로 만든 순간, 결혼 얘기는 두 번 다시 나오지 않는다.'}
+      ]},
+      en:{ ctx:'The night after a friend’s wedding · she turns the invitation over', msg:'Watching them today made me think a lot. What do you think about us?', opts:[
+        {t:'I think about it too. Concretely: once the housing thing is settled next year, I want to live together. What do you think right now?', d:20, r:'…I didn’t expect you to say it like that. I’m shaking a little.', w:'A vague future breeds anxiety. A plan with timing and conditions is certainty — and the last question makes her the main character.'},
+        {t:'I do think about it. Let’s talk properly in a bit more time.', d:5, r:'…yeah. Someday.', w:'Earnest, but “someday” reads to her as “not necessarily you.”'},
+        {t:'If you want it, I’m fine with whenever. You decide.', d:-15, r:'…I don’t want to decide alone.', w:'Obedient on the surface, but you hand over all the deciding. She wanted your will, not your permission.'},
+        {t:'Marriage talk is a lot of pressure right now. And isn’t an emotional approach the wrong way to answer?', d:-30, r:'…okay. Let’s not.', w:'Precise and cold. Turn her feeling into a flawed method and marriage never comes up again.'}
+      ]}
+    },
+    { ko:{ ctx:'그녀가 폰을 보다가 — 전 여자친구의 생일 축하 메시지', msg:'이거 뭐야. 아직도 연락해? 생일 축하해줬네.', opts:[
+        {t:'오랜만에 온 거야. 나는 답장 안 했어. 원하면 대화 다 보여줄게 — 앞으로 이런 게 오면 내가 먼저 말할게.', d:20, r:'…응. 그렇게 말하면 이상하게 화가 안 나네.', w:'해명보다 설계다. 그녀가 원한 건 명단이 아니라 "이 사람은 숨기지 않는다"는 확신이다.'},
+        {t:'저번에 온 안부 문자야. 답장 안 했어.', d:5, r:'아… 응.', w:'사실만 말했고 태도가 없다. 그녀에게 지금 필요한 건 정보가 아니라 마음이다.'},
+        {t:'별거 아니야, 미안. 내가 너무 안심시켜 주지 못했네.', d:-15, r:'…내가 이상한 사람 된 것 같아.', w:'사과가 먼저 나오면 숨길 게 있는 것처럼 들린다. 죄 없는 사람의 사과는 의심을 키운다.'},
+        {t:'누가 연락하는 건 내가 통제할 수 없잖아. 중요한 건 지금 내가 너와 있다는 거야.', d:-30, r:'…응. 그렇네. (조용해진다)', w:'논리적으로 맞고 설득력도 있다. 그런데 그녀가 확인하고 싶은 건 "이 사람이 나를 얼마나 아끼는가"지 책임 소재가 아니다.'}
+      ]},
+      en:{ ctx:'She’s on your phone — a birthday message from your ex', msg:'What’s this. You still talk to her? You wished her happy birthday.', opts:[
+        {t:'It came out of nowhere. I haven’t replied. I’ll show you the whole thread if you want — and I’ll tell you first next time something like this lands.', d:20, r:'…Okay. Weirdly, I’m not even angry when you say it like that.', w:'Design the reassurance instead of explaining. She wanted certainty that you don’t hide things, not a list of names.'},
+        {t:'That’s the hello from a while back. I didn’t answer.', d:5, r:'Oh… okay.', w:'Facts only, no stance. What she needs now is your attitude, not your records.'},
+        {t:'It’s nothing, sorry. I should make you feel secure enough not to ask.', d:-15, r:'…now I feel like the strange one.', w:'Apologize first and it sounds like there’s something to hide. An innocent person’s apology feeds the doubt.'},
+        {t:'I can’t control who messages me. What matters is that I’m here with you.', d:-30, r:'…yeah. That’s true. (She goes quiet)', w:'Logically right, even persuasive. But she wasn’t checking where responsibility lies — she was checking how much you treasure her.'}
+      ]}
+    },
+    { ko:{ ctx:'두 달째 이런 주말 · 그녀가 짧게', msg:'이번 주말은 힘들 것 같아. 다음에 보자 ㅎㅎ', opts:[
+        {t:'알겠어. 그럼 다음 주말 저녁으로 잡아둘게. 너무 바쁘면 말해. 요즘 좀 뜸해서 궁금했어.', d:20, r:'…응. 다음 주말로 하자. (조금 뒤) 나 요즘 좀 지쳤었어. 말해줘서 고마워.', w:'한 번은 기다리고, 두 번은 묻는다. 관찰을 비난 없이 말하면 그녀는 숨기지 않고 꺼낸다.'},
+        {t:'알겠어. 다음 주말로 잡아둘게. 바쁘면 말해.', d:5, r:'응 ㅎㅎ', w:'계획은 세웠지만 이유를 묻지 않았다. 그녀는 왜 뜸했는지를 계속 혼자 안고 간다.'},
+        {t:'그래, 네가 편한 대로 해. 나는 언제든 괜찮아.', d:-15, r:'…응.', w:'배려처럼 들리지만 기다림을 무한히 제공하면 그녀는 이 사람의 시간을 소중히 여기지 않게 된다. 여백과 방치는 다르다.'},
+        {t:'요즘 두 달 동안 계속 이런 것 같은데, 우리 관계 한번 점검해볼까?', d:-30, r:'…점검?', w:'성숙한 회의처럼 들리지만 그녀에게는 감시 보고다. "점검하자"는 말은 대개 정리 수순으로 간다.'}
+      ]},
+      en:{ ctx:'Two months of weekends like this · her short text', msg:'This weekend’s going to be hard. Let’s meet next time ㅎㅎ', opts:[
+        {t:'Got it. I’ll hold next Saturday evening. Tell me if that’s too much. You’ve been quiet lately and I was wondering.', d:20, r:'…Yeah. Next weekend. (A little later) I’ve been worn out. Thanks for saying something.', w:'Wait once, ask on the second. State the observation without blame and she stops hiding.'},
+        {t:'Okay. Let’s lock next weekend. Tell me if you’re too busy.', d:5, r:'Okay ㅎㅎ', w:'You made a plan but never asked why. She keeps carrying the reason alone.'},
+        {t:'Sure, whenever suits you. I’m always free.', d:-15, r:'…okay.', w:'Care on the surface. Offer unlimited waiting and she stops valuing your time. Space and neglect look alike from inside.'},
+        {t:'This has been going on for two months. Should we review where we are?', d:-30, r:'…review?', w:'Sounds like a mature check-in; to her it’s an audit. “Let’s review” usually starts the closing sequence.'}
+      ]}
+    },
+    { ko:{ ctx:'그녀의 집 앞 · 안 잡히는 손', msg:'우리… 계속 만나는 거 맞지? 아니면 이게 마지막일 수도 있고.', opts:[
+        {t:'맞아. 나는 계속 만나고 싶어. 그리고 지금 표정 보니까 그냥 넘기면 안 될 것 같아. 무슨 일 있어?', d:20, r:'(한참 뒤) …나 지금 셋이야. 너랑 있을 때 아니면 계속 불안해서. 그래서 물어본 거야.', w:'마지막 질문에는 확신이 답이다. 거기에 "네가 왜 물었는지 안다"는 한 줄을 붙이면 그녀는 비로소 진짜 속내를 말한다.'},
+        {t:'당연하지. 왜 그런 말 해.', d:5, r:'…응, 그렇지. (웃지만 눈은 안 웃는다)', w:'확신은 말로 주지 않으면 전달되지 않는다. "당연하지"는 대답이 아니라 반응이다.'},
+        {t:'내가 잘못한 거 있으면 말해줘. 무슨 일이든 고칠게.', d:-15, r:'…고칠 문제가 아니야.', w:'다 고치겠다는 말은 그녀를 재판관으로 만든다. 그녀가 원한 건 내가 어떻게 바뀔지가 아니라 지금 흔들리지 않는 확신이었다.'},
+        {t:'우리 둘 다 노력해야 하는 거 아니야? 그렇게 어렵게 생각할 일은 아니지.', d:-30, r:'(손을 뺀다) …그래, 맞는 말이네. 들어갈게.', w:'공정하게 들리지만 그녀에게는 "이 사람은 나를 위해 한쪽으로 기울지 않는다"로 남는다. 마지막 순간의 균형감은 거절만큼 차갑다.'}
+      ]},
+      en:{ ctx:'Her door · a hand that won’t be caught', msg:'We… are still seeing each other, right? Or this could be the last time.', opts:[
+        {t:'We are. I want to keep seeing you. And looking at your face, I don’t think I should let this slide. What’s going on?', d:20, r:'(A long pause) …I’m seeing three people. If I’m not with you I’m anxious. That’s why I asked.', w:'The last question takes certainty as its answer. Add one line — “I know why you asked” — and she finally tells you the truth.'},
+        {t:'Of course. Why would you say that.', d:5, r:'…Yeah. Of course. (She smiles, but not with her eyes)', w:'Certainty doesn’t travel unless you say it. “Of course” is a reflex, not an answer.'},
+        {t:'Tell me what I did wrong and I’ll fix anything.', d:-15, r:'…it’s not about fixing.', w:'“I’ll fix anything” makes her the judge. She didn’t want a better version of you; she wanted certainty that you won’t wobble now.'},
+        {t:'Don’t we both have to try? It doesn’t have to be this heavy.', d:-30, r:'(Takes her hand back) …yeah. You’re right.', w:'Sounds fair, reads as never leaning her way. Balance at the last moment is as cold as a no.'}
+      ]}
+    }
+  ]
+}
+];
+
+/* ---------------- character art ---------------- */
+var ART = {
+  crush:'her_crush.jpg', date:'her_date.jpg', fight:'her_fight.jpg', rut:'her_rut.jpg',
+  couple:'couple.jpg', him:'him.jpg'
+};
+function herImg(){ return ART[S.stage] || ART.couple; }
+
+/* ---------------- audio ---------------- */
+var ac = null;
+function audio(){
+  if(S.muted) return null;
+  var C = window.AudioContext || window.webkitAudioContext;
+  if(!C) return null;
+  if(!ac){ try{ ac = new C(); }catch(e){ return null; } }
+  if(ac.state === 'suspended'){ try{ ac.resume(); }catch(e){} }
+  return ac;
+}
+function beep(freq, start, dur, type, vol){
+  var a = audio(); if(!a) return;
+  var t0 = a.currentTime + start;
+  var o = a.createOscillator(); var g = a.createGain();
+  o.type = type || 'sine';
+  o.frequency.setValueAtTime(freq, t0);
+  g.gain.setValueAtTime(0.0001, t0);
+  g.gain.exponentialRampToValueAtTime(vol || 0.07, t0 + 0.02);
+  g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+  o.connect(g); g.connect(a.destination);
+  o.start(t0); o.stop(t0 + dur + 0.06);
+}
+function sfx(kind){
+  if(kind === 'great'){ beep(659.25,0,.14,'sine',.07); beep(880,.09,.2,'sine',.06); beep(1174.66,.19,.3,'triangle',.05); }
+  else if(kind === 'good'){ beep(587.33,0,.13,'sine',.06); beep(783.99,.1,.22,'sine',.05); }
+  else if(kind === 'bad'){ beep(220,0,.18,'sawtooth',.05); beep(164.81,.12,.26,'sawtooth',.045); }
+  else if(kind === 'over'){ beep(130.81,0,.5,'sawtooth',.06); beep(98,.18,.6,'square',.04); }
+  else if(kind === 'win'){ [523.25,659.25,783.99,1046.5].forEach(function(f,i){ beep(f,i*.09,.3,'triangle',.045); }); }
+  else if(kind === 'tap'){ beep(880,0,.05,'sine',.04); }
+}
+
+/* ---------------- state ---------------- */
+var S = {
+  lang: initialLang(),
+  muted: store.get(LS.mute,'0') === '1',
+  stage: null, qi: 0, aff: 50, picks: [], lock: true,
+  resultMode: 'clear'
+};
+
+document.documentElement.lang = S.lang;
+
+function t(k){ return T[S.lang][k]; }
+function stageById(id){ for(var i=0;i<ST.length;i++){ if(ST[i].id===id) return ST[i]; } return ST[0]; }
+function stageIndex(id){ for(var i=0;i<ST.length;i++){ if(ST[i].id===id) return i; } return 0; }
+function curQ(){ return stageById(S.stage).qs[S.qi]; }
+function clamp(v,a,b){ return v<a?a:(v>b?b:v); }
+function rankOf(a){ if(a>=90) return 'S'; if(a>=75) return 'A'; if(a>=60) return 'B'; if(a>=45) return 'C'; return 'F'; }
+function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]; }); }
+function chipCls(d){ return d>=20?'up':d>=5?'mid':d>=-15?'down':'crit'; }
+function fmtDelta(d){ return (d>0?'+':'') + d; }
+
+/* ---------------- shared markup ---------------- */
+function langToggle(){
+  return '<div class="seg">' +
+    '<button data-act="lang" data-v="ko" class="' + (S.lang==='ko'?'on':'') + '">KR</button>' +
+    '<button data-act="lang" data-v="en" class="' + (S.lang==='en'?'on':'') + '">EN</button>' +
+    '</div>';
+}
+function muteBtn(){
+  return '<button class="iconbtn" data-act="mute" aria-label="sound">' + (S.muted?'🔇':'🔊') + '</button>';
+}
+function bestOf(id){
+  var v = store.get(LS.best + id, '');
+  if(!v) return null;
+  var p = v.split('|');
+  return { rank: p[0] || '', aff: Number(p[1] || 0) };
+}
+function bestBadge(){
+  var bestRank = null, bestAff = 0;
+  ST.forEach(function(st){
+    var b = bestOf(st.id);
+    if(!b || !b.rank) return;
+    if(bestRank === null || RORDER[b.rank] < RORDER[bestRank] || (b.rank === bestRank && b.aff > bestAff)){
+      bestRank = b.rank; bestAff = b.aff;
+    }
+  });
+  if(!bestRank) return '<div class="keybadge">🏆 <b>—</b><span>' + t('noBest') + '</span></div>';
+  return '<div class="keybadge">🏆 <b class="g-' + bestRank + '">' + bestRank + '</b><b>' + bestAff + '%</b></div>';
+}
+
+/* ---------------- home ---------------- */
+function renderHome(){
+  S.stage = null; S.lock = true;
+  if(window.scrollTo) window.scrollTo(0,0);
+  var cards = ST.map(function(st){
+    var b = bestOf(st.id);
+    var g = b ? '<span class="grade g-' + b.rank + '">' + b.rank + '</span>' : '<span class="grade g-none">—</span>';
+    return '<button class="stage" data-act="stage" data-v="' + st.id + '">' +
+      '<span class="thumb"><img src="' + (ART[st.id] || ART.couple) + '" alt="">' +
+        '</span>' +
+      '<span class="txt"><b>' + esc(st[S.lang].n) + '</b><i>' + esc(st[S.lang].s) + '</i></span>' +
+      '<span class="right">' + g + '<span class="count">' + t('q') + '</span></span>' +
+      '</button>';
+  }).join('');
+
+  document.getElementById('app').innerHTML =
+    '<div class="wrap">' +
+      '<div class="topbar">' +
+        '<div class="brand"><span>💘</span><span>' + t('brand') + '</span></div>' +
+        '<div class="tools">' + langToggle() + muteBtn() + '</div>' +
+      '</div>' +
+      '<div class="keyart">' +
+        '<img class="keyimg" src="' + ART.couple + '" alt="">' +
+        '<div class="keyfade"></div>' +
+        bestBadge() +
+        '<div class="keytxt">' +
+          '<div class="kicker">💘 ' + t('brand') + '</div>' +
+          '<h1 class="h1">' + t('title') + '</h1>' +
+          '<p class="tagline">' + t('tagline') + '</p>' +
+        '</div>' +
+      '</div>' +
+      '<div class="stageHead"><b>' + t('pick') + '</b><span class="meta">' + t('meta') + '</span></div>' +
+      '<div class="stages">' + cards + '</div>' +
+      '<p class="foot">' + t('foot') + '</p>' +
+      '<a class="guideLink" href="#guides">Why these answers work — the psychology guides ↓</a>' +
+    '</div>';
+}
+
+/* ---------------- play ---------------- */
+function startStage(id){
+  S.stage = id; S.qi = 0; S.aff = 50; S.picks = []; S.lock = true; S.resultMode = 'clear';
+  renderPlay();
+}
+
+function renderPlay(){
+  var st = stageById(S.stage);
+  document.getElementById('app').innerHTML =
+    '<div class="play" id="play">' +
+      '<div class="pbar">' +
+        '<button class="iconbtn" data-act="home" aria-label="back">←</button>' +
+        '<div class="pstage"><b>' + st.icon + ' ' + esc(st[S.lang].n) + '</b><span id="prog">1 / 5</span></div>' +
+        muteBtn() +
+      '</div>' +
+      '<div class="charPanel" id="charPanel">' +
+        '<img class="charImg" src="' + herImg() + '" alt="">' +
+        '<div class="charFade"></div>' +
+        '<div class="floatLayer" id="floatLayer"></div>' +
+        '<span class="moodBadge" id="moodBadge">💬</span>' +
+        '<div class="charBottom">' +
+          '<div class="nameRow"><b>' + t('her') + '</b><span class="online">● ' + t('online') + '</span>' +
+            '<span class="pctLabel">' + t('aff') + '</span><span class="pct" id="pct">50%</span></div>' +
+          '<div class="gauge" id="gauge"><i id="gfill" style="width:50%"></i></div>' +
+          '<div class="dots" id="dots"><i></i><i></i><i></i><i></i><i></i></div>' +
+        '</div>' +
+      '</div>' +
+      '<div class="chat" id="chat"></div>' +
+      '<div class="opts" id="opts"></div>' +
+    '</div>';
+  askQuestion();
+}
+
+function updateProgress(){
+  var p = document.getElementById('prog');
+  if(p) p.textContent = (S.qi + 1) + ' / 5';
+  var dots = document.getElementById('dots');
+  if(dots){
+    var kids = dots.children;
+    for(var i=0;i<kids.length;i++){
+      kids[i].className = i < S.qi ? 'done' : (i === S.qi ? 'now' : '');
+    }
+  }
+}
+
+function typingEl(){
+  var d = document.createElement('div');
+  d.className = 'typing';
+  d.innerHTML = '<i></i><i></i><i></i>';
+  return d;
+}
+function bubble(kind, text){
+  var row = document.createElement('div');
+  row.className = 'row ' + kind;
+  var face = document.createElement('img');
+  face.className = 'face';
+  face.src = (kind === 'me') ? ART.him : herImg();
+  face.alt = '';
+  var msg = document.createElement('div');
+  msg.className = 'msg ' + kind;
+  msg.textContent = text;
+  if(kind === 'me'){ row.appendChild(msg); row.appendChild(face); }
+  else { row.appendChild(face); row.appendChild(msg); }
+  return row;
+}
+function scrollChat(){
+  var c = document.getElementById('chat');
+  if(!c) return;
+  requestAnimationFrame(function(){ c.scrollTop = c.scrollHeight; });
+}
+var MOOD_BADGE = { neutral:'💬', happy:'😊', love:'💗', shy:'😊', annoyed:'😒', angry:'💢', sad:'🥺' };
+function setMood(m){
+  var panel = document.getElementById('charPanel');
+  var badge = document.getElementById('moodBadge');
+  if(panel) panel.className = 'charPanel m-' + m;
+  if(badge){
+    badge.textContent = MOOD_BADGE[m] || '💬';
+    badge.classList.remove('pop');
+    void badge.offsetWidth;
+    badge.classList.add('pop');
+  }
+}
+function floatDelta(d){
+  var layer = document.getElementById('floatLayer');
+  if(!layer) return;
+  var s = document.createElement('span');
+  s.className = 'fd ' + (d > 0 ? 'up' : 'down');
+  s.textContent = fmtDelta(d);
+  layer.appendChild(s);
+  setTimeout(function(){ if(s.parentNode) s.remove(); }, 1250);
+}
+
+function askQuestion(){
+  var q = curQ();
+  var chat = document.getElementById('chat');
+  var opts = document.getElementById('opts');
+  if(!chat || !opts) return;
+  S.lock = true;
+  updateProgress();
+  setMood('neutral');
+
+  var tp = typingEl();
+  chat.appendChild(tp);
+  scrollChat();
+  opts.innerHTML = '';
+
+  setTimeout(function(){
+    if(!document.getElementById('chat')) return;
+    if(tp.parentNode) tp.remove();
+    var ctx = document.createElement('div');
+    ctx.className = 'ctxline';
+    ctx.textContent = q[S.lang].ctx;
+    chat.appendChild(ctx);
+    chat.appendChild(bubble('her', q[S.lang].msg));
+    scrollChat();
+    renderOptions();
+  }, 560);
+}
+
+function renderOptions(){
+  var q = curQ();
+  var opts = document.getElementById('opts');
+  if(!opts) return;
+  var list = q[S.lang].opts;
+  var order = [0,1,2,3];
+  for(var i=order.length-1;i>0;i--){
+    var j = Math.floor(Math.random()*(i+1));
+    var tmp = order[i]; order[i] = order[j]; order[j] = tmp;
+  }
+  var letters = ['A','B','C','D'];
+  var html = '';
+  for(var k=0;k<order.length;k++){
+    var idx = order[k];
+    html += '<button class="opt" data-act="opt" data-v="' + idx + '">' +
+      '<span class="k">' + letters[k] + '</span><span>' + esc(list[idx].t) + '</span></button>';
+  }
+  opts.innerHTML = html;
+  S.lock = false;
+  scrollChat();
+}
+
+function flashScreen(kind){
+  var f = document.createElement('div');
+  f.className = 'flash' + (kind === 'soft' ? ' soft' : '');
+  document.body.appendChild(f);
+  setTimeout(function(){ if(f.parentNode) f.remove(); }, 900);
+}
+
+function updateGauge(before){
+  var pct = document.getElementById('pct');
+  var fill = document.getElementById('gfill');
+  var gauge = document.getElementById('gauge');
+  if(!pct || !fill) return;
+  fill.style.width = S.aff + '%';
+  pct.textContent = S.aff + '%';
+  pct.classList.toggle('low', S.aff <= 25);
+  if(gauge) gauge.classList.toggle('low', S.aff <= 25);
+  if(S.aff > before){
+    pct.classList.add('bump');
+    setTimeout(function(){ pct.classList.remove('bump'); }, 460);
+  }
+}
+
+function noteCard(opt){
+  var d = document.createElement('div');
+  d.className = 'note';
+  d.innerHTML = '<div class="nrow"><span class="chip ' + chipCls(opt.d) + '">' + fmtDelta(opt.d) + '</span>' +
+    '<span class="noteTag">' + t('noteTag') + '</span></div>' +
+    '<p>' + esc(opt.w) + '</p>';
+  return d;
+}
+
+function pick(idx){
+  if(S.lock) return;
+  S.lock = true;
+  var q = curQ();
+  var opt = q[S.lang].opts[idx];
+  var chat = document.getElementById('chat');
+  var opts = document.getElementById('opts');
+  if(!chat || !opts) return;
+
+  var btns = opts.querySelectorAll('button');
+  for(var i=0;i<btns.length;i++) btns[i].disabled = true;
+
+  chat.appendChild(bubble('me', opt.t));
+  scrollChat();
+
+  var before = S.aff;
+  S.aff = clamp(S.aff + opt.d, 0, 100);
+  S.picks.push({ d: opt.d, t: opt.t });
+  if(opt.d < 0) flashScreen(opt.d <= -30 ? 'hard' : 'soft');
+  updateGauge(before);
+  floatDelta(opt.d);
+  sfx(opt.d >= 20 ? 'great' : opt.d >= 5 ? 'good' : opt.d >= -15 ? 'bad' : 'over');
+
+  var tp = typingEl();
+  chat.appendChild(tp);
+  scrollChat();
+
+  setTimeout(function(){
+    if(!document.getElementById('chat')) return;
+    if(tp.parentNode) tp.remove();
+    setMood(opt.d >= 20 ? 'love' : opt.d >= 5 ? 'happy' : opt.d >= -15 ? 'annoyed' : 'angry');
+    chat.appendChild(bubble('her', opt.r));
+    chat.appendChild(noteCard(opt));
+    scrollChat();
+
+    if(S.aff <= 0){
+      var rb = document.createElement('div');
+      rb.className = 'ribbon';
+      rb.textContent = '💔 ' + t('goTitle');
+      chat.appendChild(rb);
+      scrollChat();
+      var play = document.getElementById('play');
+      if(play){
+        play.classList.add('shake');
+        setTimeout(function(){ play.classList.remove('shake'); }, 620);
+      }
+    }
+    renderNext();
+  }, 560);
+}
+
+function renderNext(){
+  var opts = document.getElementById('opts');
+  if(!opts) return;
+  var dead = S.aff <= 0;
+  var last = S.qi >= 4;
+  var label = (dead || last) ? t('seeResult') : t('next');
+  var cls = dead ? 'btn danger' : 'btn';
+  opts.innerHTML = '<button class="' + cls + '" data-act="next">' + label + (dead || last ? '' : ' →') + '</button>';
+  S.lock = false;
+}
+
+function nextStep(){
+  if(S.lock) return;
+  if(S.aff <= 0 || S.qi >= 4){ finishStage(); return; }
+  S.lock = true;
+  S.qi++;
+  askQuestion();
+}
+
+/* ---------------- result ---------------- */
+function finishStage(){
+  S.resultMode = (S.aff <= 0) ? 'over' : 'clear';
+  S.soundDone = false;
+  renderResult();
+}
+
+function renderResult(){
+  var mode = S.resultMode || 'clear';
+  var rank = (mode === 'over') ? 'F' : rankOf(S.aff);
+  var copy = (mode === 'over') ? GO_COPY[S.lang] : RANK_COPY[rank][S.lang];
+  var st = stageById(S.stage);
+
+  var bestKey = LS.best + S.stage;
+  var prev = bestOf(S.stage);
+  var improved = false;
+  var best = prev;
+  if(mode !== 'over'){
+    var better = !prev || RORDER[rank] < RORDER[prev.rank] || (prev.rank === rank && S.aff > prev.aff);
+    if(better){
+      store.set(bestKey, rank + '|' + S.aff);
+      best = { rank: rank, aff: S.aff };
+      improved = true;
+    }
+    if(!S.soundDone){ if(rank === 'S') sfx('win'); else if(rank === 'A') sfx('good'); S.soundDone = true; }
+  } else {
+    if(!S.soundDone){ sfx('over'); S.soundDone = true; }
+  }
+
+  var rows = S.picks.map(function(p, i){
+    return '<div class="rrow"><span class="no">' + String(i+1).padStart(2,'0') + '</span>' +
+      '<span class="t">' + esc(p.t) + '</span>' +
+      '<span class="chip ' + chipCls(p.d) + '">' + fmtDelta(p.d) + '</span></div>';
+  }).join('');
+
+  var counts = { '20':0, '5':0, '-15':0, '-30':0 };
+  S.picks.forEach(function(p){ var k = String(p.d); if(counts[k] !== undefined) counts[k]++; });
+  var tally = '<div class="tally">' +
+    (counts['20'] ? '<span class="chip up">+20 ×' + counts['20'] + '</span>' : '') +
+    (counts['5'] ? '<span class="chip mid">+5 ×' + counts['5'] + '</span>' : '') +
+    (counts['-15'] ? '<span class="chip down">-15 ×' + counts['-15'] + '</span>' : '') +
+    (counts['-30'] ? '<span class="chip crit">-30 ×' + counts['-30'] + '</span>' : '') +
+    '</div>';
+
+  var idx = stageIndex(S.stage);
+  var nextStage = ST[idx+1];
+  var acts = '';
+  if(nextStage && mode !== 'over'){
+    acts += '<button class="btn" data-act="stage" data-v="' + nextStage.id + '">' +
+      esc(nextStage[S.lang].n) + ' · ' + t('nextStage') + ' →</button>';
+  }
+  acts += '<button class="btn' + (nextStage && mode !== 'over' ? ' ghost' : '') + '" data-act="again">' + t('again') + '</button>';
+  acts += '<button class="btn ghost" data-act="home">' + t('choose') + '</button>';
+
+  var bestLine;
+  if(best){
+    bestLine = '<div class="bestrow"><span>' + t('best') + '</span>' +
+      '<b class="grade g-' + best.rank + '">' + best.rank + '</b><b>' + best.aff + '%</b>' +
+      (improved ? '<em>' + t('bestNow') + '</em>' : '') + '</div>';
+  } else {
+    bestLine = '<div class="bestrow"><span>' + t('noBest') + '</span></div>';
+  }
+
+  document.getElementById('app').innerHTML =
+    '<div class="wrap">' +
+      '<div class="topbar">' +
+        '<button class="iconbtn" data-act="home" aria-label="home">←</button>' +
+        '<div class="brand"><span>' + st.icon + '</span><span>' + esc(st[S.lang].n) + '</span></div>' +
+        '<div class="tools">' + langToggle() + muteBtn() + '</div>' +
+      '</div>' +
+      '<div class="result">' +
+        '<div class="resHero">' +
+          '<img class="resImg" src="' + (mode === 'over' ? ART.fight : herImg()) + '" alt="">' +
+          '<div class="charFade"></div>' +
+          '<div class="resRank">' +
+            '<span class="rankRing r-' + rank + '"></span>' +
+            '<div class="rankCircle"><span class="rankLetter grade g-' + rank + '">' +
+              (mode === 'over' ? '💔' : rank) + '</span></div>' +
+          '</div>' +
+        '</div>' +
+        '<div class="rankTag">' + (mode === 'over' ? t('goTitle') : 'RANK ' + rank) + '</div>' +
+        '<h2 class="rTitle">' + esc(copy[0]) + '</h2>' +
+        '<p class="rSub">' + esc(copy[1]) + '</p>' +
+        '<div class="scoreline"><span>' + t('finalAff') + '</span><b>' + S.aff + '<em>/100</em></b></div>' +
+        '<div class="gauge' + (S.aff <= 25 ? ' low' : '') + '"><i style="width:' + S.aff + '%"></i></div>' +
+        tally +
+        '<div class="scoreTag">' + t('picks') + '</div>' +
+        '<div class="rbreak">' + rows + '</div>' +
+        bestLine +
+        '<div class="racts">' + acts + '</div>' +
+        '<p class="foot">' + t('foot') + '</p>' +
+      '</div>' +
+    '</div>';
+}
+
+/* ---------------- actions ---------------- */
+function setLang(v){
+  S.lang = (v === 'en') ? 'en' : 'ko';
+  store.set(LS.lang, S.lang);
+  store.set(LS.langv, LANG_VER);
+  document.documentElement.lang = S.lang;
+  if(S.stage && !document.getElementById('play')){
+    renderResult();
+  } else {
+    renderHome();
+  }
+}
+function toggleMute(){
+  S.muted = !S.muted;
+  store.set(LS.mute, S.muted ? '1' : '0');
+  var btns = document.querySelectorAll('[data-act="mute"]');
+  for(var i=0;i<btns.length;i++) btns[i].textContent = S.muted ? '🔇' : '🔊';
+  if(!S.muted) sfx('tap');
+}
+
+document.addEventListener('click', function(e){
+  var el = e.target.closest ? e.target.closest('[data-act]') : null;
+  if(!el) return;
+  var act = el.getAttribute('data-act');
+  if(act === 'lang'){ if(el.getAttribute('data-v') !== S.lang) setLang(el.getAttribute('data-v')); }
+  else if(act === 'mute'){ toggleMute(); }
+  else if(act === 'stage'){ startStage(el.getAttribute('data-v')); }
+  else if(act === 'opt'){ pick(Number(el.getAttribute('data-v'))); }
+  else if(act === 'next'){ nextStep(); }
+  else if(act === 'again'){ startStage(S.stage); }
+  else if(act === 'home'){ renderHome(); }
+});
+
+renderHome();
+})();
+</script>
+</body>
+</html>
