@@ -977,6 +977,7 @@ function bestBadge(){
 function renderHome(){
   S.stage = null; S.lock = true;
   document.body.style.overflow = '';
+  document.body.classList.remove('playing');
   if(window.scrollTo) window.scrollTo(0,0);
   var cards = ST.map(function(st){
     var b = bestOf(st.id);
@@ -1016,6 +1017,7 @@ function renderHome(){
 function startStage(id){
   S.stage = id; S.qi = 0; S.aff = 50; S.picks = []; S.lock = true; S.resultMode = 'clear';
   document.body.style.overflow = 'hidden';
+  document.body.classList.add('playing');
   renderPlay();
 }
 
@@ -1264,6 +1266,7 @@ function finishStage(){
 
 function renderResult(){
   document.body.style.overflow = '';
+  document.body.classList.remove('playing');
   var mode = S.resultMode || 'clear';
   var rank = (mode === 'over') ? 'F' : rankOf(S.aff);
   var copy = (mode === 'over') ? GO_COPY[S.lang] : RANK_COPY[rank][S.lang];

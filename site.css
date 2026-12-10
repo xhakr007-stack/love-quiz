@@ -23,6 +23,10 @@
 }
 *{box-sizing:border-box}
 
+/* the game's play screen is a transparent fixed overlay: hide the page below it */
+body.playing #site{display:none}
+body.playing{overflow:hidden}
+
 /* ---------- embedded below the game (index.html) ---------- */
 #site{
   position:relative;
