@@ -1352,7 +1352,7 @@ function sfx(kind){
 var S = {
   lang: initialLang(),
   muted: store.get(LS.mute,'0') === '1',
-  mode: store.get(LS.mode,'him') === 'her' ? 'her' : 'him',
+  mode: store.get(LS.mode,'her') === 'him' ? 'him' : 'her',
   stage: null, qi: 0, aff: 50, picks: [], lock: true,
   resultMode: 'clear'
 };
@@ -1405,7 +1405,7 @@ function bestBadge(){
 }
 
 function modeTabs(){
-  var keys = ['him','her'];
+  var keys = ['her','him'];
   var html = '<div class="modeWrap">';
   for(var i=0;i<keys.length;i++){
     var k = keys[i], m = MODES[k], on = (S.mode === k);
