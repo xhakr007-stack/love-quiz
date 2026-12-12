@@ -44,6 +44,14 @@
 <!-- AdSense slot — paste the AdSense loader script here after approval:
      <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXX" crossorigin="anonymous"></script>
      Also add ads.txt at the site root. -->
+<!-- Google Analytics 4 (aggregate visit and play counts only) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XTN2TZX3ZQ"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){ dataLayer.push(arguments); }
+gtag('js', new Date());
+gtag('config', 'G-XTN2TZX3ZQ', { anonymize_ip: true, send_page_view: true });
+</script>
 <style>
 :root{
   --bg:#0a0610;
@@ -595,7 +603,7 @@ h1,h2,h3,p{margin:0}
           <p>Because politeness answers the situation, not the person. "It's fine" is kind in the moment and leaves her guessing about what you actually feel — and guessing is what wears a relationship down. Most low scores in the game are not rude lines; they are lines that hide the speaker.</p></details>
 
         <details class="faq"><summary>What does the site store about me?</summary>
-          <p>Your language choice and best score per stage, in your own browser's local storage. No account, no email address, no analytics profile. See the <a href="privacy.html">Privacy Policy</a> for the full detail.</p></details>
+          <p>Your language choice, sound setting and best score per stage, in your own browser's local storage. No account and no email address. We use Google Analytics to count visits and games played in aggregate — it does not see your quiz answers. See the <a href="privacy.html">Privacy Policy</a> for the full detail.</p></details>
 
         <details class="faq"><summary>Can I play in Korean?</summary>
           <p>Yes. Use the <strong>KR / EN</strong> toggle in the top corner. Your choice is remembered on that device; the site itself opens in English.</p></details>
@@ -626,6 +634,11 @@ h1,h2,h3,p{margin:0}
 <script>
 (function(){
 'use strict';
+
+/* Analytics stays optional: if the GA4 tag is blocked or missing, every call is a no-op. */
+function gaEvent(name, params){
+  try{ if(typeof gtag === 'function') gtag('event', name, params || {}); }catch(e){}
+}
 
 /* ---------------- error capture (diagnostics only) ---------------- */
 window.__errs = [];
@@ -1466,6 +1479,7 @@ function startStage(id){
   document.body.style.overflow = 'hidden';
   document.body.classList.add('playing');
   renderPlay();
+  gaEvent('quiz_start', { mode: S.mode, stage: id, language: S.lang });
 }
 
 function renderPlay(){
@@ -1708,6 +1722,15 @@ function nextStep(){
 function finishStage(){
   S.resultMode = (S.aff <= 0) ? 'over' : 'clear';
   S.soundDone = false;
+  gaEvent('quiz_complete', {
+    mode: S.mode,
+    stage: S.stage,
+    result: S.resultMode,
+    rank: (S.resultMode === 'over') ? 'F' : rankOf(S.aff),
+    affection: S.aff,
+    answered: S.qi + 1,
+    language: S.lang
+  });
   renderResult();
 }
 
@@ -1819,6 +1842,7 @@ function setMode(v){
   S.mode = m;
   store.set(LS.mode, m);
   sfx('tap');
+  gaEvent('mode_switch', { mode: m });
   renderHome();
 }
 function toggleMute(){
